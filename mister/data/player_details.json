@@ -17726,11 +17726,11 @@
         "partidos": "9",
         "puntos": "43",
         "tarjetas": "1",
-        "valor": "3.162.000",
-        "cláusula": "4.743.000"
+        "valor": "3.197.000",
+        "cláusula": "4.795.500"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:19:58+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:23+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -26378,16 +26378,15 @@
         "partidos": "14",
         "puntos": "112",
         "tarjetas": "4",
-        "valor": "14.763.000",
-        "cláusula": "29.526.000"
+        "valor": "14.919.000",
+        "cláusula": "29.838.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:04+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:54+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
-        "league_roster",
-        "featured"
+        "league_roster"
       ],
       "recent_transfer_checked_at": "2026-09-06T11:29:22+02:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Yassir Zabiri', got 'Yassir'",
@@ -26395,8 +26394,8 @@
     },
     "22604": {
       "player_id": "22604",
-      "name": "Iñigo",
-      "profile_url": "https://mister.mundodeportivo.com/players/22604/inigo-vicente",
+      "name": "I. Vicente",
+      "profile_url": "https://mister.mundodeportivo.com/players/22604/i-vicente",
       "season_points": 80,
       "matches_played": 14,
       "capture_status": "ok",
@@ -27282,7 +27281,7 @@
             "aerialLost": 0,
             "saves": 0
           },
-          "source": "Mister player gameweek popup"
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "expected_played_gameweek_ids": [
@@ -27298,7 +27297,8 @@
         "4051",
         "4052",
         "4053",
-        "4054"
+        "4054",
+        "4055"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -27313,26 +27313,28 @@
         "4051",
         "4052",
         "4053",
-        "4054"
+        "4054",
+        "4055"
       ],
       "profile_stats": {
-        "cláusula": "18.172.500",
+        "cláusula": "20.500.001",
         "goles": "0",
-        "media": "5,5",
-        "partidos": "13",
-        "puntos": "72",
+        "media": "5,7",
+        "partidos": "14",
+        "puntos": "80",
         "tarjetas": "4",
-        "valor": "11.996.000"
+        "valor": "13.108.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-11-23T00:53:08+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:32+01:00",
       "relevant_capture_sources": [
+        "my_team",
         "recent_transfer",
         "league_roster"
       ],
-      "recent_transfer_checked_at": "2026-11-27T02:49:39+01:00",
+      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'I. Vicente', got 'Iñigo'",
-      "last_transfer_seen_at": "2026-11-25 17:03:37"
+      "last_transfer_seen_at": "2026-12-03 05:00:20"
     },
     "68716": {
       "player_id": "68716",
@@ -50248,8 +50250,8 @@
       "player_id": "7024",
       "name": "Fede Valverde",
       "profile_url": "https://mister.mundodeportivo.com/players/7024/fede-valverde",
-      "season_points": 66,
-      "matches_played": 14,
+      "season_points": 71,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -51097,6 +51099,74 @@
             "duelLost": 2
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J23",
+          "gameweek_id": "4064",
+          "status": "played",
+          "points": 5,
+          "home_team": {
+            "id": "16",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/16.png?version=20221205131749",
+            "name": "Real Sociedad"
+          },
+          "away_team": {
+            "id": "15",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png?version=20221205131749",
+            "name": "Real Madrid"
+          },
+          "opponent": {
+            "id": "16",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/16.png?version=20221205131749",
+            "name": "Real Sociedad"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "0 - 4",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 6,
+              "rating": 7.2
+            }
+          },
+          "sofascore_rating": 7.2,
+          "market_value_at_gameweek": 15273000,
+          "stats": {
+            "onTargetScoringAttempt": 0,
+            "shotOffTarget": 1,
+            "blockedScoringAttempt": 0,
+            "goalAssist": 0,
+            "accuratePass": 68,
+            "aerialLost": 0,
+            "keyPass": 1,
+            "totalClearance": 1,
+            "goalsPrevented": 0,
+            "duelWon": 2,
+            "aerialWon": 1,
+            "minutesPlayed": 90,
+            "totalPass": 76,
+            "savedShotsFromInsideTheBox": 0,
+            "interceptionWon": 2,
+            "duelLost": 2,
+            "saves": 0,
+            "totalTackle": 0,
+            "totalLongBalls": 8,
+            "goals": 0,
+            "accurateLongBalls": 4,
+            "wonContest": 1,
+            "totalContest": 1
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "recent_transfer_checked_at": "2026-09-04T11:38:42+02:00",
@@ -51116,7 +51186,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -51132,19 +51203,20 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "profile_stats": {
         "cláusula": "32.900.004",
         "goles": "1",
         "media": "5,1",
-        "partidos": "13",
-        "puntos": "66",
+        "partidos": "14",
+        "puntos": "71",
         "tarjetas": "0",
-        "valor": "15.273.000"
+        "valor": "15.268.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:31+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:51+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -60397,7 +60469,7 @@
             "totalLongBalls": 9,
             "goalsPrevented": 0
           },
-          "source": "Mister player gameweek popup (robust async capture)"
+          "source": "Mister player gameweek popup"
         }
       ],
       "missing_played_gameweek_ids": [],
@@ -60407,9 +60479,9 @@
         "recent_transfer",
         "league_roster"
       ],
-      "recent_transfer_checked_at": "2026-11-25T03:35:47+01:00",
+      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
       "recent_transfer_source": "latest.transfers_detected -> canonical Mister player profile",
-      "last_transfer_seen_at": "2026-11-24 05:00:17"
+      "last_transfer_seen_at": "2026-12-02 08:08:28"
     },
     "23369": {
       "player_id": "23369",
@@ -78478,7 +78550,7 @@
     },
     "364": {
       "player_id": "364",
-      "name": "Sergio Canales",
+      "name": "Jugador 364",
       "profile_url": "https://mister.mundodeportivo.com/players/364/sergio-canales",
       "season_points": 58,
       "matches_played": 14,
@@ -79413,9 +79485,9 @@
         "recent_transfer",
         "league_roster"
       ],
-      "recent_transfer_checked_at": "2026-11-03T02:03:19+01:00",
-      "recent_transfer_error": "profile identity mismatch: expected 'S. Canales', got 'Sergio'",
-      "last_transfer_seen_at": "2026-11-02 05:00:20"
+      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
+      "recent_transfer_error": "profile identity mismatch: expected 'Jugador 364', got 'Sergio'",
+      "last_transfer_seen_at": "2026-12-03 08:34:10"
     },
     "392": {
       "player_id": "392",
@@ -95202,13 +95274,13 @@
       ],
       "capture_status": "ok",
       "profile_stats": {
-        "cláusula": "4.465.500",
+        "cláusula": "4.581.000",
         "goles": "1",
         "media": "3,6",
         "partidos": "14",
         "puntos": "50",
         "tarjetas": "0",
-        "valor": "2.977.000"
+        "valor": "3.054.000"
       },
       "matches": [
         {
@@ -96091,14 +96163,14 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:28+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:48+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
         "league_roster"
       ],
-      "recent_transfer_checked_at": "2026-12-02T16:11:10+01:00",
-      "recent_transfer_error": "profile identity mismatch: expected 'Jugador 68652', got 'Ville'",
+      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
+      "recent_transfer_error": "profile identity mismatch: expected 'V. Koski', got 'Ville'",
       "last_transfer_seen_at": "2026-12-02 05:00:20"
     },
     "70638": {
@@ -129696,7 +129768,7 @@
     },
     "60210": {
       "player_id": "60210",
-      "name": "Pau Navarro",
+      "name": "Jugador 60210",
       "profile_url": "https://mister.mundodeportivo.com/players/60210/pau-navarro",
       "season_points": 17,
       "matches_played": 13,
@@ -130292,9 +130364,9 @@
       "relevant_capture_sources": [
         "recent_transfer"
       ],
-      "recent_transfer_checked_at": "2026-10-19T23:37:12+02:00",
+      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Jugador 60210', got 'Pau'",
-      "last_transfer_seen_at": "2026-10-19 11:09:42"
+      "last_transfer_seen_at": "2026-12-03 05:00:20"
     },
     "607": {
       "player_id": "607",
@@ -177644,17 +177716,16 @@
         "partidos": "14",
         "puntos": "46",
         "tarjetas": "1",
-        "valor": "7.310.000",
-        "cláusula": "10.965.000"
+        "valor": "7.413.000",
+        "cláusula": "11.119.500"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:19:27+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:03+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
         "recent_transfer",
-        "league_roster",
-        "featured"
+        "league_roster"
       ],
       "recent_transfer_checked_at": "2026-11-22T00:25:54+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'F. Lejeune', got 'Florian'",
@@ -181972,8 +182043,8 @@
       "player_id": "52375",
       "name": "L. Yamal",
       "profile_url": "https://mister.mundodeportivo.com/players/52375/l-yamal",
-      "season_points": 154,
-      "matches_played": 14,
+      "season_points": 167,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -182882,6 +182953,75 @@
             "goalsPrevented": 0
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J23",
+          "gameweek_id": "4064",
+          "status": "played",
+          "points": 13,
+          "home_team": {
+            "id": "3",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png?version=20230321174517",
+            "name": "Barcelona"
+          },
+          "away_team": {
+            "id": "2",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png?version=20240613184505",
+            "name": "Atlético"
+          },
+          "opponent": {
+            "id": "2",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png?version=20240613184505",
+            "name": "Atlético"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 62,
+          "score": "2 - 1",
+          "providers": {
+            "as": {
+              "points": 13,
+              "rating": null
+            },
+            "marca": {
+              "points": 13,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 13,
+              "rating": 8.2
+            }
+          },
+          "sofascore_rating": 8.2,
+          "market_value_at_gameweek": 25154000,
+          "stats": {
+            "onTargetScoringAttempt": 2,
+            "shotOffTarget": 1,
+            "blockedScoringAttempt": 0,
+            "goalAssist": 0,
+            "accuratePass": 13,
+            "aerialLost": 1,
+            "keyPass": 0,
+            "totalClearance": 0,
+            "goalsPrevented": 0,
+            "duelWon": 10,
+            "aerialWon": 0,
+            "minutesPlayed": 62,
+            "totalPass": 18,
+            "savedShotsFromInsideTheBox": 0,
+            "interceptionWon": 1,
+            "duelLost": 12,
+            "saves": 0,
+            "totalTackle": 1,
+            "totalLongBalls": 1,
+            "goals": 1,
+            "accurateLongBalls": 0,
+            "wonContest": 7,
+            "totalContest": 14
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "expected_played_gameweek_ids": [
@@ -182898,7 +183038,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -182914,21 +183055,23 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "profile_stats": {
-        "goles": "11",
-        "media": "11,0",
-        "partidos": "14",
-        "puntos": "154",
-        "tarjetas": "3",
-        "valor": "25.154.000",
+        "goles": "12",
+        "media": "11,1",
+        "partidos": "15",
+        "puntos": "167",
+        "tarjetas": "4",
+        "valor": "25.164.000",
         "cláusula": "100.000.002"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:18+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:09+01:00",
       "relevant_capture_sources": [
         "my_team",
+        "market",
         "recent_transfer",
         "league_roster"
       ]
@@ -182937,8 +183080,8 @@
       "player_id": "48657",
       "name": "Raphinha",
       "profile_url": "https://mister.mundodeportivo.com/players/48657/raphinha",
-      "season_points": 160,
-      "matches_played": 14,
+      "season_points": 169,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -183788,6 +183931,74 @@
             "goalsPrevented": 0
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J23",
+          "gameweek_id": "4064",
+          "status": "played",
+          "points": 9,
+          "home_team": {
+            "id": "3",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png?version=20230321174517",
+            "name": "Barcelona"
+          },
+          "away_team": {
+            "id": "2",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png?version=20240613184505",
+            "name": "Atlético"
+          },
+          "opponent": {
+            "id": "2",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png?version=20240613184505",
+            "name": "Atlético"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 1",
+          "providers": {
+            "as": {
+              "points": 9,
+              "rating": null
+            },
+            "marca": {
+              "points": 9,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 9,
+              "rating": 7.2
+            }
+          },
+          "sofascore_rating": 7.2,
+          "market_value_at_gameweek": 22543000,
+          "stats": {
+            "onTargetScoringAttempt": 2,
+            "shotOffTarget": 0,
+            "blockedScoringAttempt": 0,
+            "goalAssist": 0,
+            "accuratePass": 24,
+            "aerialLost": 0,
+            "keyPass": 3,
+            "totalClearance": 2,
+            "goalsPrevented": 0,
+            "duelWon": 5,
+            "aerialWon": 2,
+            "minutesPlayed": 90,
+            "totalPass": 28,
+            "savedShotsFromInsideTheBox": 0,
+            "interceptionWon": 0,
+            "duelLost": 4,
+            "saves": 0,
+            "totalTackle": 1,
+            "totalLongBalls": 1,
+            "goals": 1,
+            "accurateLongBalls": 1,
+            "wonContest": 2,
+            "totalContest": 5
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "expected_played_gameweek_ids": [
@@ -183804,7 +184015,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -183820,19 +184032,20 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "profile_stats": {
-        "goles": "18",
-        "media": "12,3",
-        "partidos": "13",
-        "puntos": "160",
+        "goles": "19",
+        "media": "12,1",
+        "partidos": "14",
+        "puntos": "169",
         "tarjetas": "1",
-        "valor": "22.543.000",
+        "valor": "22.584.000",
         "cláusula": "77.777.780"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:15+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:38+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -195892,7 +196105,7 @@
       "name": "C. Romero",
       "profile_url": "https://mister.mundodeportivo.com/players/1385821/c-romero",
       "season_points": 47,
-      "matches_played": 14,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -195907,7 +196120,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -195923,7 +196137,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "capture_status": "ok",
       "profile_stats": {
@@ -195932,7 +196147,7 @@
         "partidos": "6",
         "puntos": "47",
         "tarjetas": "2",
-        "valor": "12.117.000",
+        "valor": "12.040.000",
         "cláusula": "19.584.000"
       },
       "matches": [
@@ -196453,10 +196668,21 @@
             "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png?version=20221205131749"
           },
           "source": "Mister player profile DOM (popup unavailable)"
+        },
+        {
+          "gameweek": "J23",
+          "gameweek_id": "4064",
+          "status": "played",
+          "opponent": {
+            "id": "3",
+            "name": null,
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png?version=20230321174517"
+          },
+          "source": "Mister player profile DOM (popup unavailable)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:19:37+01:00",
+      "relevant_capture_at": "2026-12-03T20:59:59+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -198988,8 +199214,8 @@
       "player_id": "616",
       "name": "Rodri Hernández",
       "profile_url": "https://mister.mundodeportivo.com/players/616/rodri-hernandez",
-      "season_points": 76,
-      "matches_played": 14,
+      "season_points": 83,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -199004,7 +199230,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -199020,17 +199247,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "goles": "1",
         "media": "6,9",
-        "partidos": "11",
-        "puntos": "76",
+        "partidos": "12",
+        "puntos": "83",
         "tarjetas": "1",
-        "valor": "16.592.000",
-        "cláusula": "49.776.000"
+        "valor": "16.647.000",
+        "cláusula": "49.941.000"
       },
       "matches": [
         {
@@ -199775,10 +200003,79 @@
             "goalsPrevented": 0
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J23",
+          "gameweek_id": "4064",
+          "status": "played",
+          "points": 7,
+          "home_team": {
+            "id": "3",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png?version=20230321174517",
+            "name": "Barcelona"
+          },
+          "away_team": {
+            "id": "2",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png?version=20240613184505",
+            "name": "Atlético"
+          },
+          "opponent": {
+            "id": "2",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png?version=20240613184505",
+            "name": "Atlético"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 80,
+          "score": "2 - 1",
+          "providers": {
+            "as": {
+              "points": 6,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 7,
+              "rating": 7.5
+            }
+          },
+          "sofascore_rating": 7.5,
+          "market_value_at_gameweek": 16592000,
+          "stats": {
+            "onTargetScoringAttempt": 0,
+            "shotOffTarget": 0,
+            "blockedScoringAttempt": 0,
+            "goalAssist": 0,
+            "accuratePass": 76,
+            "aerialLost": 0,
+            "keyPass": 1,
+            "totalClearance": 2,
+            "goalsPrevented": 0,
+            "duelWon": 4,
+            "aerialWon": 1,
+            "minutesPlayed": 80,
+            "totalPass": 80,
+            "savedShotsFromInsideTheBox": 0,
+            "interceptionWon": 1,
+            "duelLost": 1,
+            "saves": 0,
+            "totalTackle": 2,
+            "totalLongBalls": 6,
+            "goals": 0,
+            "accurateLongBalls": 4,
+            "wonContest": 1,
+            "totalContest": 1
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:21+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:41+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -207683,11 +207980,11 @@
         "partidos": "14",
         "puntos": "66",
         "tarjetas": "2",
-        "valor": "7.615.000",
-        "cláusula": "11.422.500"
+        "valor": "7.690.000",
+        "cláusula": "11.535.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:07+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:29+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -222570,7 +222867,7 @@
     },
     "59593": {
       "player_id": "59593",
-      "name": "Logan Costa",
+      "name": "Jugador 59593",
       "profile_url": "https://mister.mundodeportivo.com/players/59593/logan-costa",
       "season_points": 23,
       "matches_played": 14,
@@ -222994,9 +223291,9 @@
         "recent_transfer",
         "league_roster"
       ],
-      "recent_transfer_checked_at": "2026-09-15T22:20:17+02:00",
+      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Jugador 59593', got 'Logan'",
-      "last_transfer_seen_at": "2026-09-15 05:00:31"
+      "last_transfer_seen_at": "2026-12-02 22:00:15"
     },
     "64031": {
       "player_id": "64031",
@@ -227181,8 +227478,8 @@
       "player_id": "62904",
       "name": "Yan Diomande",
       "profile_url": "https://mister.mundodeportivo.com/players/62904/yan-diomande",
-      "season_points": 90,
-      "matches_played": 14,
+      "season_points": 97,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -228077,6 +228374,75 @@
             "accuratePass": 36
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J23",
+          "gameweek_id": "4064",
+          "status": "played",
+          "points": 7,
+          "home_team": {
+            "id": "16",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/16.png?version=20221205131749",
+            "name": "Real Sociedad"
+          },
+          "away_team": {
+            "id": "15",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png?version=20221205131749",
+            "name": "Real Madrid"
+          },
+          "opponent": {
+            "id": "16",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/16.png?version=20221205131749",
+            "name": "Real Sociedad"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 80,
+          "score": "0 - 4",
+          "providers": {
+            "as": {
+              "points": 10,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 5,
+              "rating": 7.0
+            }
+          },
+          "sofascore_rating": 7.0,
+          "market_value_at_gameweek": 18711000,
+          "stats": {
+            "onTargetScoringAttempt": 1,
+            "shotOffTarget": 1,
+            "blockedScoringAttempt": 0,
+            "goalAssist": 1,
+            "accuratePass": 38,
+            "aerialLost": 1,
+            "keyPass": 2,
+            "totalClearance": 1,
+            "goalsPrevented": 0,
+            "duelWon": 4,
+            "aerialWon": 0,
+            "minutesPlayed": 80,
+            "totalPass": 41,
+            "savedShotsFromInsideTheBox": 0,
+            "interceptionWon": 1,
+            "duelLost": 9,
+            "saves": 0,
+            "totalTackle": 0,
+            "totalLongBalls": 3,
+            "goals": 0,
+            "accurateLongBalls": 2,
+            "wonContest": 3,
+            "totalContest": 6
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "recent_transfer_checked_at": "2026-09-17T22:24:48+02:00",
@@ -228096,7 +228462,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -228112,19 +228479,20 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4064"
       ],
       "profile_stats": {
         "cláusula": "39.408.750",
         "goles": "3",
-        "media": "6,4",
-        "partidos": "14",
-        "puntos": "90",
+        "media": "6,5",
+        "partidos": "15",
+        "puntos": "97",
         "tarjetas": "2",
-        "valor": "18.711.000"
+        "valor": "18.759.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:25+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:44+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -238030,7 +238398,7 @@
       "relevant_capture_sources": [
         "recent_transfer"
       ],
-      "recent_transfer_checked_at": "2026-12-02T16:11:10+01:00",
+      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Jugador 20141', got 'Germán'",
       "last_transfer_seen_at": "2026-12-02 05:00:20"
     },
@@ -238335,7 +238703,7 @@
     },
     "4836165": {
       "player_id": "4836165",
-      "name": "Roy Revivo",
+      "name": "Jugador 4836165",
       "profile_url": "https://mister.mundodeportivo.com/players/4836165/roy-revivo",
       "season_points": 52,
       "matches_played": 14,
@@ -239114,9 +239482,9 @@
           "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
-      "recent_transfer_checked_at": "2026-10-31T22:42:37+01:00",
-      "recent_transfer_error": "profile identity mismatch: expected 'R. Revivo', got 'Roy'",
-      "last_transfer_seen_at": "2026-10-31 05:00:19",
+      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
+      "recent_transfer_error": "profile identity mismatch: expected 'Jugador 4836165', got 'Roy'",
+      "last_transfer_seen_at": "2026-12-03 17:03:07",
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -252595,8 +252963,8 @@
         "partidos": "8",
         "puntos": "33",
         "tarjetas": "3",
-        "valor": "1.291.000",
-        "cláusula": "1.936.500"
+        "valor": "1.316.000",
+        "cláusula": "1.974.000"
       },
       "matches": [
         {
@@ -253239,7 +253607,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:01+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:27+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -257115,8 +257483,8 @@
         "partidos": "6",
         "puntos": "20",
         "tarjetas": "0",
-        "valor": "1.512.000",
-        "cláusula": "2.268.000"
+        "valor": "1.553.000",
+        "cláusula": "2.329.500"
       },
       "matches": [
         {
@@ -257577,7 +257945,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:19:47+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:12+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -267826,13 +268194,13 @@
       ],
       "capture_status": "ok",
       "profile_stats": {
-        "cláusula": "30.072.000",
+        "cláusula": "30.144.000",
         "goles": "2",
         "media": "5,8",
         "partidos": "13",
         "puntos": "75",
         "tarjetas": "1",
-        "valor": "15.036.000"
+        "valor": "15.072.000"
       },
       "matches": [
         {
@@ -268753,7 +269121,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:19:40+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:06+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -275847,8 +276215,8 @@
         "partidos": "10",
         "puntos": "38",
         "tarjetas": "2",
-        "valor": "1.850.000",
-        "cláusula": "3.700.000"
+        "valor": "1.919.000",
+        "cláusula": "3.838.000"
       },
       "matches": [
         {
@@ -276618,7 +276986,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-02T16:20:11+01:00",
+      "relevant_capture_at": "2026-12-03T21:00:35+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -297439,70 +297807,65 @@
       ]
     }
   },
-  "featured_players_persisted": 75,
+  "featured_players_persisted": 55,
   "players_available_total": 546,
-  "relevant_capture_at": "2026-12-02T16:20:31+01:00",
+  "relevant_capture_at": "2026-12-03T21:00:54+01:00",
   "relevant_capture_scope": "all",
   "relevant_players_total": 342,
   "relevant_players_with_history": 337,
   "relevant_players_without_played_history": 5,
   "relevant_players_incomplete": 0,
-  "relevant_expected_played_rows": 4279,
-  "relevant_captured_played_rows": 4279,
+  "relevant_expected_played_rows": 4244,
+  "relevant_captured_played_rows": 4244,
   "relevant_missing_played_rows": 0,
-  "relevant_recent_rows_complete": 1340,
-  "relevant_recent_rows_total": 1340,
+  "relevant_recent_rows_complete": 1339,
+  "relevant_recent_rows_total": 1339,
   "relevant_capture_requested": 16,
   "relevant_capture_captured": 16,
   "relevant_capture_failures": [],
-  "incremental_refresh_gameweek_id": "4064",
+  "incremental_refresh_gameweek_id": "4056",
   "incremental_refresh_requested": 16,
   "incremental_refresh_mine": 16,
   "incremental_refresh_live_missing": 0,
-  "featured_profiles_updated_at": "2026-12-02T16:11:09+01:00",
-  "recent_transfer_profiles_updated_at": "2026-12-02T16:11:10+01:00",
+  "featured_profiles_updated_at": "2026-12-03T20:37:16+01:00",
+  "recent_transfer_profiles_updated_at": "2026-12-03T20:37:18+01:00",
   "recent_transfer_profiles_requested": 8,
-  "recent_transfer_profiles_captured": 0,
+  "recent_transfer_profiles_captured": 1,
   "recent_transfer_profile_failures": [
     {
+      "player_id": "4836165",
+      "name": "Jugador 4836165",
+      "error": "profile identity mismatch: expected 'Jugador 4836165', got 'Roy'"
+    },
+    {
+      "player_id": "364",
+      "name": "Jugador 364",
+      "error": "profile identity mismatch: expected 'Jugador 364', got 'Sergio'"
+    },
+    {
+      "player_id": "22604",
+      "name": "I. Vicente",
+      "error": "profile identity mismatch: expected 'I. Vicente', got 'Iñigo'"
+    },
+    {
+      "player_id": "60210",
+      "name": "Jugador 60210",
+      "error": "profile identity mismatch: expected 'Jugador 60210', got 'Pau'"
+    },
+    {
+      "player_id": "59593",
+      "name": "Jugador 59593",
+      "error": "profile identity mismatch: expected 'Jugador 59593', got 'Logan'"
+    },
+    {
       "player_id": "68652",
-      "name": "Jugador 68652",
-      "error": "profile identity mismatch: expected 'Jugador 68652', got 'Ville'"
+      "name": "V. Koski",
+      "error": "profile identity mismatch: expected 'V. Koski', got 'Ville'"
     },
     {
       "player_id": "20141",
       "name": "Jugador 20141",
       "error": "profile identity mismatch: expected 'Jugador 20141', got 'Germán'"
-    },
-    {
-      "player_id": "14432",
-      "name": "Jugador 14432",
-      "error": "profile identity mismatch: expected 'Jugador 14432', got 'Javi'"
-    },
-    {
-      "player_id": "5916",
-      "name": "Jugador 5916",
-      "error": "profile identity mismatch: expected 'Jugador 5916', got 'Jon'"
-    },
-    {
-      "player_id": "17453",
-      "name": "Jugador 17453",
-      "error": "profile identity mismatch: expected 'Jugador 17453', got 'Frenkie De'"
-    },
-    {
-      "player_id": "59789",
-      "name": "Jugador 59789",
-      "error": "profile identity mismatch: expected 'Jugador 59789', got 'Orri'"
-    },
-    {
-      "player_id": "17290",
-      "name": "Jugador 17290",
-      "error": "profile identity mismatch: expected 'Jugador 17290', got 'Sergio'"
-    },
-    {
-      "player_id": "22502",
-      "name": "Jugador 22502",
-      "error": "profile identity mismatch: expected 'Jugador 22502', got 'Alex'"
     }
   ]
 }
