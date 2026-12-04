@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-03T19:06:01+01:00",
+  "captured_at": "2026-12-04T05:49:56+01:00",
   "source": "github-actions-cloud",
   "initial_balance_assumption": 50000000,
   "last_team_reset_at": "2026-08-07 13:40:33",
@@ -7,14 +7,14 @@
   "my_balance": {
     "current_balance": 1427540,
     "future_balance": 1427540,
-    "max_debt": 46353290
+    "max_debt": 46642540
   },
   "market_players": [
     {
       "player_id": "52375",
       "name": "L. Yamal",
       "position": 4,
-      "market_value": 25164000,
+      "market_value": 25176000,
       "trend": "up",
       "owner_id": "12165479",
       "owner_name": "Ale",
@@ -24,9 +24,9 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/52375.png?version=20261123174001"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 10000,
-      "daily_market_change_pct": 0.04,
+      "delta_since_previous_snapshot": 12000,
+      "daily_market_change": 12000,
+      "daily_market_change_pct": 0.048,
       "weekly_market_change": 59000,
       "weekly_market_change_pct": 0.234,
       "displayed_points": 167,
@@ -44,7 +44,7 @@
       "player_id": "10967",
       "name": "G. Guedes",
       "position": 4,
-      "market_value": 9082000,
+      "market_value": 9070000,
       "trend": "down",
       "owner_id": "13390634",
       "owner_name": "Samuhg22",
@@ -54,11 +54,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10967.png?version=20250805081800"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -20000,
-      "daily_market_change_pct": -0.22,
-      "weekly_market_change": 456000,
-      "weekly_market_change_pct": 5.021,
+      "delta_since_previous_snapshot": -12000,
+      "daily_market_change": -12000,
+      "daily_market_change_pct": -0.132,
+      "weekly_market_change": 298000,
+      "weekly_market_change_pct": 3.286,
       "displayed_points": 57,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -71,10 +71,98 @@
       "displayed_points_delta_since_previous_snapshot": 0
     },
     {
+      "player_id": "130",
+      "name": "I. Aspas",
+      "position": 4,
+      "market_value": 833000,
+      "trend": "down",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 833000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/130.png?version=20251003195047",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/130.png?version=20251003195047"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": -23000,
+      "daily_market_change_pct": -2.761,
+      "weekly_market_change": -182000,
+      "weekly_market_change_pct": -21.849,
+      "displayed_points": 40,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "40",
+          "value": 40
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
+      "player_id": "1034",
+      "name": "J. Jiménez",
+      "position": 4,
+      "market_value": 200000,
+      "trend": "up",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 200000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1034.png?version=20240201121646",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1034.png?version=20240201121646"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 30000,
+      "daily_market_change_pct": 15.0,
+      "weekly_market_change": 22000,
+      "weekly_market_change_pct": 11.0,
+      "displayed_points": 0,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "0",
+          "value": 0
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
+      "player_id": "70927",
+      "name": "G. Guliashvili",
+      "position": 4,
+      "market_value": 160000,
+      "trend": "down",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 160000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70927.png?version=20260619115321",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70927.png?version=20260619115321"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": -23000,
+      "daily_market_change_pct": -14.375,
+      "displayed_points": 11,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "11",
+          "value": 11
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
       "player_id": "55009",
       "name": "F. López",
       "position": 3,
-      "market_value": 19998000,
+      "market_value": 20092000,
       "trend": "up",
       "owner_id": "12165510",
       "owner_name": "DRSeven",
@@ -84,11 +172,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/55009.png?version=20260217184107"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 53000,
-      "daily_market_change_pct": 0.265,
-      "weekly_market_change": 43000,
-      "weekly_market_change_pct": 0.215,
+      "delta_since_previous_snapshot": 94000,
+      "daily_market_change": 94000,
+      "daily_market_change_pct": 0.468,
+      "weekly_market_change": 156000,
+      "weekly_market_change_pct": 0.776,
       "displayed_points": 107,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -101,10 +189,40 @@
       "displayed_points_delta_since_previous_snapshot": 0
     },
     {
+      "player_id": "15653",
+      "name": "K. Lee",
+      "position": 3,
+      "market_value": 13977000,
+      "trend": "up",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 13977000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15653.png?version=20261202042502",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15653.png?version=20261202042502"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 58000,
+      "daily_market_change_pct": 0.415,
+      "weekly_market_change": 204000,
+      "weekly_market_change_pct": 1.46,
+      "displayed_points": 81,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "81",
+          "value": 81
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
       "player_id": "3728",
       "name": "M. Roca",
       "position": 3,
-      "market_value": 9264000,
+      "market_value": 9358000,
       "trend": "up",
       "owner_id": "12165510",
       "owner_name": "DRSeven",
@@ -114,11 +232,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png?version=20260809062618"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 46000,
-      "daily_market_change_pct": 0.497,
-      "weekly_market_change": 429000,
-      "weekly_market_change_pct": 4.631,
+      "delta_since_previous_snapshot": 94000,
+      "daily_market_change": 94000,
+      "daily_market_change_pct": 1.004,
+      "weekly_market_change": 451000,
+      "weekly_market_change_pct": 4.819,
       "displayed_points": 55,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -134,7 +252,7 @@
       "player_id": "58820",
       "name": "M. Casadó",
       "position": 3,
-      "market_value": 1553000,
+      "market_value": 1609000,
       "trend": "up",
       "owner_id": "12165479",
       "owner_name": "Ale",
@@ -144,11 +262,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/58820.png?version=20260217184708"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 41000,
-      "daily_market_change_pct": 2.64,
-      "weekly_market_change": 257000,
-      "weekly_market_change_pct": 16.549,
+      "delta_since_previous_snapshot": 56000,
+      "daily_market_change": 56000,
+      "daily_market_change_pct": 3.48,
+      "weekly_market_change": 286000,
+      "weekly_market_change_pct": 17.775,
       "displayed_points": 20,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -164,7 +282,7 @@
       "player_id": "70255",
       "name": "I. Luque",
       "position": 3,
-      "market_value": 1316000,
+      "market_value": 1360000,
       "trend": "up",
       "owner_id": "12165479",
       "owner_name": "Ale",
@@ -174,11 +292,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70255.png?version=20261120092956"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 25000,
-      "daily_market_change_pct": 1.9,
-      "weekly_market_change": 215000,
-      "weekly_market_change_pct": 16.337,
+      "delta_since_previous_snapshot": 44000,
+      "daily_market_change": 44000,
+      "daily_market_change_pct": 3.235,
+      "weekly_market_change": 213000,
+      "weekly_market_change_pct": 15.662,
       "displayed_points": 33,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -191,10 +309,218 @@
       "displayed_points_delta_since_previous_snapshot": 0
     },
     {
+      "player_id": "4947930",
+      "name": "J. Cajuste",
+      "position": 3,
+      "market_value": 317000,
+      "trend": "up",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 317000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4947930.png?version=20260902085048",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4947930.png?version=20260902085048"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 23000,
+      "daily_market_change_pct": 7.256,
+      "weekly_market_change": 157000,
+      "weekly_market_change_pct": 49.527,
+      "displayed_points": 15,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "15",
+          "value": 15
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
+      "player_id": "55439",
+      "name": "H. González",
+      "position": 3,
+      "market_value": 263000,
+      "trend": "down",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 263000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/55439.png?version=20260805081935",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/55439.png?version=20260805081935"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": -53000,
+      "daily_market_change_pct": -20.152,
+      "weekly_market_change": -431000,
+      "weekly_market_change_pct": -163.878,
+      "displayed_points": 30,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "30",
+          "value": 30
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
+      "player_id": "71503",
+      "name": "M. Rodriguez",
+      "position": 3,
+      "market_value": 200000,
+      "trend": "up",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 200000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71503.png?version=20260716123408",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71503.png?version=20260716123408"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 40000,
+      "daily_market_change_pct": 20.0,
+      "weekly_market_change": 11000,
+      "weekly_market_change_pct": 5.5,
+      "displayed_points": 17,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "17",
+          "value": 17
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
+      "player_id": "5920",
+      "name": "C. Aleñá",
+      "position": 3,
+      "market_value": 168000,
+      "trend": "down",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 168000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/5920.png?version=20251006024230",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/5920.png?version=20251006024230"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": -36000,
+      "daily_market_change_pct": -21.429,
+      "weekly_market_change": 8000,
+      "weekly_market_change_pct": 4.762,
+      "displayed_points": 17,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "17",
+          "value": 17
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
+      "player_id": "5517529",
+      "name": "C. Imga",
+      "position": 3,
+      "market_value": 160000,
+      "trend": "unknown",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 160000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/5517529.png?version=20261025171714",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/5517529.png?version=20261025171714"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 0,
+      "daily_market_change_pct": 0.0,
+      "weekly_market_change": -16000,
+      "weekly_market_change_pct": -10.0,
+      "displayed_points": 2,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "2",
+          "value": 2
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
+      "player_id": "65090",
+      "name": "F. Ugrinic",
+      "position": 3,
+      "market_value": 160000,
+      "trend": "unknown",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 160000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65090.png?version=20250809103647",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65090.png?version=20250809103647"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 0,
+      "daily_market_change_pct": 0.0,
+      "weekly_market_change": -40000,
+      "weekly_market_change_pct": -25.0,
+      "displayed_points": 30,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "30",
+          "value": 30
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
+      "player_id": "71132",
+      "name": "F. Bernal",
+      "position": 3,
+      "market_value": 160000,
+      "trend": "down",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 160000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71132.png?version=20260706194104",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71132.png?version=20260706194104"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": -33000,
+      "daily_market_change_pct": -20.625,
+      "displayed_points": 15,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "15",
+          "value": 15
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
       "player_id": "25621",
       "name": "A. Rațiu",
       "position": 2,
-      "market_value": 9274000,
+      "market_value": 9406000,
       "trend": "up",
       "owner_id": "13390634",
       "owner_name": "Samuhg22",
@@ -204,11 +530,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png?version=20260123195308"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 85000,
-      "daily_market_change_pct": 0.917,
-      "weekly_market_change": 587000,
-      "weekly_market_change_pct": 6.33,
+      "delta_since_previous_snapshot": 132000,
+      "daily_market_change": 132000,
+      "daily_market_change_pct": 1.403,
+      "weekly_market_change": 657000,
+      "weekly_market_change_pct": 6.985,
       "displayed_points": 47,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -221,10 +547,70 @@
       "displayed_points_delta_since_previous_snapshot": 0
     },
     {
+      "player_id": "3849388",
+      "name": "M. Sarr",
+      "position": 2,
+      "market_value": 3957000,
+      "trend": "up",
+      "owner_id": "13390634",
+      "owner_name": "Samuhg22",
+      "asking_price": 35000000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3849388.png?version=20260828114618",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3849388.png?version=20260828114618"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 84000,
+      "daily_market_change_pct": 2.123,
+      "weekly_market_change": 702000,
+      "weekly_market_change_pct": 17.741,
+      "displayed_points": 38,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "38",
+          "value": 38
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
+      "player_id": "1719",
+      "name": "A. Mandi",
+      "position": 2,
+      "market_value": 2690000,
+      "trend": "up",
+      "owner_id": "13390634",
+      "owner_name": "Samuhg22",
+      "asking_price": 35000000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1719.png?version=20260716122703",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1719.png?version=20260716122703"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 47000,
+      "daily_market_change_pct": 1.747,
+      "weekly_market_change": 215000,
+      "weekly_market_change_pct": 7.993,
+      "displayed_points": 45,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "45",
+          "value": 45
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
       "player_id": "1385821",
       "name": "C. Romero",
       "position": 2,
-      "market_value": 12040000,
+      "market_value": 11991000,
       "trend": "down",
       "owner_id": "12165479",
       "owner_name": "Ale",
@@ -234,11 +620,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1385821.png?version=20260815091308"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -77000,
-      "daily_market_change_pct": -0.64,
-      "weekly_market_change": -523000,
-      "weekly_market_change_pct": -4.344,
+      "delta_since_previous_snapshot": -49000,
+      "daily_market_change": -49000,
+      "daily_market_change_pct": -0.409,
+      "weekly_market_change": -492000,
+      "weekly_market_change_pct": -4.103,
       "displayed_points": 47,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -251,10 +637,40 @@
       "displayed_points_delta_since_previous_snapshot": 0
     },
     {
+      "player_id": "64382",
+      "name": "G. Suazo",
+      "position": 2,
+      "market_value": 10216000,
+      "trend": "up",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 10216000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/64382.png?version=20250712172807",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/64382.png?version=20250712172807"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 55000,
+      "daily_market_change_pct": 0.538,
+      "weekly_market_change": 467000,
+      "weekly_market_change_pct": 4.571,
+      "displayed_points": 60,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "60",
+          "value": 60
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
       "player_id": "1713",
       "name": "F. Lejeune",
       "position": 2,
-      "market_value": 7413000,
+      "market_value": 7556000,
       "trend": "up",
       "owner_id": "12165479",
       "owner_name": "Ale",
@@ -264,11 +680,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1713.png?version=20251004225338"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 103000,
-      "daily_market_change_pct": 1.389,
-      "weekly_market_change": 799000,
-      "weekly_market_change_pct": 10.778,
+      "delta_since_previous_snapshot": 143000,
+      "daily_market_change": 143000,
+      "daily_market_change_pct": 1.893,
+      "weekly_market_change": 834000,
+      "weekly_market_change_pct": 11.038,
       "displayed_points": 46,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -281,10 +697,40 @@
       "displayed_points_delta_since_previous_snapshot": 0
     },
     {
+      "player_id": "65179",
+      "name": "A. Castrín",
+      "position": 2,
+      "market_value": 4829000,
+      "trend": "up",
+      "owner_id": "0",
+      "owner_name": "Libre",
+      "asking_price": 4829000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65179.png?version=20250817184950",
+      "image_urls": [
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65179.png?version=20250817184950"
+      ],
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 126000,
+      "daily_market_change_pct": 2.609,
+      "weekly_market_change": 664000,
+      "weekly_market_change_pct": 13.75,
+      "displayed_points": 47,
+      "points_status": "single_visible_value",
+      "score_candidates": [
+        {
+          "class": "points",
+          "text": "47",
+          "value": 47
+        }
+      ],
+      "displayed_points_delta_since_previous_snapshot": null
+    },
+    {
       "player_id": "59506",
       "name": "J. Rodríguez",
       "position": 2,
-      "market_value": 3197000,
+      "market_value": 3252000,
       "trend": "up",
       "owner_id": "12165479",
       "owner_name": "Ale",
@@ -294,11 +740,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/59506.png?version=20251003195248"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 35000,
-      "daily_market_change_pct": 1.095,
-      "weekly_market_change": 533000,
-      "weekly_market_change_pct": 16.672,
+      "delta_since_previous_snapshot": 55000,
+      "daily_market_change": 55000,
+      "daily_market_change_pct": 1.691,
+      "weekly_market_change": 472000,
+      "weekly_market_change_pct": 14.514,
       "displayed_points": 43,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -314,7 +760,7 @@
       "player_id": "71140",
       "name": "Q. Hartman",
       "position": 2,
-      "market_value": 1281000,
+      "market_value": 1329000,
       "trend": "up",
       "owner_id": "12165510",
       "owner_name": "DRSeven",
@@ -324,11 +770,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71140.png?version=20260707175228"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 38000,
-      "daily_market_change_pct": 2.966,
-      "weekly_market_change": 244000,
-      "weekly_market_change_pct": 19.048,
+      "delta_since_previous_snapshot": 48000,
+      "daily_market_change": 48000,
+      "daily_market_change_pct": 3.612,
+      "weekly_market_change": 252000,
+      "weekly_market_change_pct": 18.962,
       "displayed_points": 29,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -341,594 +787,54 @@
       "displayed_points_delta_since_previous_snapshot": 0
     },
     {
-      "player_id": "61013",
-      "name": "A. Santos",
-      "position": 4,
-      "market_value": 11611000,
-      "trend": "down",
-      "owner_id": "15479078",
-      "owner_name": "José Luis",
-      "asking_price": 11694000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61013.png?version=20251228214253",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61013.png?version=20251228214253"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -56000,
-      "daily_market_change_pct": -0.482,
-      "weekly_market_change": -62000,
-      "weekly_market_change_pct": -0.534,
-      "displayed_points": 58,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "58",
-          "value": 58
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "70941",
-      "name": "B. Nsongo",
-      "position": 4,
-      "market_value": 8984000,
-      "trend": "down",
+      "player_id": "48960",
+      "name": "K. Femenía",
+      "position": 2,
+      "market_value": 206000,
+      "trend": "up",
       "owner_id": "0",
       "owner_name": "Libre",
-      "asking_price": 8984000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70941.png?version=20260621101823",
+      "asking_price": 206000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/48960.png?version=20260917192027",
       "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70941.png?version=20260621101823"
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/48960.png?version=20260917192027"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -34000,
-      "daily_market_change_pct": -0.378,
-      "weekly_market_change": -609000,
-      "weekly_market_change_pct": -6.779,
-      "displayed_points": 67,
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": 46000,
+      "daily_market_change_pct": 22.33,
+      "weekly_market_change": 43000,
+      "weekly_market_change_pct": 20.874,
+      "displayed_points": 6,
       "points_status": "single_visible_value",
       "score_candidates": [
         {
           "class": "points",
-          "text": "67",
-          "value": 67
+          "text": "6",
+          "value": 6
         }
       ],
-      "displayed_points_delta_since_previous_snapshot": 0
+      "displayed_points_delta_since_previous_snapshot": null
     },
     {
-      "player_id": "3844425",
-      "name": "C. Driouech",
-      "position": 4,
+      "player_id": "217",
+      "name": "D. Foulquier",
+      "position": 2,
       "market_value": 160000,
       "trend": "down",
       "owner_id": "0",
       "owner_name": "Libre",
       "asking_price": 160000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3844425.png?version=20260825210031",
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/217.png?version=20251006015048",
       "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3844425.png?version=20260825210031"
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/217.png?version=20251006015048"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -33000,
-      "daily_market_change_pct": -20.625,
-      "weekly_market_change": -5000,
-      "weekly_market_change_pct": -3.125,
-      "displayed_points": 18,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "18",
-          "value": 18
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "53098",
-      "name": "A. Moleiro",
-      "position": 3,
-      "market_value": 12211000,
-      "trend": "down",
-      "owner_id": "15479078",
-      "owner_name": "José Luis",
-      "asking_price": 12387000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/53098.png?version=20251006020600",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/53098.png?version=20251006020600"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -99000,
-      "daily_market_change_pct": -0.811,
-      "weekly_market_change": -544000,
-      "weekly_market_change_pct": -4.455,
-      "displayed_points": 68,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "68",
-          "value": 68
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "14911",
-      "name": "Á. García",
-      "position": 3,
-      "market_value": 6238000,
-      "trend": "down",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 6238000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png?version=20251004224331",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png?version=20251004224331"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -29000,
-      "daily_market_change_pct": -0.465,
-      "weekly_market_change": -222000,
-      "weekly_market_change_pct": -3.559,
-      "displayed_points": 61,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "61",
-          "value": 61
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "54900",
-      "name": "C. Dotor",
-      "position": 3,
-      "market_value": 4273000,
-      "trend": "down",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 4273000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/54900.png?version=20260621195143",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/54900.png?version=20260621195143"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -171000,
-      "daily_market_change_pct": -4.002,
-      "weekly_market_change": -791000,
-      "weekly_market_change_pct": -18.512,
-      "displayed_points": 52,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "52",
-          "value": 52
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "29403",
-      "name": "P. Ciss",
-      "position": 3,
-      "market_value": 3444000,
-      "trend": "up",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 3444000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29403.png?version=20251004225713",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29403.png?version=20251004225713"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 106000,
-      "daily_market_change_pct": 3.078,
-      "weekly_market_change": 706000,
-      "weekly_market_change_pct": 20.499,
-      "displayed_points": 46,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "46",
-          "value": 46
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "18531",
-      "name": "A. Febas",
-      "position": 3,
-      "market_value": 1721000,
-      "trend": "down",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 1721000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/18531.png?version=20250617223016",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/18531.png?version=20250617223016"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -80000,
-      "daily_market_change_pct": -4.648,
-      "weekly_market_change": -561000,
-      "weekly_market_change_pct": -32.597,
-      "displayed_points": 20,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "20",
-          "value": 20
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "65136",
-      "name": "F. Redondo",
-      "position": 3,
-      "market_value": 1673000,
-      "trend": "down",
-      "owner_id": "12189231",
-      "owner_name": "Adam Panyiczki",
-      "asking_price": 1715000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65136.png?version=20250814153342",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65136.png?version=20250814153342"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -42000,
-      "daily_market_change_pct": -2.51,
-      "weekly_market_change": 68000,
-      "weekly_market_change_pct": 4.065,
-      "displayed_points": 29,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "29",
-          "value": 29
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "22668",
-      "name": "L. Torró",
-      "position": 3,
-      "market_value": 167000,
-      "trend": "down",
-      "owner_id": "15479078",
-      "owner_name": "José Luis",
-      "asking_price": 190000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22668.png?version=20251006025249",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22668.png?version=20251006025249"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -24000,
-      "daily_market_change_pct": -14.371,
-      "weekly_market_change": -86000,
-      "weekly_market_change_pct": -51.497,
-      "displayed_points": 32,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "32",
-          "value": 32
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "70183",
-      "name": "R. Belaid",
-      "position": 3,
-      "market_value": 188000,
-      "trend": "up",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 188000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70183.png?version=20260411211253",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70183.png?version=20260411211253"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 28000,
-      "daily_market_change_pct": 14.894,
-      "weekly_market_change": 28000,
-      "weekly_market_change_pct": 14.894,
-      "displayed_points": 3,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "3",
-          "value": 3
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "71000",
-      "name": "R. Rodriguez",
-      "position": 3,
-      "market_value": 188000,
-      "trend": "up",
-      "owner_id": "15479078",
-      "owner_name": "José Luis",
-      "asking_price": 160000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71000.png?version=20260621195913",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71000.png?version=20260621195913"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 28000,
-      "daily_market_change_pct": 14.894,
-      "weekly_market_change": -16000,
-      "weekly_market_change_pct": -8.511,
-      "displayed_points": 31,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "31",
-          "value": 31
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "52371",
-      "name": "I. Muñoz",
-      "position": 3,
-      "market_value": 160000,
-      "trend": "down",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 160000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/52371.png?version=20231222184757",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/52371.png?version=20231222184757"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -30000,
-      "daily_market_change_pct": -18.75,
-      "weekly_market_change": -28000,
-      "weekly_market_change_pct": -17.5,
-      "displayed_points": 37,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "37",
-          "value": 37
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "27333",
-      "name": "E. García",
-      "position": 2,
-      "market_value": 12876000,
-      "trend": "up",
-      "owner_id": "15479078",
-      "owner_name": "José Luis",
-      "asking_price": 12754000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27333.png?version=20260217184328",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27333.png?version=20260217184328"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 57000,
-      "daily_market_change_pct": 0.443,
-      "weekly_market_change": 320000,
-      "weekly_market_change_pct": 2.485,
-      "displayed_points": 60,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "60",
-          "value": 60
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "59623",
-      "name": "J. Martin",
-      "position": 2,
-      "market_value": 7560000,
-      "trend": "down",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 7560000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/59623.png?version=20240826105318",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/59623.png?version=20240826105318"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -70000,
-      "daily_market_change_pct": -0.926,
-      "weekly_market_change": -557000,
-      "weekly_market_change_pct": -7.368,
-      "displayed_points": 47,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "47",
-          "value": 47
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "68640",
-      "name": "A. Freeman",
-      "position": 2,
-      "market_value": 7546000,
-      "trend": "up",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 7546000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/68640.png?version=20260323141045",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/68640.png?version=20260323141045"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 12000,
-      "daily_market_change_pct": 0.159,
-      "weekly_market_change": 168000,
-      "weekly_market_change_pct": 2.226,
-      "displayed_points": 59,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "59",
-          "value": 59
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "10",
-      "name": "A. Laporte",
-      "position": 2,
-      "market_value": 7096000,
-      "trend": "down",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 7096000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10.png?version=20250912080149",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10.png?version=20250912080149"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -103000,
-      "daily_market_change_pct": -1.452,
-      "weekly_market_change": -736000,
-      "weekly_market_change_pct": -10.372,
-      "displayed_points": 37,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "37",
-          "value": 37
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "15693",
-      "name": "J. Galán",
-      "position": 2,
-      "market_value": 2223000,
-      "trend": "up",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 2223000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15693.png?version=20251003193832",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15693.png?version=20251003193832"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 15000,
-      "daily_market_change_pct": 0.675,
-      "weekly_market_change": 158000,
-      "weekly_market_change_pct": 7.108,
-      "displayed_points": 39,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "39",
-          "value": 39
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "71038",
-      "name": "J. De Haas",
-      "position": 2,
-      "market_value": 713000,
-      "trend": "down",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 713000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71038.png?version=20260701170915",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71038.png?version=20260701170915"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -71000,
-      "daily_market_change_pct": -9.958,
-      "weekly_market_change": -439000,
-      "weekly_market_change_pct": -61.571,
-      "displayed_points": 23,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "23",
-          "value": 23
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "63869",
-      "name": "B. Diaby",
-      "position": 2,
-      "market_value": 190000,
-      "trend": "up",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 190000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63869.png?version=20250617095415",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63869.png?version=20250617095415"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 30000,
-      "daily_market_change_pct": 15.789,
-      "weekly_market_change": 30000,
-      "weekly_market_change_pct": 15.789,
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": -8000,
+      "daily_market_change_pct": -5.0,
+      "weekly_market_change": -7000,
+      "weekly_market_change_pct": -4.375,
       "displayed_points": 0,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -938,65 +844,37 @@
           "value": 0
         }
       ],
-      "displayed_points_delta_since_previous_snapshot": 0
+      "displayed_points_delta_since_previous_snapshot": null
     },
     {
-      "player_id": "28621",
-      "name": "A. Abqar",
-      "position": 2,
-      "market_value": 160000,
-      "trend": "unknown",
-      "owner_id": "0",
-      "owner_name": "Libre",
-      "asking_price": 160000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28621.png?version=20251003195813",
-      "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28621.png?version=20251003195813"
-      ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 0,
-      "daily_market_change_pct": 0.0,
-      "weekly_market_change": -38000,
-      "weekly_market_change_pct": -23.75,
-      "displayed_points": 7,
-      "points_status": "single_visible_value",
-      "score_candidates": [
-        {
-          "class": "points",
-          "text": "7",
-          "value": 7
-        }
-      ],
-      "displayed_points_delta_since_previous_snapshot": 0
-    },
-    {
-      "player_id": "3688394",
-      "name": "K. van Oevelen",
+      "player_id": "7025",
+      "name": "M. Dmitrović",
       "position": 1,
-      "market_value": 160000,
+      "market_value": 1048000,
       "trend": "down",
       "owner_id": "0",
       "owner_name": "Libre",
-      "asking_price": 160000,
-      "ends_at_unix": 1796356800,
-      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3688394.png?version=20260824204657",
+      "asking_price": 1048000,
+      "ends_at_unix": 1796443200,
+      "image_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7025.png?version=20251003195646",
       "image_urls": [
-        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3688394.png?version=20260824204657"
+        "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7025.png?version=20251003195646"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -1000,
-      "daily_market_change_pct": -0.625,
-      "displayed_points": 0,
+      "delta_since_previous_snapshot": null,
+      "daily_market_change": -45000,
+      "daily_market_change_pct": -4.294,
+      "weekly_market_change": -336000,
+      "weekly_market_change_pct": -32.061,
+      "displayed_points": 27,
       "points_status": "single_visible_value",
       "score_candidates": [
         {
           "class": "points",
-          "text": "0",
-          "value": 0
+          "text": "27",
+          "value": 27
         }
       ],
-      "displayed_points_delta_since_previous_snapshot": 0
+      "displayed_points_delta_since_previous_snapshot": null
     }
   ],
   "my_team": [
@@ -1004,7 +882,7 @@
       "player_id": "213",
       "name": "S. Dimitrievski 💥",
       "position": null,
-      "market_value": 7690000,
+      "market_value": 7808000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1014,11 +892,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/213.png?version=20251006020443"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 75000,
-      "daily_market_change_pct": 0.975,
-      "weekly_market_change": 664000,
-      "weekly_market_change_pct": 8.635,
+      "delta_since_previous_snapshot": 118000,
+      "daily_market_change": 118000,
+      "daily_market_change_pct": 1.511,
+      "weekly_market_change": 677000,
+      "weekly_market_change_pct": 8.671,
       "displayed_points": 66,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1034,7 +912,7 @@
       "player_id": "1385821",
       "name": "C. Romero",
       "position": null,
-      "market_value": 12040000,
+      "market_value": 11991000,
       "trend": "down",
       "owner_id": null,
       "owner_name": null,
@@ -1044,11 +922,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1385821.png?version=20260815091308"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -77000,
-      "daily_market_change_pct": -0.64,
-      "weekly_market_change": -523000,
-      "weekly_market_change_pct": -4.344,
+      "delta_since_previous_snapshot": -49000,
+      "daily_market_change": -49000,
+      "daily_market_change_pct": -0.409,
+      "weekly_market_change": -492000,
+      "weekly_market_change_pct": -4.103,
       "displayed_points": 47,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1064,7 +942,7 @@
       "player_id": "1713",
       "name": "F. Lejeune 💥",
       "position": null,
-      "market_value": 7413000,
+      "market_value": 7556000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1074,11 +952,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1713.png?version=20251004225338"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 103000,
-      "daily_market_change_pct": 1.389,
-      "weekly_market_change": 799000,
-      "weekly_market_change_pct": 10.778,
+      "delta_since_previous_snapshot": 143000,
+      "daily_market_change": 143000,
+      "daily_market_change_pct": 1.893,
+      "weekly_market_change": 834000,
+      "weekly_market_change_pct": 11.038,
       "displayed_points": 46,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1094,7 +972,7 @@
       "player_id": "59506",
       "name": "J. Rodríguez",
       "position": null,
-      "market_value": 3197000,
+      "market_value": 3252000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1104,11 +982,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/59506.png?version=20251003195248"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 35000,
-      "daily_market_change_pct": 1.095,
-      "weekly_market_change": 533000,
-      "weekly_market_change_pct": 16.672,
+      "delta_since_previous_snapshot": 55000,
+      "daily_market_change": 55000,
+      "daily_market_change_pct": 1.691,
+      "weekly_market_change": 472000,
+      "weekly_market_change_pct": 14.514,
       "displayed_points": 43,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1124,7 +1002,7 @@
       "player_id": "4836184",
       "name": "J. Belocian 💥",
       "position": null,
-      "market_value": 1919000,
+      "market_value": 2002000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1134,11 +1012,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836184.png?version=20260901214919"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 69000,
-      "daily_market_change_pct": 3.596,
-      "weekly_market_change": 466000,
-      "weekly_market_change_pct": 24.283,
+      "delta_since_previous_snapshot": 83000,
+      "daily_market_change": 83000,
+      "daily_market_change_pct": 4.146,
+      "weekly_market_change": 490000,
+      "weekly_market_change_pct": 24.476,
       "displayed_points": 38,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1154,7 +1032,7 @@
       "player_id": "68652",
       "name": "V. Koski",
       "position": null,
-      "market_value": 3054000,
+      "market_value": 3146000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1164,11 +1042,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/68652.png?version=20260323141101"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 77000,
-      "daily_market_change_pct": 2.521,
-      "weekly_market_change": 115000,
-      "weekly_market_change_pct": 3.766,
+      "delta_since_previous_snapshot": 92000,
+      "daily_market_change": 92000,
+      "daily_market_change_pct": 2.924,
+      "weekly_market_change": 253000,
+      "weekly_market_change_pct": 8.042,
       "displayed_points": 50,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1184,8 +1062,8 @@
       "player_id": "7024",
       "name": "F. Valverde 💥",
       "position": null,
-      "market_value": 15268000,
-      "trend": "down",
+      "market_value": 15294000,
+      "trend": "up",
       "owner_id": null,
       "owner_name": null,
       "asking_price": null,
@@ -1194,11 +1072,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7024.png?version=20251003183927"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": -5000,
-      "daily_market_change_pct": -0.033,
-      "weekly_market_change": -5000,
-      "weekly_market_change_pct": -0.033,
+      "delta_since_previous_snapshot": 26000,
+      "daily_market_change": 26000,
+      "daily_market_change_pct": 0.17,
+      "weekly_market_change": 7000,
+      "weekly_market_change_pct": 0.046,
       "displayed_points": 71,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1214,7 +1092,7 @@
       "player_id": "70255",
       "name": "I. Luque 💥",
       "position": null,
-      "market_value": 1316000,
+      "market_value": 1360000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1224,11 +1102,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70255.png?version=20261120092956"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 25000,
-      "daily_market_change_pct": 1.9,
-      "weekly_market_change": 215000,
-      "weekly_market_change_pct": 16.337,
+      "delta_since_previous_snapshot": 44000,
+      "daily_market_change": 44000,
+      "daily_market_change_pct": 3.235,
+      "weekly_market_change": 213000,
+      "weekly_market_change_pct": 15.662,
       "displayed_points": 33,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1244,7 +1122,7 @@
       "player_id": "340",
       "name": "Isco 💥",
       "position": null,
-      "market_value": 15072000,
+      "market_value": 15134000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1254,11 +1132,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/340.png?version=20251003194510"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 36000,
-      "daily_market_change_pct": 0.239,
-      "weekly_market_change": 800000,
-      "weekly_market_change_pct": 5.308,
+      "delta_since_previous_snapshot": 62000,
+      "daily_market_change": 62000,
+      "daily_market_change_pct": 0.41,
+      "weekly_market_change": 717000,
+      "weekly_market_change_pct": 4.738,
       "displayed_points": 75,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1274,7 +1152,7 @@
       "player_id": "22604",
       "name": "I. Vicente 💥",
       "position": null,
-      "market_value": 13108000,
+      "market_value": 13233000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1284,11 +1162,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22604.png?version=20260619115857"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 92000,
-      "daily_market_change_pct": 0.702,
-      "weekly_market_change": 739000,
-      "weekly_market_change_pct": 5.638,
+      "delta_since_previous_snapshot": 125000,
+      "daily_market_change": 125000,
+      "daily_market_change_pct": 0.945,
+      "weekly_market_change": 765000,
+      "weekly_market_change_pct": 5.781,
       "displayed_points": 80,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1304,7 +1182,7 @@
       "player_id": "58820",
       "name": "M. Casadó 💥",
       "position": null,
-      "market_value": 1553000,
+      "market_value": 1609000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1314,11 +1192,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/58820.png?version=20260217184708"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 41000,
-      "daily_market_change_pct": 2.64,
-      "weekly_market_change": 257000,
-      "weekly_market_change_pct": 16.549,
+      "delta_since_previous_snapshot": 56000,
+      "daily_market_change": 56000,
+      "daily_market_change_pct": 3.48,
+      "weekly_market_change": 286000,
+      "weekly_market_change_pct": 17.775,
       "displayed_points": 20,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1334,7 +1212,7 @@
       "player_id": "616",
       "name": "R. Hernández 💥",
       "position": null,
-      "market_value": 16647000,
+      "market_value": 16722000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1344,11 +1222,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/616.png?version=20260818215112"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 55000,
-      "daily_market_change_pct": 0.33,
-      "weekly_market_change": 284000,
-      "weekly_market_change_pct": 1.706,
+      "delta_since_previous_snapshot": 75000,
+      "daily_market_change": 75000,
+      "daily_market_change_pct": 0.449,
+      "weekly_market_change": 361000,
+      "weekly_market_change_pct": 2.159,
       "displayed_points": 83,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1364,7 +1242,7 @@
       "player_id": "52375",
       "name": "L. Yamal 💥",
       "position": null,
-      "market_value": 25164000,
+      "market_value": 25176000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1374,9 +1252,9 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/52375.png?version=20261123174001"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 10000,
-      "daily_market_change_pct": 0.04,
+      "delta_since_previous_snapshot": 12000,
+      "daily_market_change": 12000,
+      "daily_market_change_pct": 0.048,
       "weekly_market_change": 59000,
       "weekly_market_change_pct": 0.234,
       "displayed_points": 167,
@@ -1394,7 +1272,7 @@
       "player_id": "48657",
       "name": "Raphinha 💥",
       "position": null,
-      "market_value": 22584000,
+      "market_value": 22641000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1404,11 +1282,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/48657.png?version=20261104102126"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 41000,
-      "daily_market_change_pct": 0.182,
-      "weekly_market_change": 247000,
-      "weekly_market_change_pct": 1.094,
+      "delta_since_previous_snapshot": 57000,
+      "daily_market_change": 57000,
+      "daily_market_change_pct": 0.252,
+      "weekly_market_change": 274000,
+      "weekly_market_change_pct": 1.21,
       "displayed_points": 169,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1424,7 +1302,7 @@
       "player_id": "62904",
       "name": "Y. Diomande 💥",
       "position": null,
-      "market_value": 18759000,
+      "market_value": 18841000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1434,11 +1312,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/62904.png?version=20260806211455"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 48000,
-      "daily_market_change_pct": 0.256,
-      "weekly_market_change": 330000,
-      "weekly_market_change_pct": 1.759,
+      "delta_since_previous_snapshot": 82000,
+      "daily_market_change": 82000,
+      "daily_market_change_pct": 0.435,
+      "weekly_market_change": 365000,
+      "weekly_market_change_pct": 1.937,
       "displayed_points": 97,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1454,7 +1332,7 @@
       "player_id": "71616",
       "name": "Y. Zabiri 💥",
       "position": null,
-      "market_value": 14919000,
+      "market_value": 15095000,
       "trend": "up",
       "owner_id": null,
       "owner_name": null,
@@ -1464,11 +1342,11 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/71616.png?version=20260730085522"
       ],
-      "delta_since_previous_snapshot": 0,
-      "daily_market_change": 156000,
-      "daily_market_change_pct": 1.046,
-      "weekly_market_change": 1121000,
-      "weekly_market_change_pct": 7.514,
+      "delta_since_previous_snapshot": 176000,
+      "daily_market_change": 176000,
+      "daily_market_change_pct": 1.166,
+      "weekly_market_change": 1139000,
+      "weekly_market_change_pct": 7.546,
       "displayed_points": 112,
       "points_status": "single_visible_value",
       "score_candidates": [
@@ -1485,14 +1363,14 @@
     {
       "user_id": "12165479",
       "name": "Ale",
-      "displayed_euro_value": 179703000,
+      "displayed_euro_value": 180860000,
       "profile_url": "https://mister.mundodeportivo.com/users/12165479/ale",
       "displayed_points": 828,
       "points_status": "single_visible_value",
       "score_candidates": [
         {
           "class": "played",
-          "text": "16 jugadores\n                                            · € 179.703.000",
+          "text": "16 jugadores\n                                            · € 180.860.000",
           "value": null
         },
         {
@@ -1506,14 +1384,14 @@
     {
       "user_id": "13390634",
       "name": "Samuhg22",
-      "displayed_euro_value": 149773000,
+      "displayed_euro_value": 163824000,
       "profile_url": "https://mister.mundodeportivo.com/users/13390634/samuhg22",
       "displayed_points": 732,
       "points_status": "single_visible_value",
       "score_candidates": [
         {
           "class": "played",
-          "text": "17 jugadores\n                                            · € 149.773.000",
+          "text": "19 jugadores\n                                            · € 163.824.000",
           "value": null
         },
         {
@@ -1527,14 +1405,14 @@
     {
       "user_id": "12165510",
       "name": "DRSeven",
-      "displayed_euro_value": 170544000,
+      "displayed_euro_value": 171903000,
       "profile_url": "https://mister.mundodeportivo.com/users/12165510/drseven",
       "displayed_points": 637,
       "points_status": "single_visible_value",
       "score_candidates": [
         {
           "class": "played",
-          "text": "19 jugadores\n                                            · € 170.544.000",
+          "text": "19 jugadores\n                                            · € 171.903.000",
           "value": null
         },
         {
@@ -1548,14 +1426,14 @@
     {
       "user_id": "12189231",
       "name": "Adam Panyiczki",
-      "displayed_euro_value": 109638000,
+      "displayed_euro_value": 110939000,
       "profile_url": "https://mister.mundodeportivo.com/users/12189231/adam-panyiczki",
       "displayed_points": 602,
       "points_status": "single_visible_value",
       "score_candidates": [
         {
           "class": "played",
-          "text": "12 jugadores\n                                            · € 109.638.000",
+          "text": "12 jugadores\n                                            · € 110.939.000",
           "value": null
         },
         {
@@ -1569,14 +1447,14 @@
     {
       "user_id": "13370206",
       "name": "Enrique",
-      "displayed_euro_value": 66633000,
+      "displayed_euro_value": 66474000,
       "profile_url": "https://mister.mundodeportivo.com/users/13370206/enrique",
       "displayed_points": 515,
       "points_status": "single_visible_value",
       "score_candidates": [
         {
           "class": "played",
-          "text": "14 jugadores\n                                            · € 66.633.000",
+          "text": "14 jugadores\n                                            · € 66.474.000",
           "value": null
         },
         {
@@ -1590,14 +1468,14 @@
     {
       "user_id": "15479078",
       "name": "José Luis",
-      "displayed_euro_value": 60150000,
+      "displayed_euro_value": 60467000,
       "profile_url": "https://mister.mundodeportivo.com/users/15479078/jose-luis",
       "displayed_points": 475,
       "points_status": "single_visible_value",
       "score_candidates": [
         {
           "class": "played",
-          "text": "12 jugadores\n                                            · € 60.150.000",
+          "text": "12 jugadores\n                                            · € 60.467.000",
           "value": null
         },
         {
@@ -1611,14 +1489,14 @@
     {
       "user_id": "15441764",
       "name": "fernando mg99",
-      "displayed_euro_value": 37952000,
+      "displayed_euro_value": 37770000,
       "profile_url": "https://mister.mundodeportivo.com/users/15441764/fernando-mg99",
       "displayed_points": 341,
       "points_status": "single_visible_value",
       "score_candidates": [
         {
           "class": "played",
-          "text": "13 jugadores\n                                            · € 37.952.000",
+          "text": "13 jugadores\n                                            · € 37.770.000",
           "value": null
         },
         {
@@ -1630,16 +1508,16 @@
       "displayed_points_delta_since_previous_snapshot": 0
     }
   ],
-  "feed_event_count": 152,
-  "effective_feed_event_count": 152,
-  "current_feed_transfer_count": 186,
-  "pre_sanitize_consolidated_transfer_count": 1033,
-  "consolidated_transfer_count": 1031,
+  "feed_event_count": 148,
+  "effective_feed_event_count": 148,
+  "current_feed_transfer_count": 182,
+  "pre_sanitize_consolidated_transfer_count": 1035,
+  "consolidated_transfer_count": 1033,
   "transfer_history_persistent": true,
   "transfer_integrity": {
     "status": "ok",
-    "input_transfer_count": 1033,
-    "economic_transfer_count": 1031,
+    "input_transfer_count": 1035,
+    "economic_transfer_count": 1033,
     "duplicate_ownership_rows_skipped": 2,
     "duplicate_ownership_rows": [
       {
@@ -58748,6 +58626,26 @@
       "price": 5714800,
       "id_user1": 1513537,
       "id_user2": 0
+    },
+    {
+      "created": "2026-12-04 05:00:17",
+      "id_transfer": 561806181,
+      "player_id": "29403",
+      "from": "Mister",
+      "to": "Samuhg22",
+      "price": 3555555,
+      "id_user1": 0,
+      "id_user2": 1732719
+    },
+    {
+      "created": "2026-12-04 05:00:17",
+      "id_transfer": 561806190,
+      "player_id": "70941",
+      "from": "Mister",
+      "to": "Samuhg22",
+      "price": 8988888,
+      "id_user1": 0,
+      "id_user2": 1732719
     }
   ],
   "estimated_rival_balances": [
@@ -60788,9 +60686,9 @@
         }
       ],
       "operation_count": 290,
-      "team_value": 179703000,
-      "max_negative_balance_from_25pct_rule": -44925750,
-      "remaining_debt_capacity_if_estimate_were_true": 46353290,
+      "team_value": 180860000,
+      "max_negative_balance_from_25pct_rule": -45215000,
+      "remaining_debt_capacity_if_estimate_were_true": 46642540,
       "valid_by_25pct_debt_rule": true,
       "usable_estimated_balance": 1427540,
       "actual_balance": 1427540,
@@ -60809,7 +60707,7 @@
     },
     {
       "name": "Samuhg22",
-      "estimated_balance": 13293148,
+      "estimated_balance": 748705,
       "ledger": [
         {
           "created": "2026-08-09 05:00:24",
@@ -62740,22 +62638,34 @@
           }
         },
         {
+          "created": "2026-12-04 05:00:17",
+          "type": "purchase",
+          "amount": -3555555,
+          "detail": "Pathé Ciss"
+        },
+        {
+          "created": "2026-12-04 05:00:17",
+          "type": "purchase",
+          "amount": -8988888,
+          "detail": "Bil Nsongo"
+        },
+        {
           "created": "current_snapshot",
           "type": "active_clause_balance_investment",
           "amount": -5055355,
           "detail": null
         }
       ],
-      "operation_count": 271,
-      "team_value": 149773000,
-      "max_negative_balance_from_25pct_rule": -37443250,
-      "remaining_debt_capacity_if_estimate_were_true": 50736398,
+      "operation_count": 273,
+      "team_value": 163824000,
+      "max_negative_balance_from_25pct_rule": -40956000,
+      "remaining_debt_capacity_if_estimate_were_true": 41704705,
       "valid_by_25pct_debt_rule": true,
-      "usable_estimated_balance": 13293148,
+      "usable_estimated_balance": 748705,
       "active_clause_balance_investment_min": 5055355,
       "active_clause_balance_investment_max": 5055355,
-      "estimated_balance_min": 13293148,
-      "estimated_balance_max": 13293148,
+      "estimated_balance_min": 748705,
+      "estimated_balance_max": 748705,
       "estimated_balance_exact": true,
       "gameweek_payment_total_applied": 27995000,
       "other_feed_cash_total_applied": 2450000,
@@ -64846,9 +64756,9 @@
         }
       ],
       "operation_count": 281,
-      "team_value": 170544000,
-      "max_negative_balance_from_25pct_rule": -42636000,
-      "remaining_debt_capacity_if_estimate_were_true": 57890950,
+      "team_value": 171903000,
+      "max_negative_balance_from_25pct_rule": -42975750,
+      "remaining_debt_capacity_if_estimate_were_true": 58230700,
       "valid_by_25pct_debt_rule": true,
       "usable_estimated_balance": 15254950,
       "active_clause_balance_investment_min": 7174800,
@@ -66018,9 +65928,9 @@
         }
       ],
       "operation_count": 141,
-      "team_value": 109638000,
-      "max_negative_balance_from_25pct_rule": -27409500,
-      "remaining_debt_capacity_if_estimate_were_true": 39145918,
+      "team_value": 110939000,
+      "max_negative_balance_from_25pct_rule": -27734750,
+      "remaining_debt_capacity_if_estimate_were_true": 39471168,
       "valid_by_25pct_debt_rule": true,
       "usable_estimated_balance": 11736418,
       "active_clause_balance_investment_min": 16818841,
@@ -66929,9 +66839,9 @@
         }
       ],
       "operation_count": 101,
-      "team_value": 66633000,
-      "max_negative_balance_from_25pct_rule": -16658250,
-      "remaining_debt_capacity_if_estimate_were_true": 23650254,
+      "team_value": 66474000,
+      "max_negative_balance_from_25pct_rule": -16618500,
+      "remaining_debt_capacity_if_estimate_were_true": 23610504,
       "valid_by_25pct_debt_rule": true,
       "usable_estimated_balance": 6992004,
       "active_clause_balance_investment_min": 707400,
@@ -67966,9 +67876,9 @@
         }
       ],
       "operation_count": 132,
-      "team_value": 60150000,
-      "max_negative_balance_from_25pct_rule": -15037500,
-      "remaining_debt_capacity_if_estimate_were_true": 39320806,
+      "team_value": 60467000,
+      "max_negative_balance_from_25pct_rule": -15116750,
+      "remaining_debt_capacity_if_estimate_were_true": 39400056,
       "valid_by_25pct_debt_rule": true,
       "usable_estimated_balance": 24283306,
       "active_clause_balance_investment_min": 0,
@@ -68457,9 +68367,9 @@
         }
       ],
       "operation_count": 41,
-      "team_value": 37952000,
-      "max_negative_balance_from_25pct_rule": -9488000,
-      "remaining_debt_capacity_if_estimate_were_true": 26345400,
+      "team_value": 37770000,
+      "max_negative_balance_from_25pct_rule": -9442500,
+      "remaining_debt_capacity_if_estimate_were_true": 26299900,
       "valid_by_25pct_debt_rule": true,
       "usable_estimated_balance": 16857400,
       "active_clause_balance_investment_min": 0,
@@ -68491,10 +68401,10 @@
           "player_id": "213",
           "name": "S. Dimitrievski",
           "position": null,
-          "market_value": 7690000,
+          "market_value": 7808000,
           "acquisition_cost": 5469000,
-          "clause_reference_value": 7690000,
-          "clause_value": 11535000,
+          "clause_reference_value": 7808000,
+          "clause_value": 11712000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68510,7 +68420,7 @@
           "player_id": "1385821",
           "name": "C. Romero",
           "position": null,
-          "market_value": 12040000,
+          "market_value": 11991000,
           "acquisition_cost": 13056000,
           "clause_reference_value": 13056000,
           "clause_value": 19584000,
@@ -68529,10 +68439,10 @@
           "player_id": "1713",
           "name": "F. Lejeune",
           "position": null,
-          "market_value": 7413000,
+          "market_value": 7556000,
           "acquisition_cost": 6666667,
-          "clause_reference_value": 7413000,
-          "clause_value": 11119500,
+          "clause_reference_value": 7556000,
+          "clause_value": 11334000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68548,10 +68458,10 @@
           "player_id": "59506",
           "name": "J. Rodríguez",
           "position": null,
-          "market_value": 3197000,
+          "market_value": 3252000,
           "acquisition_cost": 1526000,
-          "clause_reference_value": 3197000,
-          "clause_value": 4795500,
+          "clause_reference_value": 3252000,
+          "clause_value": 4878000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68567,10 +68477,10 @@
           "player_id": "4836184",
           "name": "J. Belocian",
           "position": null,
-          "market_value": 1919000,
+          "market_value": 2002000,
           "acquisition_cost": 832000,
-          "clause_reference_value": 1919000,
-          "clause_value": 3838000,
+          "clause_reference_value": 2002000,
+          "clause_value": 4004000,
           "clause_percent": 100,
           "clause_level": 1,
           "active_balance_investment": 166400,
@@ -68596,10 +68506,10 @@
           "player_id": "68652",
           "name": "V. Koski",
           "position": null,
-          "market_value": 3054000,
+          "market_value": 3146000,
           "acquisition_cost": 2952000,
-          "clause_reference_value": 3054000,
-          "clause_value": 4581000,
+          "clause_reference_value": 3146000,
+          "clause_value": 4719000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68615,7 +68525,7 @@
           "player_id": "7024",
           "name": "F. Valverde",
           "position": null,
-          "market_value": 15268000,
+          "market_value": 15294000,
           "acquisition_cost": 16450002,
           "clause_reference_value": 16450002,
           "clause_value": 32900004,
@@ -68644,10 +68554,10 @@
           "player_id": "70255",
           "name": "I. Luque",
           "position": null,
-          "market_value": 1316000,
+          "market_value": 1360000,
           "acquisition_cost": 1267000,
-          "clause_reference_value": 1316000,
-          "clause_value": 1974000,
+          "clause_reference_value": 1360000,
+          "clause_value": 2040000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68663,10 +68573,10 @@
           "player_id": "340",
           "name": "Isco",
           "position": null,
-          "market_value": 15072000,
+          "market_value": 15134000,
           "acquisition_cost": 10263000,
-          "clause_reference_value": 15072000,
-          "clause_value": 30144000,
+          "clause_reference_value": 15134000,
+          "clause_value": 30268000,
           "clause_percent": 100,
           "clause_level": 1,
           "active_balance_investment": 2439400,
@@ -68692,7 +68602,7 @@
           "player_id": "22604",
           "name": "I. Vicente",
           "position": null,
-          "market_value": 13108000,
+          "market_value": 13233000,
           "acquisition_cost": 13666667,
           "clause_reference_value": 13666667,
           "clause_value": 20500001,
@@ -68711,10 +68621,10 @@
           "player_id": "58820",
           "name": "M. Casadó",
           "position": null,
-          "market_value": 1553000,
+          "market_value": 1609000,
           "acquisition_cost": 1144445,
-          "clause_reference_value": 1553000,
-          "clause_value": 2329500,
+          "clause_reference_value": 1609000,
+          "clause_value": 2413500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68730,10 +68640,10 @@
           "player_id": "616",
           "name": "R. Hernández",
           "position": null,
-          "market_value": 16647000,
+          "market_value": 16722000,
           "acquisition_cost": 14444445,
-          "clause_reference_value": 16647000,
-          "clause_value": 49941000,
+          "clause_reference_value": 16722000,
+          "clause_value": 50166000,
           "clause_percent": 200,
           "clause_level": 3,
           "active_balance_investment": 9314689,
@@ -68775,7 +68685,7 @@
           "player_id": "52375",
           "name": "L. Yamal",
           "position": null,
-          "market_value": 25164000,
+          "market_value": 25176000,
           "acquisition_cost": 33333334,
           "clause_reference_value": 33333334,
           "clause_value": 100000002,
@@ -68820,7 +68730,7 @@
           "player_id": "48657",
           "name": "Raphinha",
           "position": null,
-          "market_value": 22584000,
+          "market_value": 22641000,
           "acquisition_cost": 31111112,
           "clause_reference_value": 31111112,
           "clause_value": 77777780,
@@ -68857,7 +68767,7 @@
           "player_id": "62904",
           "name": "Y. Diomande",
           "position": null,
-          "market_value": 18759000,
+          "market_value": 18841000,
           "acquisition_cost": 26272500,
           "clause_reference_value": 26272500,
           "clause_value": 39408750,
@@ -68876,10 +68786,10 @@
           "player_id": "71616",
           "name": "Y. Zabiri",
           "position": null,
-          "market_value": 14919000,
+          "market_value": 15095000,
           "acquisition_cost": 3742000,
-          "clause_reference_value": 14919000,
-          "clause_value": 29838000,
+          "clause_reference_value": 15095000,
+          "clause_value": 30190000,
           "clause_percent": 100,
           "clause_level": 1,
           "active_balance_investment": 880200,
@@ -68906,8 +68816,8 @@
     {
       "name": "Samuhg22",
       "user_id": "13390634",
-      "roster_cards_detected": 17,
-      "clause_players_detected": 17,
+      "roster_cards_detected": 19,
+      "clause_players_detected": 19,
       "raised_clause_players_detected": 3,
       "active_clause_balance_investment": 5055355,
       "active_clause_balance_investment_min": 5055355,
@@ -68918,10 +68828,10 @@
           "player_id": "30444",
           "name": "L. Román",
           "position": null,
-          "market_value": 6350000,
+          "market_value": 6395000,
           "acquisition_cost": 6333333,
-          "clause_reference_value": 6350000,
-          "clause_value": 9525000,
+          "clause_reference_value": 6395000,
+          "clause_value": 9592500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68937,10 +68847,10 @@
           "player_id": "25621",
           "name": "A. Rațiu",
           "position": null,
-          "market_value": 9274000,
+          "market_value": 9406000,
           "acquisition_cost": 8888888,
-          "clause_reference_value": 9274000,
-          "clause_value": 13911000,
+          "clause_reference_value": 9406000,
+          "clause_value": 14109000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68956,10 +68866,10 @@
           "player_id": "1719",
           "name": "A. Mandi",
           "position": null,
-          "market_value": 2643000,
+          "market_value": 2690000,
           "acquisition_cost": 2444444,
-          "clause_reference_value": 2643000,
-          "clause_value": 3964500,
+          "clause_reference_value": 2690000,
+          "clause_value": 4035000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68975,10 +68885,10 @@
           "player_id": "55738",
           "name": "C. Tárrega",
           "position": null,
-          "market_value": 4127000,
+          "market_value": 4283000,
           "acquisition_cost": 2222222,
-          "clause_reference_value": 4127000,
-          "clause_value": 6190500,
+          "clause_reference_value": 4283000,
+          "clause_value": 6424500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -68994,10 +68904,10 @@
           "player_id": "59533",
           "name": "G. Martín",
           "position": null,
-          "market_value": 12319000,
+          "market_value": 12433000,
           "acquisition_cost": 11777777,
-          "clause_reference_value": 12319000,
-          "clause_value": 24638000,
+          "clause_reference_value": 12433000,
+          "clause_value": 24866000,
           "clause_percent": 100,
           "clause_level": 1,
           "active_balance_investment": 2355555,
@@ -69023,7 +68933,7 @@
           "player_id": "24792",
           "name": "J. Iglesias",
           "position": null,
-          "market_value": 10335000,
+          "market_value": 10416000,
           "acquisition_cost": 10444444,
           "clause_reference_value": 10444444,
           "clause_value": 15666666,
@@ -69042,10 +68952,10 @@
           "player_id": "49424",
           "name": "K. Salas",
           "position": null,
-          "market_value": 10433000,
+          "market_value": 10539000,
           "acquisition_cost": 4888888,
-          "clause_reference_value": 10433000,
-          "clause_value": 26082500,
+          "clause_reference_value": 10539000,
+          "clause_value": 26347500,
           "clause_percent": 150,
           "clause_level": 2,
           "active_balance_investment": 2398000,
@@ -69079,10 +68989,10 @@
           "player_id": "11472",
           "name": "L. Cabrera",
           "position": null,
-          "market_value": 7807000,
+          "market_value": 7928000,
           "acquisition_cost": 6666666,
-          "clause_reference_value": 7807000,
-          "clause_value": 11710500,
+          "clause_reference_value": 7928000,
+          "clause_value": 11892000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69098,10 +69008,10 @@
           "player_id": "3849388",
           "name": "M. Sarr",
           "position": null,
-          "market_value": 3873000,
+          "market_value": 3957000,
           "acquisition_cost": 3666666,
-          "clause_reference_value": 3873000,
-          "clause_value": 5809500,
+          "clause_reference_value": 3957000,
+          "clause_value": 5935500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69117,10 +69027,10 @@
           "player_id": "59499",
           "name": "N. Souza",
           "position": null,
-          "market_value": 12876000,
+          "market_value": 12921000,
           "acquisition_cost": 11666666,
-          "clause_reference_value": 12876000,
-          "clause_value": 19314000,
+          "clause_reference_value": 12921000,
+          "clause_value": 19381500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69136,10 +69046,10 @@
           "player_id": "58980",
           "name": "V. Rosier",
           "position": null,
-          "market_value": 2467000,
+          "market_value": 2565000,
           "acquisition_cost": 1888888,
-          "clause_reference_value": 2467000,
-          "clause_value": 3700500,
+          "clause_reference_value": 2565000,
+          "clause_value": 3847500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69155,7 +69065,7 @@
           "player_id": "6034",
           "name": "E. Expósito",
           "position": null,
-          "market_value": 9983000,
+          "market_value": 10055000,
           "acquisition_cost": 15555555,
           "clause_reference_value": 15555555,
           "clause_value": 23333333,
@@ -69174,10 +69084,10 @@
           "player_id": "27517",
           "name": "I. Palazón",
           "position": null,
-          "market_value": 3509000,
+          "market_value": 3643000,
           "acquisition_cost": 3333333,
-          "clause_reference_value": 3509000,
-          "clause_value": 5263500,
+          "clause_reference_value": 3643000,
+          "clause_value": 5464500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69193,10 +69103,10 @@
           "player_id": "208",
           "name": "M. Gómez",
           "position": null,
-          "market_value": 3667000,
+          "market_value": 3816000,
           "acquisition_cost": 1333333,
-          "clause_reference_value": 3667000,
-          "clause_value": 7334000,
+          "clause_reference_value": 3816000,
+          "clause_value": 7632000,
           "clause_percent": 100,
           "clause_level": 1,
           "active_balance_investment": 301800,
@@ -69219,10 +69129,29 @@
           "investment_ledger_episode": "13390634|208|2026-11-01 05:00:20|1333333"
         },
         {
+          "player_id": "29403",
+          "name": "P. Ciss",
+          "position": null,
+          "market_value": 3576000,
+          "acquisition_cost": 3555555,
+          "clause_reference_value": 3576000,
+          "clause_value": 5364000,
+          "clause_percent": 50,
+          "clause_level": 0,
+          "active_balance_investment": 0,
+          "active_balance_investment_min": 0,
+          "active_balance_investment_max": 0,
+          "active_balance_investment_exact": true,
+          "step_investments": [],
+          "investment_capture_source": "historical_clause_ledger",
+          "step_investment_bounds": [],
+          "investment_ledger_episode": "13390634|29403|2026-12-04 05:00:17|3555555"
+        },
+        {
           "player_id": "70638",
           "name": "A. Gordon",
           "position": null,
-          "market_value": 15798000,
+          "market_value": 15861000,
           "acquisition_cost": 16111111,
           "clause_reference_value": 16111111,
           "clause_value": 24166667,
@@ -69238,13 +69167,32 @@
           "investment_ledger_episode": "13390634|70638|2026-11-30 05:00:18|16111111"
         },
         {
+          "player_id": "70941",
+          "name": "B. Nsongo",
+          "position": null,
+          "market_value": 9024000,
+          "acquisition_cost": 8988888,
+          "clause_reference_value": 9024000,
+          "clause_value": 13536000,
+          "clause_percent": 50,
+          "clause_level": 0,
+          "active_balance_investment": 0,
+          "active_balance_investment_min": 0,
+          "active_balance_investment_max": 0,
+          "active_balance_investment_exact": true,
+          "step_investments": [],
+          "investment_capture_source": "historical_clause_ledger",
+          "step_investment_bounds": [],
+          "investment_ledger_episode": "13390634|70941|2026-12-04 05:00:17|8988888"
+        },
+        {
           "player_id": "10967",
           "name": "G. Guedes",
           "position": null,
-          "market_value": 9082000,
+          "market_value": 9070000,
           "acquisition_cost": 6555555,
-          "clause_reference_value": 9082000,
-          "clause_value": 13623000,
+          "clause_reference_value": 9070000,
+          "clause_value": 13605000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69260,7 +69208,7 @@
           "player_id": "58954",
           "name": "K. Mbappé",
           "position": null,
-          "market_value": 25230000,
+          "market_value": 25246000,
           "acquisition_cost": 66300000,
           "clause_reference_value": 66300000,
           "clause_value": 99450000,
@@ -69292,10 +69240,10 @@
           "player_id": "53111",
           "name": "Á. Valles",
           "position": null,
-          "market_value": 14875000,
+          "market_value": 14861000,
           "acquisition_cost": null,
-          "clause_reference_value": 14875000,
-          "clause_value": 29750000,
+          "clause_reference_value": 14861000,
+          "clause_value": 29722000,
           "clause_percent": 100,
           "clause_level": 1,
           "active_balance_investment": 2684400,
@@ -69321,10 +69269,10 @@
           "player_id": "71021",
           "name": "A. Grimaldo",
           "position": null,
-          "market_value": 15468000,
+          "market_value": 15539000,
           "acquisition_cost": 10715000,
-          "clause_reference_value": 15468000,
-          "clause_value": 30936000,
+          "clause_reference_value": 15539000,
+          "clause_value": 31078000,
           "clause_percent": 100,
           "clause_level": 1,
           "active_balance_investment": 3029200,
@@ -69350,7 +69298,7 @@
           "player_id": "64031",
           "name": "H. Rincón",
           "position": null,
-          "market_value": 2535000,
+          "market_value": 2620000,
           "acquisition_cost": 3183000,
           "clause_reference_value": 3183000,
           "clause_value": 4774500,
@@ -69369,10 +69317,10 @@
           "player_id": "15107",
           "name": "M. Cucurella",
           "position": null,
-          "market_value": 10943000,
+          "market_value": 11000000,
           "acquisition_cost": 10212000,
-          "clause_reference_value": 10943000,
-          "clause_value": 16414500,
+          "clause_reference_value": 11000000,
+          "clause_value": 16500000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69388,10 +69336,10 @@
           "player_id": "60858",
           "name": "P. Ramón",
           "position": null,
-          "market_value": 2240000,
+          "market_value": 2315000,
           "acquisition_cost": 1612000,
-          "clause_reference_value": 2240000,
-          "clause_value": 3360000,
+          "clause_reference_value": 2315000,
+          "clause_value": 3472500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69407,10 +69355,10 @@
           "player_id": "71140",
           "name": "Q. Hartman",
           "position": null,
-          "market_value": 1281000,
+          "market_value": 1329000,
           "acquisition_cost": 1005000,
-          "clause_reference_value": 1281000,
-          "clause_value": 1921500,
+          "clause_reference_value": 1329000,
+          "clause_value": 1993500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69426,7 +69374,7 @@
           "player_id": "22502",
           "name": "A. Baena",
           "position": null,
-          "market_value": 17501000,
+          "market_value": 17579000,
           "acquisition_cost": 19525000,
           "clause_reference_value": 19525000,
           "clause_value": 29287500,
@@ -69445,10 +69393,10 @@
           "player_id": "25867",
           "name": "A. Blanco",
           "position": null,
-          "market_value": 5929000,
+          "market_value": 6015000,
           "acquisition_cost": 5415000,
-          "clause_reference_value": 5929000,
-          "clause_value": 8893500,
+          "clause_reference_value": 6015000,
+          "clause_value": 9022500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69464,7 +69412,7 @@
           "player_id": "40166",
           "name": "A. Tchouaméni",
           "position": null,
-          "market_value": 9819000,
+          "market_value": 9923000,
           "acquisition_cost": 13602000,
           "clause_reference_value": 13602000,
           "clause_value": 20403000,
@@ -69483,7 +69431,7 @@
           "player_id": "55009",
           "name": "F. López",
           "position": null,
-          "market_value": 19998000,
+          "market_value": 20092000,
           "acquisition_cost": 20112000,
           "clause_reference_value": 20112000,
           "clause_value": 30168000,
@@ -69502,7 +69450,7 @@
           "player_id": "5916",
           "name": "J. Guridi",
           "position": null,
-          "market_value": 477000,
+          "market_value": 536000,
           "acquisition_cost": 565000,
           "clause_reference_value": 565000,
           "clause_value": 1000000,
@@ -69521,10 +69469,10 @@
           "player_id": "3728",
           "name": "M. Roca",
           "position": null,
-          "market_value": 9264000,
+          "market_value": 9358000,
           "acquisition_cost": 8715000,
-          "clause_reference_value": 9264000,
-          "clause_value": 13896000,
+          "clause_reference_value": 9358000,
+          "clause_value": 14037000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69540,10 +69488,10 @@
           "player_id": "60872",
           "name": "R. Vargas",
           "position": null,
-          "market_value": 2743000,
+          "market_value": 2859000,
           "acquisition_cost": 2404000,
-          "clause_reference_value": 2743000,
-          "clause_value": 8229000,
+          "clause_reference_value": 2859000,
+          "clause_value": 8577000,
           "clause_percent": 200,
           "clause_level": 3,
           "active_balance_investment": 1461200,
@@ -69585,7 +69533,7 @@
           "player_id": "4947927",
           "name": "Y. Fofana",
           "position": null,
-          "market_value": 9970000,
+          "market_value": 10156000,
           "acquisition_cost": 10230000,
           "clause_reference_value": 10230000,
           "clause_value": 15345000,
@@ -69604,7 +69552,7 @@
           "player_id": "33734",
           "name": "A. Ezzalzouli",
           "position": null,
-          "market_value": 16285000,
+          "market_value": 16268000,
           "acquisition_cost": 19140000,
           "clause_reference_value": 19140000,
           "clause_value": 28710000,
@@ -69623,10 +69571,10 @@
           "player_id": "12915",
           "name": "C. Hernández",
           "position": null,
-          "market_value": 7007000,
+          "market_value": 7096000,
           "acquisition_cost": 6825000,
-          "clause_reference_value": 7007000,
-          "clause_value": 10510500,
+          "clause_reference_value": 7096000,
+          "clause_value": 10644000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69642,10 +69590,10 @@
           "player_id": "29",
           "name": "I. Williams",
           "position": null,
-          "market_value": 7877000,
+          "market_value": 8011000,
           "acquisition_cost": 6666000,
-          "clause_reference_value": 7877000,
-          "clause_value": 11815500,
+          "clause_reference_value": 8011000,
+          "clause_value": 12016500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69661,7 +69609,7 @@
           "player_id": "14432",
           "name": "J. Puado",
           "position": null,
-          "market_value": 1143000,
+          "market_value": 1164000,
           "acquisition_cost": 1212000,
           "clause_reference_value": 1212000,
           "clause_value": 1818000,
@@ -69680,7 +69628,7 @@
           "player_id": "564",
           "name": "M. Oyarzabal",
           "position": null,
-          "market_value": 15189000,
+          "market_value": 15182000,
           "acquisition_cost": 16120000,
           "clause_reference_value": 16120000,
           "clause_value": 24180000,
@@ -69712,10 +69660,10 @@
           "player_id": "29167",
           "name": "Á. Fortuño",
           "position": null,
-          "market_value": 5536000,
+          "market_value": 5666000,
           "acquisition_cost": 5640000,
-          "clause_reference_value": 5640000,
-          "clause_value": 16920000,
+          "clause_reference_value": 5666000,
+          "clause_value": 16998000,
           "clause_percent": 200,
           "clause_level": 3,
           "active_balance_investment": 3384000,
@@ -69757,7 +69705,7 @@
           "player_id": "63",
           "name": "M. Bartra",
           "position": null,
-          "market_value": 10858000,
+          "market_value": 10933000,
           "acquisition_cost": 11444650,
           "clause_reference_value": 11444650,
           "clause_value": 22889300,
@@ -69786,10 +69734,10 @@
           "player_id": "29163",
           "name": "O. El Hilali",
           "position": null,
-          "market_value": 9165000,
+          "market_value": 9344000,
           "acquisition_cost": 7731100,
-          "clause_reference_value": 9165000,
-          "clause_value": 13747500,
+          "clause_reference_value": 9344000,
+          "clause_value": 14016000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69805,10 +69753,10 @@
           "player_id": "25630",
           "name": "V. Chust",
           "position": null,
-          "market_value": 6620000,
+          "market_value": 6732000,
           "acquisition_cost": 4482000,
-          "clause_reference_value": 6620000,
-          "clause_value": 9930000,
+          "clause_reference_value": 6732000,
+          "clause_value": 10098000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69824,10 +69772,10 @@
           "player_id": "5521760",
           "name": "A. Santiago",
           "position": null,
-          "market_value": 1922000,
+          "market_value": 1979000,
           "acquisition_cost": 1355890,
-          "clause_reference_value": 1922000,
-          "clause_value": 6727000,
+          "clause_reference_value": 1979000,
+          "clause_value": 6926500,
           "clause_percent": 250,
           "clause_level": 4,
           "active_balance_investment": 1084712,
@@ -69877,7 +69825,7 @@
           "player_id": "54817",
           "name": "A. Güler",
           "position": null,
-          "market_value": 19677000,
+          "market_value": 19788000,
           "acquisition_cost": 37749997,
           "clause_reference_value": 37749997,
           "clause_value": 75499994,
@@ -69906,10 +69854,10 @@
           "player_id": "65136",
           "name": "F. Redondo",
           "position": null,
-          "market_value": 1673000,
+          "market_value": 1667000,
           "acquisition_cost": 260000,
-          "clause_reference_value": 1673000,
-          "clause_value": 2509500,
+          "clause_reference_value": 1667000,
+          "clause_value": 2500500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -69925,7 +69873,7 @@
           "player_id": "4836173",
           "name": "F. Correia",
           "position": null,
-          "market_value": 8716000,
+          "market_value": 8919000,
           "acquisition_cost": 10221298,
           "clause_reference_value": 10221298,
           "clause_value": 15331947,
@@ -69944,7 +69892,7 @@
           "player_id": "20141",
           "name": "G. Valera",
           "position": null,
-          "market_value": 8934000,
+          "market_value": 9061000,
           "acquisition_cost": 9236040,
           "clause_reference_value": 9236040,
           "clause_value": 13854060,
@@ -69963,10 +69911,10 @@
           "player_id": "59371",
           "name": "L. Sučić",
           "position": null,
-          "market_value": 13028000,
+          "market_value": 13149000,
           "acquisition_cost": 10712500,
-          "clause_reference_value": 13028000,
-          "clause_value": 26056000,
+          "clause_reference_value": 13149000,
+          "clause_value": 26298000,
           "clause_percent": 100,
           "clause_level": 1,
           "active_balance_investment": 2511200,
@@ -69992,10 +69940,10 @@
           "player_id": "1762",
           "name": "Á. Berenguer",
           "position": null,
-          "market_value": 10327000,
+          "market_value": 10379000,
           "acquisition_cost": 9774000,
-          "clause_reference_value": 10327000,
-          "clause_value": 15490500,
+          "clause_reference_value": 10379000,
+          "clause_value": 15568500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70011,7 +69959,7 @@
           "player_id": "24789",
           "name": "N. Williams",
           "position": null,
-          "market_value": 13182000,
+          "market_value": 13322000,
           "acquisition_cost": 17938500,
           "clause_reference_value": 17938500,
           "clause_value": 26907750,
@@ -70043,7 +69991,7 @@
           "player_id": "65111",
           "name": "O. Vlachodimos",
           "position": null,
-          "market_value": 4112000,
+          "market_value": 4094000,
           "acquisition_cost": 7542000,
           "clause_reference_value": 7542000,
           "clause_value": 11313000,
@@ -70062,10 +70010,10 @@
           "player_id": "64459",
           "name": "D. Hancko",
           "position": null,
-          "market_value": 12075000,
+          "market_value": 12131000,
           "acquisition_cost": 11798000,
-          "clause_reference_value": 12075000,
-          "clause_value": 18112500,
+          "clause_reference_value": 12131000,
+          "clause_value": 18196500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70081,10 +70029,10 @@
           "player_id": "56971",
           "name": "H. Fort",
           "position": null,
-          "market_value": 1212000,
+          "market_value": 1227000,
           "acquisition_cost": 1178000,
-          "clause_reference_value": 1212000,
-          "clause_value": 1818000,
+          "clause_reference_value": 1227000,
+          "clause_value": 1840500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70100,9 +70048,9 @@
           "player_id": "70935",
           "name": "J. Salinas",
           "position": null,
-          "market_value": 1677000,
+          "market_value": 1680000,
           "acquisition_cost": null,
-          "clause_reference_value": 1677000,
+          "clause_reference_value": 1680000,
           "clause_value": 4452000,
           "clause_percent": 50,
           "clause_level": 0,
@@ -70119,10 +70067,10 @@
           "player_id": "60919",
           "name": "Y. Lago",
           "position": null,
-          "market_value": 5035000,
+          "market_value": 4943000,
           "acquisition_cost": 1768500,
-          "clause_reference_value": 5035000,
-          "clause_value": 12587500,
+          "clause_reference_value": 4943000,
+          "clause_value": 12357500,
           "clause_percent": 150,
           "clause_level": 2,
           "active_balance_investment": 707400,
@@ -70156,7 +70104,7 @@
           "player_id": "65475",
           "name": "A. Osambela",
           "position": null,
-          "market_value": 172000,
+          "market_value": 160000,
           "acquisition_cost": 212000,
           "clause_reference_value": 212000,
           "clause_value": 1000000,
@@ -70175,9 +70123,9 @@
           "player_id": "28776",
           "name": "B. Turrientes",
           "position": null,
-          "market_value": 1068000,
+          "market_value": 1054000,
           "acquisition_cost": null,
-          "clause_reference_value": 1068000,
+          "clause_reference_value": 1054000,
           "clause_value": 2998500,
           "clause_percent": 50,
           "clause_level": 0,
@@ -70194,10 +70142,10 @@
           "player_id": "29222",
           "name": "G. Simeone",
           "position": null,
-          "market_value": 15133000,
+          "market_value": 15148000,
           "acquisition_cost": 10295000,
-          "clause_reference_value": 15133000,
-          "clause_value": 22699500,
+          "clause_reference_value": 15148000,
+          "clause_value": 22722000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70213,7 +70161,7 @@
           "player_id": "33726",
           "name": "H. Álvarez",
           "position": null,
-          "market_value": 472000,
+          "market_value": 505000,
           "acquisition_cost": 1316000,
           "clause_reference_value": 1316000,
           "clause_value": 1974000,
@@ -70232,10 +70180,10 @@
           "player_id": "66706",
           "name": "J. Hernandez",
           "position": null,
-          "market_value": 5796000,
+          "market_value": 5706000,
           "acquisition_cost": 5273000,
-          "clause_reference_value": 5796000,
-          "clause_value": 8694000,
+          "clause_reference_value": 5706000,
+          "clause_value": 8559000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70251,7 +70199,7 @@
           "player_id": "28780",
           "name": "L. Cruz",
           "position": null,
-          "market_value": 3017000,
+          "market_value": 2909000,
           "acquisition_cost": 5896000,
           "clause_reference_value": 5896000,
           "clause_value": 8844000,
@@ -70270,10 +70218,10 @@
           "player_id": "64562",
           "name": "N. Deossa",
           "position": null,
-          "market_value": 1594000,
+          "market_value": 1546000,
           "acquisition_cost": 1569000,
-          "clause_reference_value": 1594000,
-          "clause_value": 2391000,
+          "clause_reference_value": 1569000,
+          "clause_value": 2353500,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70289,9 +70237,9 @@
           "player_id": "61092",
           "name": "T. Buchanan",
           "position": null,
-          "market_value": 6134000,
+          "market_value": 6240000,
           "acquisition_cost": null,
-          "clause_reference_value": 6134000,
+          "clause_reference_value": 6240000,
           "clause_value": 9750000,
           "clause_percent": 50,
           "clause_level": 0,
@@ -70308,7 +70256,7 @@
           "player_id": "20449",
           "name": "F. Niño",
           "position": null,
-          "market_value": 9136000,
+          "market_value": 9131000,
           "acquisition_cost": 9991000,
           "clause_reference_value": 9991000,
           "clause_value": 14986500,
@@ -70340,10 +70288,10 @@
           "player_id": "14670",
           "name": "T. Courtois",
           "position": null,
-          "market_value": 12437000,
+          "market_value": 12512000,
           "acquisition_cost": 10388888,
-          "clause_reference_value": 12437000,
-          "clause_value": 18655500,
+          "clause_reference_value": 12512000,
+          "clause_value": 18768000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70359,10 +70307,10 @@
           "player_id": "27333",
           "name": "E. García",
           "position": null,
-          "market_value": 12876000,
+          "market_value": 12982000,
           "acquisition_cost": 12188888,
-          "clause_reference_value": 12876000,
-          "clause_value": 19314000,
+          "clause_reference_value": 12982000,
+          "clause_value": 19473000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70378,10 +70326,10 @@
           "player_id": "5917",
           "name": "I. Zubeldia",
           "position": null,
-          "market_value": 1046000,
+          "market_value": 1008000,
           "acquisition_cost": 888888,
-          "clause_reference_value": 1046000,
-          "clause_value": 1569000,
+          "clause_reference_value": 1008000,
+          "clause_value": 1512000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70397,9 +70345,9 @@
           "player_id": "60210",
           "name": "P. Navarro",
           "position": null,
-          "market_value": 228000,
+          "market_value": 255000,
           "acquisition_cost": 228000,
-          "clause_reference_value": 228000,
+          "clause_reference_value": 255000,
           "clause_value": 1000000,
           "clause_percent": 50,
           "clause_level": 0,
@@ -70416,7 +70364,7 @@
           "player_id": "7011",
           "name": "X. Navarro",
           "position": null,
-          "market_value": 160000,
+          "market_value": 181000,
           "acquisition_cost": 1688888,
           "clause_reference_value": 1688888,
           "clause_value": 2533332,
@@ -70435,7 +70383,7 @@
           "player_id": "53143",
           "name": "A. Rebbach",
           "position": null,
-          "market_value": 665000,
+          "market_value": 712000,
           "acquisition_cost": 2688888,
           "clause_reference_value": 2688888,
           "clause_value": 4033332,
@@ -70454,7 +70402,7 @@
           "player_id": "53098",
           "name": "A. Moleiro",
           "position": null,
-          "market_value": 12211000,
+          "market_value": 12134000,
           "acquisition_cost": 13988888,
           "clause_reference_value": 13988888,
           "clause_value": 20983332,
@@ -70473,10 +70421,10 @@
           "player_id": "17989",
           "name": "J. de Frutos",
           "position": null,
-          "market_value": 8401000,
+          "market_value": 8574000,
           "acquisition_cost": 5988888,
-          "clause_reference_value": 8401000,
-          "clause_value": 12601500,
+          "clause_reference_value": 8574000,
+          "clause_value": 12861000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70492,7 +70440,7 @@
           "player_id": "22668",
           "name": "L. Torró",
           "position": null,
-          "market_value": 167000,
+          "market_value": 160000,
           "acquisition_cost": 328888,
           "clause_reference_value": 328888,
           "clause_value": 1000000,
@@ -70530,7 +70478,7 @@
           "player_id": "71000",
           "name": "R. Rodriguez",
           "position": null,
-          "market_value": 188000,
+          "market_value": 179000,
           "acquisition_cost": 227000,
           "clause_reference_value": 227000,
           "clause_value": 1000000,
@@ -70549,7 +70497,7 @@
           "player_id": "61013",
           "name": "A. Santos",
           "position": null,
-          "market_value": 11611000,
+          "market_value": 11610000,
           "acquisition_cost": 12188888,
           "clause_reference_value": 12188888,
           "clause_value": 18283332,
@@ -70581,10 +70529,10 @@
           "player_id": "63705",
           "name": "I. Radu",
           "position": null,
-          "market_value": 9827000,
+          "market_value": 9726000,
           "acquisition_cost": null,
-          "clause_reference_value": 9827000,
-          "clause_value": 14740500,
+          "clause_reference_value": 9726000,
+          "clause_value": 14589000,
           "clause_percent": 50,
           "clause_level": 0,
           "active_balance_investment": 0,
@@ -70600,7 +70548,7 @@
           "player_id": "48556",
           "name": "A. Christensen",
           "position": null,
-          "market_value": 1030000,
+          "market_value": 1039000,
           "acquisition_cost": 3000000,
           "clause_reference_value": 3000000,
           "clause_value": 4500000,
@@ -70619,9 +70567,9 @@
           "player_id": "71795",
           "name": "Angeliño",
           "position": null,
-          "market_value": 207000,
+          "market_value": 160000,
           "acquisition_cost": null,
-          "clause_reference_value": 207000,
+          "clause_reference_value": 160000,
           "clause_value": 3000000,
           "clause_percent": 50,
           "clause_level": 0,
@@ -70657,9 +70605,9 @@
           "player_id": "31496",
           "name": "H. Bellerín",
           "position": null,
-          "market_value": 4951000,
+          "market_value": 4879000,
           "acquisition_cost": null,
-          "clause_reference_value": 4951000,
+          "clause_reference_value": 4879000,
           "clause_value": 8283000,
           "clause_percent": 50,
           "clause_level": 0,
@@ -70714,7 +70662,7 @@
           "player_id": "59484",
           "name": "M. Bernal",
           "position": null,
-          "market_value": 5844000,
+          "market_value": 5734000,
           "acquisition_cost": 11000000,
           "clause_reference_value": 11000000,
           "clause_value": 16500000,
@@ -70752,7 +70700,7 @@
           "player_id": "17568",
           "name": "P. Lozano",
           "position": null,
-          "market_value": 929000,
+          "market_value": 985000,
           "acquisition_cost": 1300000,
           "clause_reference_value": 1300000,
           "clause_value": 1950000,
@@ -70771,9 +70719,9 @@
           "player_id": "23147",
           "name": "T. Morente",
           "position": null,
-          "market_value": 192000,
+          "market_value": 171000,
           "acquisition_cost": null,
-          "clause_reference_value": 192000,
+          "clause_reference_value": 171000,
           "clause_value": 1050000,
           "clause_percent": 50,
           "clause_level": 0,
@@ -70790,9 +70738,9 @@
           "player_id": "65704",
           "name": "G. Mikautadze",
           "position": null,
-          "market_value": 10566000,
+          "market_value": 10653000,
           "acquisition_cost": null,
-          "clause_reference_value": 10566000,
+          "clause_reference_value": 10653000,
           "clause_value": 21142500,
           "clause_percent": 50,
           "clause_level": 0,
@@ -70809,9 +70757,9 @@
           "player_id": "70940",
           "name": "Z. Eddahchouri",
           "position": null,
-          "market_value": 266000,
+          "market_value": 283000,
           "acquisition_cost": null,
-          "clause_reference_value": 266000,
+          "clause_reference_value": 283000,
           "clause_value": 2056500,
           "clause_percent": 50,
           "clause_level": 0,
@@ -70835,15 +70783,19 @@
   "market_evolution": {
     "status": "partial",
     "daily_matched_free_market": 16,
-    "weekly_matched_free_market": 15,
+    "weekly_matched_free_market": 14,
     "free_market_players": 16,
-    "daily_zero_inferred_free_market": 1,
-    "daily_zero_inferred_all_players": 1,
+    "daily_zero_inferred_free_market": 2,
+    "daily_zero_inferred_all_players": 2,
     "missing_daily_free_market": [],
     "missing_weekly_free_market": [
       {
-        "player_id": "3688394",
-        "name": "K. van Oevelen"
+        "player_id": "70927",
+        "name": "G. Guliashvili"
+      },
+      {
+        "player_id": "71132",
+        "name": "F. Bernal"
       }
     ],
     "source": "Mister ajax/sw/market; unchanged day players inferred as exact 0 only when present in week response"
@@ -70876,11 +70828,72 @@
     "projected_squad_if_all_active_bids_win": null,
     "projected_free_slots_if_all_active_bids_win": null
   },
-  "received_offers": [],
+  "received_offers": [
+    {
+      "player_id": "1713",
+      "name": "F. Lejeune 💥",
+      "market_value": 7556000,
+      "offer_amount": 7116480,
+      "offer_vs_market_value": -439520,
+      "offer_pct_of_market_value": 94.183,
+      "net_purchase_capacity_if_accepted": 5227480,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "52375",
+      "name": "L. Yamal 💥",
+      "market_value": 25176000,
+      "offer_amount": 24660720,
+      "offer_vs_market_value": -515280,
+      "offer_pct_of_market_value": 97.953,
+      "net_purchase_capacity_if_accepted": 18366720,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "58820",
+      "name": "M. Casadó 💥",
+      "market_value": 1609000,
+      "offer_amount": 1521940,
+      "offer_vs_market_value": -87060,
+      "offer_pct_of_market_value": 94.589,
+      "net_purchase_capacity_if_accepted": 1119690,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "59506",
+      "name": "J. Rodríguez",
+      "market_value": 3252000,
+      "offer_amount": 3101090,
+      "offer_vs_market_value": -150910,
+      "offer_pct_of_market_value": 95.359,
+      "net_purchase_capacity_if_accepted": 2288090,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "70255",
+      "name": "I. Luque 💥",
+      "market_value": 1360000,
+      "offer_amount": 1263360,
+      "offer_vs_market_value": -96640,
+      "offer_pct_of_market_value": 92.894,
+      "net_purchase_capacity_if_accepted": 923360,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "1385821",
+      "name": "C. Romero",
+      "market_value": 11991000,
+      "offer_amount": 11678800,
+      "offer_vs_market_value": -312200,
+      "offer_pct_of_market_value": 97.396,
+      "net_purchase_capacity_if_accepted": 8681050,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    }
+  ],
   "received_offers_status": {
     "status": "ok",
-    "count": 0,
-    "inbox_count": 0,
+    "count": 6,
+    "inbox_count": 6,
     "source": "Mister .offers-received / li.offer-wrapper",
     "diagnostics": []
   },
@@ -70892,18 +70905,28 @@
     "per_player_total": null,
     "candidates": [
       {
-        "player_id": "70941",
-        "name": "B. Nsongo",
-        "label": "8.984.000",
+        "player_id": "130",
+        "name": "I. Aspas",
+        "label": "833.000",
         "attributes": {
-          "data_text": "8.984.000",
+          "data_text": "833.000",
           "data_bid": null,
           "class": "btn btn-popup btn-bid btn--md btn--secondary"
         }
       },
       {
-        "player_id": "3844425",
-        "name": "C. Driouech",
+        "player_id": "1034",
+        "name": "J. Jiménez",
+        "label": "200.000",
+        "attributes": {
+          "data_text": "200.000",
+          "data_bid": null,
+          "class": "btn btn-popup btn-bid btn--md btn--secondary"
+        }
+      },
+      {
+        "player_id": "70927",
+        "name": "G. Guliashvili",
         "label": "160.000",
         "attributes": {
           "data_text": "160.000",
@@ -70912,58 +70935,58 @@
         }
       },
       {
-        "player_id": "14911",
-        "name": "Á. García",
-        "label": "6.238.000",
+        "player_id": "15653",
+        "name": "K. Lee",
+        "label": "13.977.000",
         "attributes": {
-          "data_text": "6.238.000",
+          "data_text": "13.977.000",
           "data_bid": null,
           "class": "btn btn-popup btn-bid btn--md btn--secondary"
         }
       },
       {
-        "player_id": "54900",
-        "name": "C. Dotor",
-        "label": "4.273.000",
+        "player_id": "4947930",
+        "name": "J. Cajuste",
+        "label": "317.000",
         "attributes": {
-          "data_text": "4.273.000",
+          "data_text": "317.000",
           "data_bid": null,
           "class": "btn btn-popup btn-bid btn--md btn--secondary"
         }
       },
       {
-        "player_id": "29403",
-        "name": "P. Ciss",
-        "label": "3.444.000",
+        "player_id": "55439",
+        "name": "H. González",
+        "label": "263.000",
         "attributes": {
-          "data_text": "3.444.000",
+          "data_text": "263.000",
           "data_bid": null,
           "class": "btn btn-popup btn-bid btn--md btn--secondary"
         }
       },
       {
-        "player_id": "18531",
-        "name": "A. Febas",
-        "label": "1.721.000",
+        "player_id": "71503",
+        "name": "M. Rodriguez",
+        "label": "200.000",
         "attributes": {
-          "data_text": "1.721.000",
+          "data_text": "200.000",
           "data_bid": null,
           "class": "btn btn-popup btn-bid btn--md btn--secondary"
         }
       },
       {
-        "player_id": "70183",
-        "name": "R. Belaid",
-        "label": "188.000",
+        "player_id": "5920",
+        "name": "C. Aleñá",
+        "label": "168.000",
         "attributes": {
-          "data_text": "188.000",
+          "data_text": "168.000",
           "data_bid": null,
           "class": "btn btn-popup btn-bid btn--md btn--secondary"
         }
       },
       {
-        "player_id": "52371",
-        "name": "I. Muñoz",
+        "player_id": "5517529",
+        "name": "C. Imga",
         "label": "160.000",
         "attributes": {
           "data_text": "160.000",
@@ -70972,68 +70995,8 @@
         }
       },
       {
-        "player_id": "59623",
-        "name": "J. Martin",
-        "label": "7.560.000",
-        "attributes": {
-          "data_text": "7.560.000",
-          "data_bid": null,
-          "class": "btn btn-popup btn-bid btn--md btn--secondary"
-        }
-      },
-      {
-        "player_id": "68640",
-        "name": "A. Freeman",
-        "label": "7.546.000",
-        "attributes": {
-          "data_text": "7.546.000",
-          "data_bid": null,
-          "class": "btn btn-popup btn-bid btn--md btn--secondary"
-        }
-      },
-      {
-        "player_id": "10",
-        "name": "A. Laporte",
-        "label": "7.096.000",
-        "attributes": {
-          "data_text": "7.096.000",
-          "data_bid": null,
-          "class": "btn btn-popup btn-bid btn--md btn--secondary"
-        }
-      },
-      {
-        "player_id": "15693",
-        "name": "J. Galán",
-        "label": "2.223.000",
-        "attributes": {
-          "data_text": "2.223.000",
-          "data_bid": null,
-          "class": "btn btn-popup btn-bid btn--md btn--secondary"
-        }
-      },
-      {
-        "player_id": "71038",
-        "name": "J. De Haas",
-        "label": "713.000",
-        "attributes": {
-          "data_text": "713.000",
-          "data_bid": null,
-          "class": "btn btn-popup btn-bid btn--md btn--secondary"
-        }
-      },
-      {
-        "player_id": "63869",
-        "name": "B. Diaby",
-        "label": "190.000",
-        "attributes": {
-          "data_text": "190.000",
-          "data_bid": null,
-          "class": "btn btn-popup btn-bid btn--md btn--secondary"
-        }
-      },
-      {
-        "player_id": "28621",
-        "name": "A. Abqar",
+        "player_id": "65090",
+        "name": "F. Ugrinic",
         "label": "160.000",
         "attributes": {
           "data_text": "160.000",
@@ -71042,11 +71005,61 @@
         }
       },
       {
-        "player_id": "3688394",
-        "name": "K. van Oevelen",
+        "player_id": "71132",
+        "name": "F. Bernal",
         "label": "160.000",
         "attributes": {
           "data_text": "160.000",
+          "data_bid": null,
+          "class": "btn btn-popup btn-bid btn--md btn--secondary"
+        }
+      },
+      {
+        "player_id": "64382",
+        "name": "G. Suazo",
+        "label": "10.216.000",
+        "attributes": {
+          "data_text": "10.216.000",
+          "data_bid": null,
+          "class": "btn btn-popup btn-bid btn--md btn--secondary"
+        }
+      },
+      {
+        "player_id": "65179",
+        "name": "A. Castrín",
+        "label": "4.829.000",
+        "attributes": {
+          "data_text": "4.829.000",
+          "data_bid": null,
+          "class": "btn btn-popup btn-bid btn--md btn--secondary"
+        }
+      },
+      {
+        "player_id": "48960",
+        "name": "K. Femenía",
+        "label": "206.000",
+        "attributes": {
+          "data_text": "206.000",
+          "data_bid": null,
+          "class": "btn btn-popup btn-bid btn--md btn--secondary"
+        }
+      },
+      {
+        "player_id": "217",
+        "name": "D. Foulquier",
+        "label": "160.000",
+        "attributes": {
+          "data_text": "160.000",
+          "data_bid": null,
+          "class": "btn btn-popup btn-bid btn--md btn--secondary"
+        }
+      },
+      {
+        "player_id": "7025",
+        "name": "M. Dmitrović",
+        "label": "1.048.000",
+        "attributes": {
+          "data_text": "1.048.000",
           "data_bid": null,
           "class": "btn btn-popup btn-bid btn--md btn--secondary"
         }
@@ -71062,7 +71075,7 @@
     "all_raised_investments_exact": true,
     "ale_balance_difference_after_clause_adjustment": 0,
     "balance_integrity_ok": true,
-    "previous_successful_clause_snapshot_at": "2026-12-03T17:16:23+01:00",
+    "previous_successful_clause_snapshot_at": "2026-12-03T19:06:01+01:00",
     "official_clause_view_enabled": true,
     "official_clause_view_diagnostics": {
       "start_url": "https://mister.mundodeportivo.com/users/12165479/ale",
@@ -71098,19 +71111,19 @@
               "name": "S. Dimitrievski",
               "player_id": "213",
               "position": null,
-              "under_name": "€ 7.690.000 ↑"
+              "under_name": "€ 7.808.000 ↑"
             },
             {
               "name": "C. Romero",
               "player_id": "1385821",
               "position": null,
-              "under_name": "€ 12.040.000 ↓"
+              "under_name": "€ 11.991.000 ↓"
             },
             {
               "name": "F. Lejeune",
               "player_id": "1713",
               "position": null,
-              "under_name": "€ 7.413.000 ↑"
+              "under_name": "€ 7.556.000 ↑"
             }
           ],
           "reload_team_tab": true,
@@ -71121,7 +71134,7 @@
               "name": "S. Dimitrievski",
               "player_id": "213",
               "position": null,
-              "under_name": "11.535.000 (+50%)"
+              "under_name": "11.712.000 (+50%)"
             },
             {
               "name": "C. Romero",
@@ -71133,7 +71146,7 @@
               "name": "F. Lejeune",
               "player_id": "1713",
               "position": null,
-              "under_name": "11.119.500 (+50%)"
+              "under_name": "11.334.000 (+50%)"
             }
           ],
           "cookie_has_squad_view": true,
@@ -71158,11 +71171,11 @@
       "Samuhg22": {
         "market": {
           "team_tab": true,
-          "market_rows": 17
+          "market_rows": 19
         },
         "clause": {
           "team_tab": true,
-          "clause_rows": 17
+          "clause_rows": 19
         }
       },
       "DRSeven": {
@@ -71562,7 +71575,7 @@
   "clause_ledger_status": {
     "status": "ok",
     "version": 4,
-    "episodes": 506,
+    "episodes": 508,
     "bootstrapped_from_history": 0,
     "repairs_applied": [],
     "identity_repairs": [
@@ -71572,7 +71585,7 @@
         "player": "Á. Valles",
         "canonical_episode": "12165510|53111|2026-08-27 05:00:29|7612000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 259,
+        "history_observations_replayed": 260,
         "previous_bounds": [
           2684400,
           2684400
@@ -71589,7 +71602,7 @@
         "player": "J. Salinas",
         "canonical_episode": "13370206|70935|2026-08-12 05:00:24|2968000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71606,7 +71619,7 @@
         "player": "B. Turrientes",
         "canonical_episode": "13370206|28776|2026-08-10 05:00:23|1999000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71623,7 +71636,7 @@
         "player": "T. Buchanan",
         "canonical_episode": "13370206|61092|2026-08-15 05:00:25|6500000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71640,7 +71653,7 @@
         "player": "I. Radu",
         "canonical_episode": "15441764|63705|2026-08-14 17:00:15|8500000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71657,7 +71670,7 @@
         "player": "Angeliño",
         "canonical_episode": "15441764|71795|2026-08-23 08:27:51|2000000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 279,
+        "history_observations_replayed": 280,
         "previous_bounds": [
           0,
           0
@@ -71674,7 +71687,7 @@
         "player": "C. Dominguez",
         "canonical_episode": "15441764|25885|2026-08-11 08:07:57|703000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71691,7 +71704,7 @@
         "player": "H. Bellerín",
         "canonical_episode": "15441764|31496|2026-08-10 05:00:23|5522000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71708,7 +71721,7 @@
         "player": "W. Kambwala",
         "canonical_episode": "15441764|59088|2026-08-13 17:00:13|417000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71725,7 +71738,7 @@
         "player": "P. Arriaza",
         "canonical_episode": "15441764|71513|2026-08-13 17:00:13|250000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71742,7 +71755,7 @@
         "player": "T. Morente",
         "canonical_episode": "15441764|23147|2026-08-13 17:00:13|700000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71759,7 +71772,7 @@
         "player": "G. Mikautadze",
         "canonical_episode": "15441764|65704|2026-08-11 17:00:15|14095000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71776,7 +71789,7 @@
         "player": "Z. Eddahchouri",
         "canonical_episode": "15441764|70940|2026-08-17 17:00:16|1371000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 293,
+        "history_observations_replayed": 294,
         "previous_bounds": [
           0,
           0
@@ -71790,11 +71803,11 @@
     ],
     "identity_repair_git_history": {
       "status": "ok",
-      "commits_seen": 671,
+      "commits_seen": 672,
       "commits_inspected": 600,
       "parseable_snapshots": 600,
-      "complete_snapshots": 521,
-      "unique_complete_snapshots": 293
+      "complete_snapshots": 522,
+      "unique_complete_snapshots": 294
     },
     "transitions": [],
     "final_exact_reconciliations": [],
@@ -71803,16 +71816,16 @@
   "gameweek_payment_capture": {
     "status": "ok",
     "reset_at": "2026-08-07 13:40:33",
-    "gameweeks_detected": 5,
-    "payments_detected": 35,
+    "gameweeks_detected": 4,
+    "payments_detected": 28,
     "totals_by_manager": {
-      "Ale": 13670000,
-      "Adam Panyiczki": 9295000,
-      "Enrique": 8260000,
-      "DRSeven": 9985000,
-      "Samuhg22": 9250000,
-      "José Luis": 8495000,
-      "fernando mg99": 5990000
+      "Ale": 10515000,
+      "Adam Panyiczki": 7265000,
+      "Enrique": 6235000,
+      "DRSeven": 7195000,
+      "Samuhg22": 7020000,
+      "José Luis": 5790000,
+      "fernando mg99": 4630000
     },
     "details": [
       {
@@ -72342,139 +72355,6 @@
         "previous_closure_payment": 1420000,
         "delta_vs_previous_closure": 0,
         "previous_snapshot_payment": 1420000,
-        "delta_vs_previous_snapshot_payment": 0,
-        "previous_feed_closure_payment": null,
-        "delta_vs_previous_feed_closure": null,
-        "diagnostic_baseline": "previous_persisted_snapshot"
-      },
-      {
-        "created": "2026-11-03 11:17:09",
-        "gameweek": 11,
-        "gameweek_id": 4052,
-        "manager": "Ale",
-        "rank": 1,
-        "points": 76,
-        "negative_at_that_closure": false,
-        "lined_up_players": 11,
-        "scored_lined_up_players": 10,
-        "payment": 3155000,
-        "previous_closure_payment": 3155000,
-        "delta_vs_previous_closure": 0,
-        "previous_snapshot_payment": 3155000,
-        "delta_vs_previous_snapshot_payment": 0,
-        "previous_feed_closure_payment": null,
-        "delta_vs_previous_feed_closure": null,
-        "diagnostic_baseline": "previous_persisted_snapshot"
-      },
-      {
-        "created": "2026-11-03 11:17:09",
-        "gameweek": 11,
-        "gameweek_id": 4052,
-        "manager": "DRSeven",
-        "rank": 2,
-        "points": 68,
-        "negative_at_that_closure": false,
-        "lined_up_players": 11,
-        "scored_lined_up_players": 11,
-        "payment": 2790000,
-        "previous_closure_payment": 2790000,
-        "delta_vs_previous_closure": 0,
-        "previous_snapshot_payment": 2790000,
-        "delta_vs_previous_snapshot_payment": 0,
-        "previous_feed_closure_payment": null,
-        "delta_vs_previous_feed_closure": null,
-        "diagnostic_baseline": "previous_persisted_snapshot"
-      },
-      {
-        "created": "2026-11-03 11:17:09",
-        "gameweek": 11,
-        "gameweek_id": 4052,
-        "manager": "José Luis",
-        "rank": 3,
-        "points": 61,
-        "negative_at_that_closure": false,
-        "lined_up_players": 11,
-        "scored_lined_up_players": 8,
-        "payment": 2705000,
-        "previous_closure_payment": 2705000,
-        "delta_vs_previous_closure": 0,
-        "previous_snapshot_payment": 2705000,
-        "delta_vs_previous_snapshot_payment": 0,
-        "previous_feed_closure_payment": null,
-        "delta_vs_previous_feed_closure": null,
-        "diagnostic_baseline": "previous_persisted_snapshot"
-      },
-      {
-        "created": "2026-11-03 11:17:09",
-        "gameweek": 11,
-        "gameweek_id": 4052,
-        "manager": "Samuhg22",
-        "rank": 4,
-        "points": 56,
-        "negative_at_that_closure": false,
-        "lined_up_players": 11,
-        "scored_lined_up_players": 11,
-        "payment": 2230000,
-        "previous_closure_payment": 2230000,
-        "delta_vs_previous_closure": 0,
-        "previous_snapshot_payment": 2230000,
-        "delta_vs_previous_snapshot_payment": 0,
-        "previous_feed_closure_payment": null,
-        "delta_vs_previous_feed_closure": null,
-        "diagnostic_baseline": "previous_persisted_snapshot"
-      },
-      {
-        "created": "2026-11-03 11:17:09",
-        "gameweek": 11,
-        "gameweek_id": 4052,
-        "manager": "Adam Panyiczki",
-        "rank": 5,
-        "points": 46,
-        "negative_at_that_closure": false,
-        "lined_up_players": 11,
-        "scored_lined_up_players": 9,
-        "payment": 2030000,
-        "previous_closure_payment": 2030000,
-        "delta_vs_previous_closure": 0,
-        "previous_snapshot_payment": 2030000,
-        "delta_vs_previous_snapshot_payment": 0,
-        "previous_feed_closure_payment": null,
-        "delta_vs_previous_feed_closure": null,
-        "diagnostic_baseline": "previous_persisted_snapshot"
-      },
-      {
-        "created": "2026-11-03 11:17:09",
-        "gameweek": 11,
-        "gameweek_id": 4052,
-        "manager": "Enrique",
-        "rank": 6,
-        "points": 45,
-        "negative_at_that_closure": false,
-        "lined_up_players": 11,
-        "scored_lined_up_players": 11,
-        "payment": 2025000,
-        "previous_closure_payment": 2025000,
-        "delta_vs_previous_closure": 0,
-        "previous_snapshot_payment": 2025000,
-        "delta_vs_previous_snapshot_payment": 0,
-        "previous_feed_closure_payment": null,
-        "delta_vs_previous_feed_closure": null,
-        "diagnostic_baseline": "previous_persisted_snapshot"
-      },
-      {
-        "created": "2026-11-03 11:17:09",
-        "gameweek": 11,
-        "gameweek_id": 4052,
-        "manager": "fernando mg99",
-        "rank": 7,
-        "points": 22,
-        "negative_at_that_closure": false,
-        "lined_up_players": 11,
-        "scored_lined_up_players": 6,
-        "payment": 1360000,
-        "previous_closure_payment": 1360000,
-        "delta_vs_previous_closure": 0,
-        "previous_snapshot_payment": 1360000,
         "delta_vs_previous_snapshot_payment": 0,
         "previous_feed_closure_payment": null,
         "delta_vs_previous_feed_closure": null,
@@ -73073,157 +72953,9 @@
         "payment_semantics": "latest cumulative gameweek payment; replaces an earlier closure for the same gameweek",
         "diagnostic_semantics": "previous persisted snapshot is authoritative for payment deltas; raw feed closure comparison is secondary because Mister may rewrite earlier closure rows",
         "finality": "unknown_from_feed_alone"
-      },
-      {
-        "key": "4052",
-        "gameweek": 11,
-        "gameweek_id": 4052,
-        "latest_created": "2026-11-03 11:17:09",
-        "closure_count": 1,
-        "reopened_or_reclosed": false,
-        "latest_payments": [
-          {
-            "created": "2026-11-03 11:17:09",
-            "gameweek": 11,
-            "gameweek_id": 4052,
-            "manager": "Ale",
-            "rank": 1,
-            "points": 76,
-            "negative_at_that_closure": false,
-            "lined_up_players": 11,
-            "scored_lined_up_players": 10,
-            "payment": 3155000,
-            "previous_closure_payment": 3155000,
-            "delta_vs_previous_closure": 0,
-            "previous_snapshot_payment": 3155000,
-            "delta_vs_previous_snapshot_payment": 0,
-            "previous_feed_closure_payment": null,
-            "delta_vs_previous_feed_closure": null,
-            "diagnostic_baseline": "previous_persisted_snapshot"
-          },
-          {
-            "created": "2026-11-03 11:17:09",
-            "gameweek": 11,
-            "gameweek_id": 4052,
-            "manager": "DRSeven",
-            "rank": 2,
-            "points": 68,
-            "negative_at_that_closure": false,
-            "lined_up_players": 11,
-            "scored_lined_up_players": 11,
-            "payment": 2790000,
-            "previous_closure_payment": 2790000,
-            "delta_vs_previous_closure": 0,
-            "previous_snapshot_payment": 2790000,
-            "delta_vs_previous_snapshot_payment": 0,
-            "previous_feed_closure_payment": null,
-            "delta_vs_previous_feed_closure": null,
-            "diagnostic_baseline": "previous_persisted_snapshot"
-          },
-          {
-            "created": "2026-11-03 11:17:09",
-            "gameweek": 11,
-            "gameweek_id": 4052,
-            "manager": "José Luis",
-            "rank": 3,
-            "points": 61,
-            "negative_at_that_closure": false,
-            "lined_up_players": 11,
-            "scored_lined_up_players": 8,
-            "payment": 2705000,
-            "previous_closure_payment": 2705000,
-            "delta_vs_previous_closure": 0,
-            "previous_snapshot_payment": 2705000,
-            "delta_vs_previous_snapshot_payment": 0,
-            "previous_feed_closure_payment": null,
-            "delta_vs_previous_feed_closure": null,
-            "diagnostic_baseline": "previous_persisted_snapshot"
-          },
-          {
-            "created": "2026-11-03 11:17:09",
-            "gameweek": 11,
-            "gameweek_id": 4052,
-            "manager": "Samuhg22",
-            "rank": 4,
-            "points": 56,
-            "negative_at_that_closure": false,
-            "lined_up_players": 11,
-            "scored_lined_up_players": 11,
-            "payment": 2230000,
-            "previous_closure_payment": 2230000,
-            "delta_vs_previous_closure": 0,
-            "previous_snapshot_payment": 2230000,
-            "delta_vs_previous_snapshot_payment": 0,
-            "previous_feed_closure_payment": null,
-            "delta_vs_previous_feed_closure": null,
-            "diagnostic_baseline": "previous_persisted_snapshot"
-          },
-          {
-            "created": "2026-11-03 11:17:09",
-            "gameweek": 11,
-            "gameweek_id": 4052,
-            "manager": "Adam Panyiczki",
-            "rank": 5,
-            "points": 46,
-            "negative_at_that_closure": false,
-            "lined_up_players": 11,
-            "scored_lined_up_players": 9,
-            "payment": 2030000,
-            "previous_closure_payment": 2030000,
-            "delta_vs_previous_closure": 0,
-            "previous_snapshot_payment": 2030000,
-            "delta_vs_previous_snapshot_payment": 0,
-            "previous_feed_closure_payment": null,
-            "delta_vs_previous_feed_closure": null,
-            "diagnostic_baseline": "previous_persisted_snapshot"
-          },
-          {
-            "created": "2026-11-03 11:17:09",
-            "gameweek": 11,
-            "gameweek_id": 4052,
-            "manager": "Enrique",
-            "rank": 6,
-            "points": 45,
-            "negative_at_that_closure": false,
-            "lined_up_players": 11,
-            "scored_lined_up_players": 11,
-            "payment": 2025000,
-            "previous_closure_payment": 2025000,
-            "delta_vs_previous_closure": 0,
-            "previous_snapshot_payment": 2025000,
-            "delta_vs_previous_snapshot_payment": 0,
-            "previous_feed_closure_payment": null,
-            "delta_vs_previous_feed_closure": null,
-            "diagnostic_baseline": "previous_persisted_snapshot"
-          },
-          {
-            "created": "2026-11-03 11:17:09",
-            "gameweek": 11,
-            "gameweek_id": 4052,
-            "manager": "fernando mg99",
-            "rank": 7,
-            "points": 22,
-            "negative_at_that_closure": false,
-            "lined_up_players": 11,
-            "scored_lined_up_players": 6,
-            "payment": 1360000,
-            "previous_closure_payment": 1360000,
-            "delta_vs_previous_closure": 0,
-            "previous_snapshot_payment": 1360000,
-            "delta_vs_previous_snapshot_payment": 0,
-            "previous_feed_closure_payment": null,
-            "delta_vs_previous_feed_closure": null,
-            "diagnostic_baseline": "previous_persisted_snapshot"
-          }
-        ],
-        "changed_since_previous_snapshot": false,
-        "delta_vs_previous_snapshot_total": 0,
-        "payment_semantics": "latest cumulative gameweek payment; replaces an earlier closure for the same gameweek",
-        "diagnostic_semantics": "previous persisted snapshot is authoritative for payment deltas; raw feed closure comparison is secondary because Mister may rewrite earlier closure rows",
-        "finality": "unknown_from_feed_alone"
       }
     ],
-    "previous_persisted_snapshot_captured_at": "2026-12-03T17:16:23+01:00",
+    "previous_persisted_snapshot_captured_at": "2026-12-03T19:06:01+01:00",
     "source": "Mister feed category gameweek_end -> latest nested ranking.positions[].payment per gameweek",
     "semantics": "latest payment is cumulative for that gameweek and replaces earlier provisional closure payments; standard point/rank/goal/ideal-XI/fixed bonuses are not double-counted separately",
     "diagnostic_semantics": "delta_vs_previous_snapshot_payment compares against the previous persisted enriched snapshot; feed-to-feed deltas are secondary because Mister may rewrite older closure rows",
@@ -73232,11 +72964,11 @@
   "other_feed_cash_capture": {
     "status": "ok",
     "totals_by_manager": {
-      "DRSeven": 800000,
+      "DRSeven": 450000,
       "Samuhg22": 700000,
       "José Luis": 350000,
-      "Enrique": 950000,
-      "Ale": 800000,
+      "Enrique": 550000,
+      "Ale": 600000,
       "Adam Panyiczki": 400000
     },
     "events": [
@@ -73365,33 +73097,6 @@
         "money_field": "amount",
         "context": null,
         "path": "data.table[3]"
-      },
-      {
-        "created": "2026-11-03 11:17:40",
-        "category": "gameweek_end_pools",
-        "manager": "Enrique",
-        "amount": 400000,
-        "money_field": "amount",
-        "context": null,
-        "path": "data.table[0]"
-      },
-      {
-        "created": "2026-11-03 11:17:40",
-        "category": "gameweek_end_pools",
-        "manager": "DRSeven",
-        "amount": 350000,
-        "money_field": "amount",
-        "context": null,
-        "path": "data.table[1]"
-      },
-      {
-        "created": "2026-11-03 11:17:40",
-        "category": "gameweek_end_pools",
-        "manager": "Ale",
-        "amount": 200000,
-        "money_field": "amount",
-        "context": null,
-        "path": "data.table[2]"
       }
     ],
     "unresolved_cash_like_events": [],
@@ -73407,9 +73112,9 @@
   },
   "persistent_cash_reconciliation": {
     "status": "ok",
-    "previous_snapshot_at": "2026-12-03T17:16:23+01:00",
-    "restored_count": 114,
-    "restored_total": 122031800,
+    "previous_snapshot_at": "2026-12-03T19:06:01+01:00",
+    "restored_count": 124,
+    "restored_total": 139276800,
     "events": [
       {
         "manager": "Ale",
@@ -73630,6 +73335,28 @@
         ]
       },
       {
+        "manager": "Ale",
+        "type": "gameweek_payment_cumulative",
+        "created": "2026-11-03 11:17:09",
+        "amount": 3155000,
+        "identity": [
+          "gameweek_payment_cumulative",
+          "4052"
+        ]
+      },
+      {
+        "manager": "Ale",
+        "type": "other_feed_cash_adjustment",
+        "created": "2026-11-03 11:17:40",
+        "amount": 200000,
+        "identity": [
+          "other_feed_cash_adjustment",
+          "2026-11-03 11:17:40",
+          200000,
+          "{\"category\": \"gameweek_end_pools\", \"context\": null, \"money_field\": \"amount\"}"
+        ]
+      },
+      {
         "manager": "Samuhg22",
         "type": "gameweek_payment_cumulative",
         "created": "2026-08-25 11:59:44",
@@ -73823,6 +73550,16 @@
           "2026-10-27 11:58:44",
           250000,
           "{\"category\": \"gameweek_end_pools\", \"context\": null, \"money_field\": \"amount\"}"
+        ]
+      },
+      {
+        "manager": "Samuhg22",
+        "type": "gameweek_payment_cumulative",
+        "created": "2026-11-03 11:17:09",
+        "amount": 2230000,
+        "identity": [
+          "gameweek_payment_cumulative",
+          "4052"
         ]
       },
       {
@@ -74022,6 +73759,28 @@
         ]
       },
       {
+        "manager": "DRSeven",
+        "type": "gameweek_payment_cumulative",
+        "created": "2026-11-03 11:17:09",
+        "amount": 2790000,
+        "identity": [
+          "gameweek_payment_cumulative",
+          "4052"
+        ]
+      },
+      {
+        "manager": "DRSeven",
+        "type": "other_feed_cash_adjustment",
+        "created": "2026-11-03 11:17:40",
+        "amount": 350000,
+        "identity": [
+          "other_feed_cash_adjustment",
+          "2026-11-03 11:17:40",
+          350000,
+          "{\"category\": \"gameweek_end_pools\", \"context\": null, \"money_field\": \"amount\"}"
+        ]
+      },
+      {
         "manager": "Adam Panyiczki",
         "type": "gameweek_payment_cumulative",
         "created": "2026-08-25 11:59:44",
@@ -74181,6 +73940,16 @@
           "2026-10-27 11:58:44",
           400000,
           "{\"category\": \"gameweek_end_pools\", \"context\": null, \"money_field\": \"amount\"}"
+        ]
+      },
+      {
+        "manager": "Adam Panyiczki",
+        "type": "gameweek_payment_cumulative",
+        "created": "2026-11-03 11:17:09",
+        "amount": 2030000,
+        "identity": [
+          "gameweek_payment_cumulative",
+          "4052"
         ]
       },
       {
@@ -74392,6 +74161,28 @@
         ]
       },
       {
+        "manager": "Enrique",
+        "type": "gameweek_payment_cumulative",
+        "created": "2026-11-03 11:17:09",
+        "amount": 2025000,
+        "identity": [
+          "gameweek_payment_cumulative",
+          "4052"
+        ]
+      },
+      {
+        "manager": "Enrique",
+        "type": "other_feed_cash_adjustment",
+        "created": "2026-11-03 11:17:40",
+        "amount": 400000,
+        "identity": [
+          "other_feed_cash_adjustment",
+          "2026-11-03 11:17:40",
+          400000,
+          "{\"category\": \"gameweek_end_pools\", \"context\": null, \"money_field\": \"amount\"}"
+        ]
+      },
+      {
         "manager": "José Luis",
         "type": "gameweek_payment_cumulative",
         "created": "2026-08-25 11:59:44",
@@ -74501,6 +74292,16 @@
         "identity": [
           "gameweek_payment_cumulative",
           "4051"
+        ]
+      },
+      {
+        "manager": "José Luis",
+        "type": "gameweek_payment_cumulative",
+        "created": "2026-11-03 11:17:09",
+        "amount": 2705000,
+        "identity": [
+          "gameweek_payment_cumulative",
+          "4052"
         ]
       },
       {
@@ -74637,6 +74438,16 @@
         "identity": [
           "gameweek_payment_cumulative",
           "4051"
+        ]
+      },
+      {
+        "manager": "fernando mg99",
+        "type": "gameweek_payment_cumulative",
+        "created": "2026-11-03 11:17:09",
+        "amount": 1360000,
+        "identity": [
+          "gameweek_payment_cumulative",
+          "4052"
         ]
       }
     ],
@@ -75479,15 +75290,15 @@
       "roster_cards_detected": 12,
       "roster_count_matches": true,
       "current_holdings_acquisition_cost": 177262107,
-      "team_value": 109638000,
-      "economic_team_value": 109638000,
+      "team_value": 110939000,
+      "economic_team_value": 110939000,
       "loan_asset_adjustment": 0,
       "loan_asset_valuation_complete": true,
       "unrealized_value_vs_acquisition_cost": null,
-      "wealth_at_current_market_values": 121374418,
-      "wealth_at_current_market_values_min": 121374418,
-      "wealth_at_current_market_values_max": 121374418,
-      "wealth_vs_initial_50m": 71374418,
+      "wealth_at_current_market_values": 122675418,
+      "wealth_at_current_market_values_min": 122675418,
+      "wealth_at_current_market_values_max": 122675418,
+      "wealth_vs_initial_50m": 72675418,
       "active_clause_balance_investment": 16818841,
       "active_clause_balance_investment_min": 16818841,
       "active_clause_balance_investment_max": 16818841,
@@ -75805,15 +75616,15 @@
       "roster_cards_detected": 16,
       "roster_count_matches": true,
       "current_holdings_acquisition_cost": 231304192,
-      "team_value": 179703000,
-      "economic_team_value": 179703000,
+      "team_value": 180860000,
+      "economic_team_value": 180860000,
       "loan_asset_adjustment": 0,
       "loan_asset_valuation_complete": true,
       "unrealized_value_vs_acquisition_cost": null,
-      "wealth_at_current_market_values": 181130540,
-      "wealth_at_current_market_values_min": 181130540,
-      "wealth_at_current_market_values_max": 181130540,
-      "wealth_vs_initial_50m": 131130540,
+      "wealth_at_current_market_values": 182287540,
+      "wealth_at_current_market_values_min": 182287540,
+      "wealth_at_current_market_values_max": 182287540,
+      "wealth_vs_initial_50m": 132287540,
       "active_clause_balance_investment": 48535131,
       "active_clause_balance_investment_min": 48535131,
       "active_clause_balance_investment_max": 48535131,
@@ -76275,15 +76086,15 @@
       "roster_cards_detected": 19,
       "roster_count_matches": true,
       "current_holdings_acquisition_cost": 212505066,
-      "team_value": 170544000,
-      "economic_team_value": 170544000,
+      "team_value": 171903000,
+      "economic_team_value": 171903000,
       "loan_asset_adjustment": 0,
       "loan_asset_valuation_complete": true,
       "unrealized_value_vs_acquisition_cost": null,
-      "wealth_at_current_market_values": 185798950,
-      "wealth_at_current_market_values_min": 185798950,
-      "wealth_at_current_market_values_max": 185798950,
-      "wealth_vs_initial_50m": 135798950,
+      "wealth_at_current_market_values": 187157950,
+      "wealth_at_current_market_values_min": 187157950,
+      "wealth_at_current_market_values_max": 187157950,
+      "wealth_vs_initial_50m": 137157950,
       "active_clause_balance_investment": 7174800,
       "active_clause_balance_investment_min": 7174800,
       "active_clause_balance_investment_max": 7174800,
@@ -76733,15 +76544,15 @@
       "roster_cards_detected": 14,
       "roster_count_matches": true,
       "current_holdings_acquisition_cost": 106029754,
-      "team_value": 66633000,
-      "economic_team_value": 66633000,
+      "team_value": 66474000,
+      "economic_team_value": 66474000,
       "loan_asset_adjustment": 0,
       "loan_asset_valuation_complete": true,
       "unrealized_value_vs_acquisition_cost": null,
-      "wealth_at_current_market_values": 73625004,
-      "wealth_at_current_market_values_min": 73625004,
-      "wealth_at_current_market_values_max": 73625004,
-      "wealth_vs_initial_50m": 23625004,
+      "wealth_at_current_market_values": 73466004,
+      "wealth_at_current_market_values_min": 73466004,
+      "wealth_at_current_market_values_max": 73466004,
+      "wealth_vs_initial_50m": 23466004,
       "active_clause_balance_investment": 707400,
       "active_clause_balance_investment_min": 707400,
       "active_clause_balance_investment_max": 707400,
@@ -77071,15 +76882,15 @@
       "roster_cards_detected": 12,
       "roster_count_matches": true,
       "current_holdings_acquisition_cost": 93035760,
-      "team_value": 60150000,
-      "economic_team_value": 60150000,
+      "team_value": 60467000,
+      "economic_team_value": 60467000,
       "loan_asset_adjustment": 0,
       "loan_asset_valuation_complete": true,
       "unrealized_value_vs_acquisition_cost": null,
-      "wealth_at_current_market_values": 84433306,
-      "wealth_at_current_market_values_min": 84433306,
-      "wealth_at_current_market_values_max": 84433306,
-      "wealth_vs_initial_50m": 34433306,
+      "wealth_at_current_market_values": 84750306,
+      "wealth_at_current_market_values_min": 84750306,
+      "wealth_at_current_market_values_max": 84750306,
+      "wealth_vs_initial_50m": 34750306,
       "active_clause_balance_investment": 0,
       "active_clause_balance_investment_min": 0,
       "active_clause_balance_investment_max": 0,
@@ -77376,40 +77187,40 @@
       "name": "Samuhg22",
       "reset_at": "2026-08-07 13:40:33",
       "initial_cash": 50000000,
-      "purchase_count": 128,
-      "purchase_total": 786564074,
+      "purchase_count": 130,
+      "purchase_total": 799108517,
       "sale_count": 111,
       "sale_total": 726275377,
       "loan_fees_received": 0,
       "loan_fees_paid": 0,
       "active_loans_in": [],
       "active_loans_out": [],
-      "cash_from_transfers_only": -10288697,
-      "reconstructed_balance": 13293148,
-      "reconstructed_balance_min": 13293148,
-      "reconstructed_balance_max": 13293148,
+      "cash_from_transfers_only": -22833140,
+      "reconstructed_balance": 748705,
+      "reconstructed_balance_min": 748705,
+      "reconstructed_balance_max": 748705,
       "non_transfer_balance_adjustment": 23581845,
       "raw_balance_before_sanitized_replay": null,
       "sanitized_replay_correction": null,
       "balance_recomputed_from_sanitized_transfers": true,
-      "expected_roster_count_from_transfer_flow": 17,
-      "current_holdings_count_from_transfer_flow": 34,
-      "roster_cards_detected": 17,
+      "expected_roster_count_from_transfer_flow": 19,
+      "current_holdings_count_from_transfer_flow": 36,
+      "roster_cards_detected": 19,
       "roster_count_matches": true,
-      "current_holdings_acquisition_cost": 235099982,
-      "team_value": 149773000,
-      "economic_team_value": 149773000,
+      "current_holdings_acquisition_cost": 247644425,
+      "team_value": 163824000,
+      "economic_team_value": 163824000,
       "loan_asset_adjustment": 0,
       "loan_asset_valuation_complete": true,
       "unrealized_value_vs_acquisition_cost": null,
-      "wealth_at_current_market_values": 163066148,
-      "wealth_at_current_market_values_min": 163066148,
-      "wealth_at_current_market_values_max": 163066148,
-      "wealth_vs_initial_50m": 113066148,
+      "wealth_at_current_market_values": 164572705,
+      "wealth_at_current_market_values_min": 164572705,
+      "wealth_at_current_market_values_max": 164572705,
+      "wealth_vs_initial_50m": 114572705,
       "active_clause_balance_investment": 5055355,
       "active_clause_balance_investment_min": 5055355,
       "active_clause_balance_investment_max": 5055355,
-      "clause_players_detected": 17,
+      "clause_players_detected": 19,
       "raised_clause_players_detected": 3,
       "active_clause_balance_investment_exact": true,
       "balance_range_consistent": true,
@@ -77621,6 +77432,18 @@
           "name": "A. Gordon",
           "acquisition_cost": 16111111,
           "acquired_at": "2026-11-30 05:00:18"
+        },
+        {
+          "player_id": "29403",
+          "name": null,
+          "acquisition_cost": 3555555,
+          "acquired_at": "2026-12-04 05:00:17"
+        },
+        {
+          "player_id": "70941",
+          "name": null,
+          "acquisition_cost": 8988888,
+          "acquired_at": "2026-12-04 05:00:17"
         }
       ],
       "economically_owned_holdings": [
@@ -77827,6 +77650,18 @@
           "name": "A. Gordon",
           "acquisition_cost": 16111111,
           "acquired_at": "2026-11-30 05:00:18"
+        },
+        {
+          "player_id": "29403",
+          "name": null,
+          "acquisition_cost": 3555555,
+          "acquired_at": "2026-12-04 05:00:17"
+        },
+        {
+          "player_id": "70941",
+          "name": null,
+          "acquisition_cost": 8988888,
+          "acquired_at": "2026-12-04 05:00:17"
         }
       ]
     },
@@ -77855,15 +77690,15 @@
       "roster_cards_detected": 13,
       "roster_count_matches": true,
       "current_holdings_acquisition_cost": 66844000,
-      "team_value": 37952000,
-      "economic_team_value": 37952000,
+      "team_value": 37770000,
+      "economic_team_value": 37770000,
       "loan_asset_adjustment": 0,
       "loan_asset_valuation_complete": true,
       "unrealized_value_vs_acquisition_cost": null,
-      "wealth_at_current_market_values": 54809400,
-      "wealth_at_current_market_values_min": 54809400,
-      "wealth_at_current_market_values_max": 54809400,
-      "wealth_vs_initial_50m": 4809400,
+      "wealth_at_current_market_values": 54627400,
+      "wealth_at_current_market_values_min": 54627400,
+      "wealth_at_current_market_values_max": 54627400,
+      "wealth_vs_initial_50m": 4627400,
       "active_clause_balance_investment": 0,
       "active_clause_balance_investment_min": 0,
       "active_clause_balance_investment_max": 0,
@@ -78113,7 +77948,7 @@
     "ale_balance_matches_real": true,
     "ale_balance_difference": 0,
     "reset_anchor_present": true,
-    "consolidated_transfer_count": 1030,
+    "consolidated_transfer_count": 1032,
     "transfer_history_persistent": true,
     "transfer_integrity_ok": true,
     "transfer_integrity_status": "ok",
@@ -78131,8 +77966,8 @@
     "semantics": "Visible Mister score/points fields are captured conservatively. Until the first real jornada is observed, do not assume whether a displayed value is jornada, total or another score when points_status is ambiguous.",
     "team_players_detected": 16,
     "team_players_with_points": 16,
-    "market_players_detected": 33,
-    "market_players_with_points": 33,
+    "market_players_detected": 29,
+    "market_players_with_points": 29,
     "standings_rows_detected": 7,
     "standings_rows_with_points": 7
   },
@@ -78357,9 +78192,9 @@
     {
       "name": "Samuhg22",
       "user_id": "13390634",
-      "players_detected": 17,
-      "players_with_displayed_points": 17,
-      "sum_displayed_player_points": 1021,
+      "players_detected": 19,
+      "players_with_displayed_points": 19,
+      "sum_displayed_player_points": 1134,
       "players": [
         {
           "player_id": "30444",
@@ -78544,6 +78379,19 @@
           ]
         },
         {
+          "player_id": "29403",
+          "name": "P. Ciss",
+          "displayed_points": 46,
+          "points_status": "single_visible_value",
+          "score_candidates": [
+            {
+              "class": "points",
+              "text": "46",
+              "value": 46
+            }
+          ]
+        },
+        {
           "player_id": "70638",
           "name": "A. Gordon",
           "displayed_points": 83,
@@ -78553,6 +78401,19 @@
               "class": "points",
               "text": "83",
               "value": 83
+            }
+          ]
+        },
+        {
+          "player_id": "70941",
+          "name": "B. Nsongo",
+          "displayed_points": 67,
+          "points_status": "single_visible_value",
+          "score_candidates": [
+            {
+              "class": "points",
+              "text": "67",
+              "value": 67
             }
           ]
         },
@@ -79540,7 +79401,7 @@
       ]
     }
   ],
-  "market_slot": "evening",
+  "market_slot": "morning",
   "snapshot_finalized": true,
   "capture_integrity": {
     "current_clause_capture_complete": true,
