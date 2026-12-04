@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-04T10:27:10+01:00",
+  "captured_at": "2026-12-04T17:16:49+01:00",
   "source": "github-actions-cloud",
   "initial_balance_assumption": 50000000,
   "last_team_reset_at": "2026-08-07 13:40:33",
@@ -114,7 +114,7 @@
       "image_urls": [
         "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65136.png?version=20250814153342"
       ],
-      "delta_since_previous_snapshot": null,
+      "delta_since_previous_snapshot": 0,
       "daily_market_change": -6000,
       "daily_market_change_pct": -0.36,
       "weekly_market_change": 3000,
@@ -128,7 +128,7 @@
           "value": 29
         }
       ],
-      "displayed_points_delta_since_previous_snapshot": null
+      "displayed_points_delta_since_previous_snapshot": 0
     },
     {
       "player_id": "58820",
@@ -1574,7 +1574,7 @@
     "missing_identity_economic_rows": [],
     "ownership_warnings": [],
     "ownership_warning_count": 0,
-    "identity_aliases_resolved_by_unique_name": 343,
+    "identity_aliases_resolved_by_unique_name": 345,
     "source": "economic-signature consolidation + chronological player-ownership replay; duplicate representations are excluded from cash and roster accounting"
   },
   "transfers_detected": [
@@ -70873,11 +70873,72 @@
     "projected_squad_if_all_active_bids_win": null,
     "projected_free_slots_if_all_active_bids_win": null
   },
-  "received_offers": [],
+  "received_offers": [
+    {
+      "player_id": "1713",
+      "name": "F. Lejeune 💥",
+      "market_value": 7556000,
+      "offer_amount": 7253760,
+      "offer_vs_market_value": -302240,
+      "offer_pct_of_market_value": 96.0,
+      "net_purchase_capacity_if_accepted": 5364760,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "52375",
+      "name": "L. Yamal 💥",
+      "market_value": 25176000,
+      "offer_amount": 24672480,
+      "offer_vs_market_value": -503520,
+      "offer_pct_of_market_value": 98.0,
+      "net_purchase_capacity_if_accepted": 18378480,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "58820",
+      "name": "M. Casadó 💥",
+      "market_value": 1609000,
+      "offer_amount": 1609000,
+      "offer_vs_market_value": 0,
+      "offer_pct_of_market_value": 100.0,
+      "net_purchase_capacity_if_accepted": 1206750,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "59506",
+      "name": "J. Rodríguez",
+      "market_value": 3252000,
+      "offer_amount": 3414600,
+      "offer_vs_market_value": 162600,
+      "offer_pct_of_market_value": 105.0,
+      "net_purchase_capacity_if_accepted": 2601600,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "70255",
+      "name": "I. Luque 💥",
+      "market_value": 1360000,
+      "offer_amount": 1305600,
+      "offer_vs_market_value": -54400,
+      "offer_pct_of_market_value": 96.0,
+      "net_purchase_capacity_if_accepted": 965600,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    },
+    {
+      "player_id": "1385821",
+      "name": "C. Romero",
+      "market_value": 11991000,
+      "offer_amount": 12110910,
+      "offer_vs_market_value": 119910,
+      "offer_pct_of_market_value": 101.0,
+      "net_purchase_capacity_if_accepted": 9113160,
+      "source": "Mister .offers-received / li.offer-wrapper"
+    }
+  ],
   "received_offers_status": {
     "status": "ok",
-    "count": 0,
-    "inbox_count": 0,
+    "count": 6,
+    "inbox_count": 6,
     "source": "Mister .offers-received / li.offer-wrapper",
     "diagnostics": []
   },
@@ -71059,7 +71120,7 @@
     "all_raised_investments_exact": true,
     "ale_balance_difference_after_clause_adjustment": 0,
     "balance_integrity_ok": true,
-    "previous_successful_clause_snapshot_at": "2026-12-04T05:49:56+01:00",
+    "previous_successful_clause_snapshot_at": "2026-12-04T10:27:10+01:00",
     "official_clause_view_enabled": true,
     "official_clause_view_diagnostics": {
       "start_url": "https://mister.mundodeportivo.com/users/12165479/ale",
@@ -71554,8 +71615,7 @@
       "balance_adjustment_formula": "cash_refund - removed_historical_investment",
       "correction_entry": "clause_drop_semantic_correction",
       "pre_sale_rule": "when the feed proves a drop but the player was sold before a lower-clause snapshot, reconstruct it from the last positive clause state and the sale"
-    },
-    "change_attribution_policy": "If a raise is first detected between an evening snapshot and the next morning snapshot, attribute it to the previous evening unless an explicit timestamp/date proves otherwise."
+    }
   },
   "clause_ledger_status": {
     "status": "ok",
@@ -71570,7 +71630,7 @@
         "player": "Á. Valles",
         "canonical_episode": "12165510|53111|2026-08-27 05:00:29|7612000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 261,
+        "history_observations_replayed": 262,
         "previous_bounds": [
           2684400,
           2684400
@@ -71655,7 +71715,7 @@
         "player": "Angeliño",
         "canonical_episode": "15441764|71795|2026-08-23 08:27:51|2000000",
         "removed_orphan_episodes": [],
-        "history_observations_replayed": 281,
+        "history_observations_replayed": 282,
         "previous_bounds": [
           0,
           0
@@ -71788,10 +71848,10 @@
     ],
     "identity_repair_git_history": {
       "status": "ok",
-      "commits_seen": 673,
+      "commits_seen": 675,
       "commits_inspected": 600,
       "parseable_snapshots": 600,
-      "complete_snapshots": 522,
+      "complete_snapshots": 523,
       "unique_complete_snapshots": 294
     },
     "transitions": [],
@@ -72940,7 +73000,7 @@
         "finality": "unknown_from_feed_alone"
       }
     ],
-    "previous_persisted_snapshot_captured_at": "2026-12-04T05:49:56+01:00",
+    "previous_persisted_snapshot_captured_at": "2026-12-04T10:27:10+01:00",
     "source": "Mister feed category gameweek_end -> latest nested ranking.positions[].payment per gameweek",
     "semantics": "latest payment is cumulative for that gameweek and replaces earlier provisional closure payments; standard point/rank/goal/ideal-XI/fixed bonuses are not double-counted separately",
     "diagnostic_semantics": "delta_vs_previous_snapshot_payment compares against the previous persisted enriched snapshot; feed-to-feed deltas are secondary because Mister may rewrite older closure rows",
@@ -73097,7 +73157,7 @@
   },
   "persistent_cash_reconciliation": {
     "status": "ok",
-    "previous_snapshot_at": "2026-12-04T05:49:56+01:00",
+    "previous_snapshot_at": "2026-12-04T10:27:10+01:00",
     "restored_count": 124,
     "restored_total": 139276800,
     "events": [
@@ -77420,7 +77480,7 @@
         },
         {
           "player_id": "29403",
-          "name": null,
+          "name": "P. Ciss",
           "acquisition_cost": 3555555,
           "acquired_at": "2026-12-04 05:00:17"
         },
@@ -77638,7 +77698,7 @@
         },
         {
           "player_id": "29403",
-          "name": null,
+          "name": "P. Ciss",
           "acquisition_cost": 3555555,
           "acquired_at": "2026-12-04 05:00:17"
         },
@@ -79386,8 +79446,7 @@
       ]
     }
   ],
-  "capture_context": "emergency_live_outside_market_window",
-  "market_slot": "recovery",
+  "market_slot": "evening",
   "snapshot_finalized": true,
   "capture_integrity": {
     "current_clause_capture_complete": true,
@@ -79400,26 +79459,5 @@
     "ale_balance_matches_real": true,
     "all_roster_counts_match": true,
     "persistent_transfer_history": true
-  },
-  "transfer_identity_resolution": {
-    "status": "partial",
-    "resolved_by_reconciliation": 2,
-    "unresolved_total": 54,
-    "unresolved_ale": 6,
-    "methods": {
-      "exact_previous_received_offer": 1,
-      "player_id_catalog": 1
-    },
-    "ledger_details_patched": 0,
-    "policy": "Resolve missing feed player via player_id, exact prior received offer, then unique roster delta; never guess ambiguous candidates."
-  },
-  "clause_buyouts_since_previous": [],
-  "clause_buyout_capture": {
-    "status": "ok",
-    "direct_manager_transfers_seen": 28,
-    "clause_buyouts_classified": 11,
-    "unresolved_direct_manager_transfers": 0,
-    "new_since_previous_snapshot": 0,
-    "policy": "Direct manager transfer is a clause buyout only when ownership delta resolves the player and transfer amount matches seller's previous clause within 2 euros of Mister rounding."
   }
 }
