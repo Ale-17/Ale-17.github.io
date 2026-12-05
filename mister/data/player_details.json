@@ -3114,10 +3114,10 @@
     },
     "118": {
       "player_id": "118",
-      "name": "Jonny",
+      "name": "Jonny Otto",
       "profile_url": "https://mister.mundodeportivo.com/players/118/jonny-otto",
-      "season_points": 32,
-      "matches_played": 14,
+      "season_points": 40,
+      "matches_played": 15,
       "matches": [
         {
           "gameweek": "J1",
@@ -3924,6 +3924,74 @@
             "duelLost": 7
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 6,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 2,
+              "rating": 6.5
+            }
+          },
+          "sofascore_rating": 6.5,
+          "market_value_at_gameweek": 1556000,
+          "stats": {
+            "duelWon": 0,
+            "goalAssist": 0,
+            "aerialLost": 1,
+            "interceptionWon": 2,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 0,
+            "minutesPlayed": 90,
+            "totalLongBalls": 5,
+            "accurateLongBalls": 3,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 0,
+            "keyPass": 0,
+            "totalPass": 55,
+            "goalsPrevented": 0,
+            "duelLost": 3,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 50,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 3,
+            "shotOffTarget": 0,
+            "totalContest": 0
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "capture_status": "ok",
@@ -3940,7 +4008,10 @@
         "4050",
         "4051",
         "4052",
-        "4053"
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -3954,19 +4025,22 @@
         "4050",
         "4051",
         "4052",
-        "4053"
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "profile_stats": {
         "cláusula": "7.810.500",
         "goles": "0",
-        "media": "2,7",
-        "partidos": "10",
-        "puntos": "27",
-        "tarjetas": "0",
-        "valor": "3.029.000"
+        "media": "3,1",
+        "partidos": "13",
+        "puntos": "40",
+        "tarjetas": "1",
+        "valor": "1.556.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-11-07T00:32:37+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:13+01:00",
       "relevant_capture_sources": [
         "recent_transfer"
       ],
@@ -5580,8 +5654,8 @@
       "player_id": "64411",
       "name": "Youssef Enríquez",
       "profile_url": "https://mister.mundodeportivo.com/players/64411/youssef-enriquez",
-      "season_points": 31,
-      "matches_played": 14,
+      "season_points": 32,
+      "matches_played": 15,
       "matches": [
         {
           "gameweek": "J1",
@@ -6295,6 +6369,75 @@
             "duelLost": 2
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 2,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": false,
+          "role": "bench",
+          "sub_event": "sub_in",
+          "minutes": 23,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 1,
+              "rating": 6.3
+            }
+          },
+          "sofascore_rating": 6.3,
+          "market_value_at_gameweek": 234000,
+          "stats": {
+            "duelWon": 0,
+            "goalAssist": 0,
+            "aerialLost": 0,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 0,
+            "minutesPlayed": 23,
+            "totalLongBalls": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 0,
+            "keyPass": 0,
+            "totalPass": 9,
+            "goalsPrevented": 0,
+            "duelLost": 0,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 8,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 0,
+            "shotOffTarget": 0,
+            "totalContest": 0
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "capture_status": "ok",
@@ -6313,7 +6456,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -6329,19 +6473,20 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "profile_stats": {
         "cláusula": "2.265.000",
         "goles": "0",
-        "media": "2,8",
-        "partidos": "11",
-        "puntos": "31",
+        "media": "2,7",
+        "partidos": "12",
+        "puntos": "32",
         "tarjetas": "0",
-        "valor": "187.000"
+        "valor": "234.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-11-29T01:09:24+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:52+01:00",
       "relevant_capture_sources": [
         "recent_transfer"
       ],
@@ -12471,8 +12616,8 @@
       "player_id": "68606",
       "name": "Ángel",
       "profile_url": "https://mister.mundodeportivo.com/players/68606/angel-perez",
-      "season_points": 72,
-      "matches_played": 14,
+      "season_points": 82,
+      "matches_played": 15,
       "matches": [
         {
           "gameweek": "J1",
@@ -13327,6 +13472,74 @@
             "interceptionWon": 0,
             "totalClearance": 2,
             "accuratePass": 15
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 10,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 10,
+              "rating": null
+            },
+            "marca": {
+              "points": 10,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 9,
+              "rating": 7.8
+            }
+          },
+          "sofascore_rating": 7.8,
+          "market_value_at_gameweek": 8929000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 2,
+            "wonContest": 2,
+            "keyPass": 3,
+            "totalClearance": 2,
+            "totalPass": 19,
+            "duelLost": 2,
+            "goalAssist": 0,
+            "duelWon": 5,
+            "onTargetScoringAttempt": 1,
+            "interceptionWon": 1,
+            "shotOffTarget": 1,
+            "minutesPlayed": 90,
+            "totalTackle": 1,
+            "aerialLost": 0,
+            "totalLongBalls": 3,
+            "aerialWon": 0,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 2,
+            "goals": 0,
+            "accuratePass": 14,
+            "blockedScoringAttempt": 0
           },
           "source": "Mister player gameweek popup"
         }
@@ -17726,11 +17939,11 @@
         "partidos": "9",
         "puntos": "43",
         "tarjetas": "1",
-        "valor": "3.197.000",
-        "cláusula": "4.795.500"
+        "valor": "3.252.000",
+        "cláusula": "4.878.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:23+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:12+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -26378,11 +26591,11 @@
         "partidos": "14",
         "puntos": "112",
         "tarjetas": "4",
-        "valor": "14.919.000",
-        "cláusula": "29.838.000"
+        "valor": "15.095.000",
+        "cláusula": "30.190.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:54+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:48+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -27323,16 +27536,16 @@
         "partidos": "14",
         "puntos": "80",
         "tarjetas": "4",
-        "valor": "13.108.000"
+        "valor": "13.233.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:32+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:22+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
         "league_roster"
       ],
-      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
+      "recent_transfer_checked_at": "2026-12-05T02:05:28+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'I. Vicente', got 'Iñigo'",
       "last_transfer_seen_at": "2026-12-03 05:00:20"
     },
@@ -30130,8 +30343,8 @@
       "player_id": "11697",
       "name": "Lucas",
       "profile_url": "https://mister.mundodeportivo.com/players/11697/lucas-boye",
-      "season_points": 74,
-      "matches_played": 13,
+      "season_points": 81,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -30926,6 +31139,96 @@
             "accuratePass": 13,
             "goals": 1,
             "aerialWon": 2
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J14",
+          "gameweek_id": "4055",
+          "status": "played",
+          "home_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "away_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "opponent": {
+            "id": "15",
+            "name": null,
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png?version=20221205131749"
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 7,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 20,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 9,
+              "rating": null
+            },
+            "marca": {
+              "points": 5,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 7,
+              "rating": 6.8
+            }
+          },
+          "sofascore_rating": 6.8,
+          "market_value_at_gameweek": 10062000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 1,
+            "keyPass": 0,
+            "totalClearance": 0,
+            "totalPass": 1,
+            "duelLost": 3,
+            "goalAssist": 0,
+            "duelWon": 1,
+            "onTargetScoringAttempt": 1,
+            "interceptionWon": 1,
+            "shotOffTarget": 0,
+            "minutesPlayed": 20,
+            "totalTackle": 0,
+            "aerialLost": 0,
+            "totalLongBalls": 0,
+            "aerialWon": 0,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 2,
+            "goals": 1,
+            "accuratePass": 1,
+            "blockedScoringAttempt": 0
           },
           "source": "Mister player gameweek popup"
         }
@@ -31854,10 +32157,10 @@
     },
     "36048": {
       "player_id": "36048",
-      "name": "Nahuel",
+      "name": "Nahuel Tenaglia",
       "profile_url": "https://mister.mundodeportivo.com/players/36048/nahuel-tenaglia",
-      "season_points": 63,
-      "matches_played": 14,
+      "season_points": 69,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -32751,6 +33054,74 @@
             "accuratePass": 7
           },
           "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 6,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 7,
+              "rating": 7.5
+            }
+          },
+          "sofascore_rating": 7.5,
+          "market_value_at_gameweek": 7222000,
+          "stats": {
+            "duelWon": 5,
+            "goalAssist": 0,
+            "aerialLost": 3,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 1,
+            "minutesPlayed": 90,
+            "totalLongBalls": 2,
+            "accurateLongBalls": 0,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 3,
+            "keyPass": 1,
+            "totalPass": 24,
+            "goalsPrevented": 0,
+            "duelLost": 5,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 20,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 10,
+            "shotOffTarget": 0,
+            "totalContest": 1
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "recent_transfer_checked_at": "2026-09-13T21:32:06+02:00",
@@ -32769,7 +33140,9 @@
         "4051",
         "4052",
         "4053",
-        "4054"
+        "4054",
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -32784,29 +33157,31 @@
         "4051",
         "4052",
         "4053",
-        "4054"
+        "4054",
+        "4055",
+        "4056"
       ],
       "profile_stats": {
         "cláusula": "15.117.000",
         "goles": "1",
-        "media": "4,3",
-        "partidos": "13",
-        "puntos": "56",
+        "media": "4,6",
+        "partidos": "15",
+        "puntos": "69",
         "tarjetas": "3",
-        "valor": "7.971.000"
+        "valor": "7.222.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-11-22T00:40:02+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:43+01:00",
       "relevant_capture_sources": [
         "recent_transfer"
       ]
     },
     "25867": {
       "player_id": "25867",
-      "name": "Antonio",
+      "name": "Antonio Blanco",
       "profile_url": "https://mister.mundodeportivo.com/players/25867/antonio-blanco",
-      "season_points": 49,
-      "matches_played": 14,
+      "season_points": 56,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -33641,6 +34016,75 @@
             "duelLost": 8
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 2,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 86,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 2,
+              "rating": 6.5
+            }
+          },
+          "sofascore_rating": 6.5,
+          "market_value_at_gameweek": 6015000,
+          "stats": {
+            "duelWon": 3,
+            "goalAssist": 0,
+            "aerialLost": 0,
+            "interceptionWon": 1,
+            "blockedScoringAttempt": 2,
+            "aerialWon": 0,
+            "minutesPlayed": 86,
+            "totalLongBalls": 3,
+            "accurateLongBalls": 3,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 2,
+            "keyPass": 0,
+            "totalPass": 25,
+            "goalsPrevented": 0,
+            "duelLost": 7,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 21,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 1,
+            "shotOffTarget": 2,
+            "totalContest": 0
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "expected_played_gameweek_ids": [
@@ -33655,7 +34099,10 @@
         "4050",
         "4051",
         "4052",
-        "4053"
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -33669,21 +34116,25 @@
         "4050",
         "4051",
         "4052",
-        "4053"
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "profile_stats": {
         "goles": "0",
-        "media": "3,8",
-        "partidos": "11",
-        "puntos": "42",
+        "media": "4,0",
+        "partidos": "14",
+        "puntos": "56",
         "tarjetas": "3",
-        "valor": "4.289.000",
-        "cláusula": "7.611.000"
+        "valor": "6.015.000",
+        "cláusula": "9.022.500"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-11-07T00:32:48+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:54+01:00",
       "relevant_capture_sources": [
-        "recent_transfer"
+        "recent_transfer",
+        "league_roster"
       ],
       "recent_transfer_checked_at": "2026-11-21T01:04:41+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Jugador 25867', got 'Antonio'",
@@ -38625,10 +39076,10 @@
     },
     "60888": {
       "player_id": "60888",
-      "name": "Roberto Fernández",
+      "name": "Roberto",
       "profile_url": "https://mister.mundodeportivo.com/players/60888/roberto-fernandez",
-      "season_points": 87,
-      "matches_played": 14,
+      "season_points": 97,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -39514,6 +39965,75 @@
             "totalPass": 20
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 10,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 83,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 5,
+              "rating": null
+            },
+            "marca": {
+              "points": 9,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 12,
+              "rating": 7.8
+            }
+          },
+          "sofascore_rating": 7.8,
+          "market_value_at_gameweek": 13287000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 1,
+            "wonContest": 1,
+            "keyPass": 0,
+            "totalClearance": 2,
+            "totalPass": 10,
+            "duelLost": 4,
+            "goalAssist": 0,
+            "duelWon": 7,
+            "onTargetScoringAttempt": 1,
+            "interceptionWon": 2,
+            "shotOffTarget": 0,
+            "minutesPlayed": 83,
+            "totalTackle": 2,
+            "aerialLost": 3,
+            "totalLongBalls": 1,
+            "aerialWon": 3,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 1,
+            "goals": 1,
+            "accuratePass": 7,
+            "blockedScoringAttempt": 2
+          },
+          "source": "Mister player gameweek popup"
         }
       ],
       "expected_played_gameweek_ids": [
@@ -39998,10 +40518,10 @@
     },
     "66706": {
       "player_id": "66706",
-      "name": "Javi Hernandez",
+      "name": "Javi",
       "profile_url": "https://mister.mundodeportivo.com/players/66706/javi-hernandez",
-      "season_points": 52,
-      "matches_played": 14,
+      "season_points": 59,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -40894,6 +41414,74 @@
             "totalPass": 9
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 7,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 6,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 8,
+              "rating": 7.7
+            }
+          },
+          "sofascore_rating": 7.7,
+          "market_value_at_gameweek": 5706000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 3,
+            "keyPass": 3,
+            "totalClearance": 1,
+            "totalPass": 28,
+            "duelLost": 7,
+            "goalAssist": 1,
+            "duelWon": 10,
+            "onTargetScoringAttempt": 0,
+            "interceptionWon": 0,
+            "shotOffTarget": 1,
+            "minutesPlayed": 90,
+            "totalTackle": 2,
+            "aerialLost": 0,
+            "totalLongBalls": 2,
+            "aerialWon": 1,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 4,
+            "goals": 0,
+            "accuratePass": 23,
+            "blockedScoringAttempt": 3
+          },
+          "source": "Mister player gameweek popup"
         }
       ],
       "expected_played_gameweek_ids": [
@@ -51213,10 +51801,10 @@
         "partidos": "14",
         "puntos": "71",
         "tarjetas": "0",
-        "valor": "15.268.000"
+        "valor": "15.294.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:51+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:42+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -53874,7 +54462,7 @@
     },
     "70941": {
       "player_id": "70941",
-      "name": "Bil Nsongo",
+      "name": "Jugador 70941",
       "profile_url": "https://mister.mundodeportivo.com/players/70941/bil-nsongo",
       "season_points": 67,
       "matches_played": 14,
@@ -54826,9 +55414,9 @@
       "relevant_capture_sources": [
         "recent_transfer"
       ],
-      "recent_transfer_checked_at": "2026-11-24T05:01:53+01:00",
+      "recent_transfer_checked_at": "2026-12-05T02:05:28+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Jugador 70941', got 'Bil'",
-      "last_transfer_seen_at": "2026-11-22 08:23:57"
+      "last_transfer_seen_at": "2026-12-04 05:00:17"
     },
     "70950": {
       "player_id": "70950",
@@ -60479,7 +61067,7 @@
         "recent_transfer",
         "league_roster"
       ],
-      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
+      "recent_transfer_checked_at": "2026-12-05T02:05:28+01:00",
       "recent_transfer_source": "latest.transfers_detected -> canonical Mister player profile",
       "last_transfer_seen_at": "2026-12-02 08:08:28"
     },
@@ -62213,10 +62801,10 @@
     },
     "6034": {
       "player_id": "6034",
-      "name": "Edu Expósito",
+      "name": "Edu",
       "profile_url": "https://mister.mundodeportivo.com/players/6034/edu-exposito",
-      "season_points": 68,
-      "matches_played": 14,
+      "season_points": 75,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -63038,7 +63626,17 @@
             "name": null,
             "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png?version=20221205131749"
           },
-          "source": "Mister player profile DOM (popup unavailable)"
+          "source": "Mister player gameweek popup",
+          "home_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "away_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          }
         },
         {
           "gameweek": "J14",
@@ -63108,6 +63706,74 @@
             "totalPass": 21
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 7,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 6,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 8,
+              "rating": 7.6
+            }
+          },
+          "sofascore_rating": 7.6,
+          "market_value_at_gameweek": 10055000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 2,
+            "wonContest": 0,
+            "keyPass": 2,
+            "totalClearance": 2,
+            "totalPass": 71,
+            "duelLost": 0,
+            "goalAssist": 0,
+            "duelWon": 5,
+            "onTargetScoringAttempt": 0,
+            "interceptionWon": 1,
+            "shotOffTarget": 0,
+            "minutesPlayed": 90,
+            "totalTackle": 3,
+            "aerialLost": 0,
+            "totalLongBalls": 8,
+            "aerialWon": 2,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 0,
+            "goals": 0,
+            "accuratePass": 60,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
         }
       ],
       "missing_played_gameweek_ids": [],
@@ -66366,10 +67032,10 @@
     },
     "1256139": {
       "player_id": "1256139",
-      "name": "Jugador 1256139",
+      "name": "Vanja Drkušić",
       "profile_url": "https://mister.mundodeportivo.com/players/1256139/vanja-drkusic",
-      "season_points": 24,
-      "matches_played": 12,
+      "season_points": 28,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -66382,7 +67048,10 @@
         "4050",
         "4051",
         "4052",
-        "4053"
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -66396,17 +67065,20 @@
         "4050",
         "4051",
         "4052",
-        "4053"
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "cláusula": "2.867.070",
         "goles": "0",
-        "media": "3,4",
-        "partidos": "7",
-        "puntos": "24",
+        "media": "3,5",
+        "partidos": "8",
+        "puntos": "28",
         "tarjetas": "0",
-        "valor": "1.125.000"
+        "valor": "569.000"
       },
       "matches": [
         {
@@ -66947,13 +67619,102 @@
             "totalContest": 0
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J13",
+          "gameweek_id": "4054",
+          "status": "played",
+          "opponent": {
+            "id": "1",
+            "name": null,
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png?version=20221205131749"
+          },
+          "source": "Mister player profile DOM (popup unavailable)"
+        },
+        {
+          "gameweek": "J14",
+          "gameweek_id": "4055",
+          "status": "played",
+          "opponent": {
+            "id": "9",
+            "name": null,
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/9.png?version=20221205131749"
+          },
+          "source": "Mister player profile DOM (popup unavailable)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 4,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 6,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 4,
+              "rating": 6.8
+            }
+          },
+          "sofascore_rating": 6.8,
+          "market_value_at_gameweek": 569000,
+          "stats": {
+            "duelWon": 2,
+            "goalAssist": 0,
+            "aerialLost": 1,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 1,
+            "minutesPlayed": 90,
+            "totalLongBalls": 2,
+            "accurateLongBalls": 0,
+            "wonContest": 1,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 0,
+            "keyPass": 0,
+            "totalPass": 44,
+            "goalsPrevented": 0,
+            "duelLost": 1,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 39,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 12,
+            "shotOffTarget": 0,
+            "totalContest": 1
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-11-07T23:19:57+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:33+01:00",
       "relevant_capture_sources": [
-        "recent_transfer",
-        "league_roster"
+        "recent_transfer"
       ],
       "recent_transfer_checked_at": "2026-11-18T02:01:30+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Jugador 1256139', got 'Vanja'",
@@ -68521,8 +69282,8 @@
       "player_id": "17568",
       "name": "Pol Lozano",
       "profile_url": "https://mister.mundodeportivo.com/players/17568/pol-lozano",
-      "season_points": 29,
-      "matches_played": 14,
+      "season_points": 32,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -68537,7 +69298,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -68553,17 +69315,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "cláusula": "1.950.000",
         "goles": "0",
         "media": "2,9",
-        "partidos": "10",
-        "puntos": "29",
+        "partidos": "11",
+        "puntos": "32",
         "tarjetas": "2",
-        "valor": "856.000"
+        "valor": "985.000"
       },
       "matches": [
         {
@@ -69248,10 +70011,79 @@
             "totalPass": 73
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": false,
+          "role": "bench",
+          "sub_event": "sub_in",
+          "minutes": 57,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 4,
+              "rating": 6.8
+            }
+          },
+          "sofascore_rating": 6.8,
+          "market_value_at_gameweek": 985000,
+          "stats": {
+            "duelWon": 2,
+            "goalAssist": 0,
+            "aerialLost": 0,
+            "interceptionWon": 1,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 0,
+            "minutesPlayed": 57,
+            "totalLongBalls": 1,
+            "accurateLongBalls": 1,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 1,
+            "keyPass": 0,
+            "totalPass": 39,
+            "goalsPrevented": 0,
+            "duelLost": 1,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 34,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 1,
+            "shotOffTarget": 0,
+            "totalContest": 0
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-01T09:47:13+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:52+01:00",
       "relevant_capture_sources": [
         "recent_transfer",
         "league_roster"
@@ -73991,8 +74823,8 @@
       "player_id": "29169",
       "name": "Pablo Ibáñez",
       "profile_url": "https://mister.mundodeportivo.com/players/29169/pablo-ibanez",
-      "season_points": 56,
-      "matches_played": 14,
+      "season_points": 59,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -74007,7 +74839,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -74023,17 +74856,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "cláusula": "7.449.000",
         "goles": "1",
-        "media": "4,0",
-        "partidos": "14",
-        "puntos": "56",
+        "media": "3,9",
+        "partidos": "15",
+        "puntos": "59",
         "tarjetas": "3",
-        "valor": "4.379.000"
+        "valor": "3.843.000"
       },
       "matches": [
         {
@@ -74929,10 +75763,79 @@
             "duelLost": 5
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 67,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 3,
+              "rating": 6.6
+            }
+          },
+          "sofascore_rating": 6.6,
+          "market_value_at_gameweek": 3843000,
+          "stats": {
+            "duelWon": 4,
+            "goalAssist": 0,
+            "aerialLost": 2,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 0,
+            "minutesPlayed": 67,
+            "totalLongBalls": 3,
+            "accurateLongBalls": 1,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 2,
+            "keyPass": 0,
+            "totalPass": 19,
+            "goalsPrevented": 0,
+            "duelLost": 5,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 14,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 1,
+            "shotOffTarget": 0,
+            "totalContest": 0
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-11-29T01:07:24+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:36+01:00",
       "relevant_capture_sources": [
         "recent_transfer"
       ],
@@ -74942,10 +75845,10 @@
     },
     "3060": {
       "player_id": "3060",
-      "name": "Mariano",
+      "name": "Mariano Díaz",
       "profile_url": "https://mister.mundodeportivo.com/players/3060/mariano-diaz",
-      "season_points": 74,
-      "matches_played": 14,
+      "season_points": 77,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -74956,7 +75859,12 @@
         "4048",
         "4049",
         "4050",
-        "4051"
+        "4051",
+        "4052",
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -74968,17 +75876,22 @@
         "4048",
         "4049",
         "4050",
-        "4051"
+        "4051",
+        "4052",
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "cláusula": "8.442.000",
-        "goles": "3",
-        "media": "5,3",
-        "partidos": "10",
-        "puntos": "53",
-        "tarjetas": "2",
-        "valor": "5.221.000"
+        "goles": "4",
+        "media": "5,1",
+        "partidos": "15",
+        "puntos": "77",
+        "tarjetas": "3",
+        "valor": "4.537.000"
       },
       "matches": [
         {
@@ -75859,10 +76772,79 @@
             "accuratePass": 5
           },
           "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": false,
+          "role": "bench",
+          "sub_event": "sub_in",
+          "minutes": 70,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 3,
+              "rating": 6.6
+            }
+          },
+          "sofascore_rating": 6.6,
+          "market_value_at_gameweek": 4537000,
+          "stats": {
+            "duelWon": 5,
+            "goalAssist": 0,
+            "aerialLost": 1,
+            "interceptionWon": 1,
+            "blockedScoringAttempt": 1,
+            "aerialWon": 2,
+            "minutesPlayed": 70,
+            "totalLongBalls": 1,
+            "accurateLongBalls": 1,
+            "wonContest": 2,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 1,
+            "keyPass": 1,
+            "totalPass": 10,
+            "goalsPrevented": 0,
+            "duelLost": 3,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 7,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 2,
+            "shotOffTarget": 1,
+            "totalContest": 2
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-10-24T21:51:09+02:00",
+      "relevant_capture_at": "2026-12-05T02:25:40+01:00",
       "relevant_capture_sources": [
         "recent_transfer"
       ],
@@ -78550,7 +79532,7 @@
     },
     "364": {
       "player_id": "364",
-      "name": "Jugador 364",
+      "name": "S. Canales",
       "profile_url": "https://mister.mundodeportivo.com/players/364/sergio-canales",
       "season_points": 58,
       "matches_played": 14,
@@ -79485,16 +80467,16 @@
         "recent_transfer",
         "league_roster"
       ],
-      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
-      "recent_transfer_error": "profile identity mismatch: expected 'Jugador 364', got 'Sergio'",
+      "recent_transfer_checked_at": "2026-12-05T02:05:28+01:00",
+      "recent_transfer_error": "profile identity mismatch: expected 'S. Canales', got 'Sergio'",
       "last_transfer_seen_at": "2026-12-03 08:34:10"
     },
     "392": {
       "player_id": "392",
-      "name": "Denis",
+      "name": "Denis Suárez",
       "profile_url": "https://mister.mundodeportivo.com/players/392/denis-suarez",
-      "season_points": 44,
-      "matches_played": 14,
+      "season_points": 51,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -79506,7 +80488,11 @@
         "4049",
         "4050",
         "4051",
-        "4052"
+        "4052",
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -79519,17 +80505,21 @@
         "4049",
         "4050",
         "4051",
-        "4052"
+        "4052",
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "cláusula": "2.998.821",
-        "goles": "0",
-        "media": "3,3",
-        "partidos": "10",
-        "puntos": "33",
+        "goles": "1",
+        "media": "3,9",
+        "partidos": "13",
+        "puntos": "51",
         "tarjetas": "1",
-        "valor": "1.499.000"
+        "valor": "1.189.000"
       },
       "matches": [
         {
@@ -80322,10 +81312,78 @@
             "duelLost": 5
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 2,
+              "rating": 6.5
+            }
+          },
+          "sofascore_rating": 6.5,
+          "market_value_at_gameweek": 1189000,
+          "stats": {
+            "duelWon": 3,
+            "goalAssist": 0,
+            "aerialLost": 0,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 1,
+            "aerialWon": 1,
+            "minutesPlayed": 90,
+            "totalLongBalls": 7,
+            "accurateLongBalls": 5,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 2,
+            "totalTackle": 1,
+            "keyPass": 2,
+            "totalPass": 42,
+            "goalsPrevented": 0,
+            "duelLost": 5,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 33,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 0,
+            "shotOffTarget": 0,
+            "totalContest": 3
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-11-01T23:34:35+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:46+01:00",
       "relevant_capture_sources": [
         "recent_transfer"
       ],
@@ -82767,8 +83825,8 @@
       "player_id": "53143",
       "name": "Abde Rebbach",
       "profile_url": "https://mister.mundodeportivo.com/players/53143/abde-rebbach",
-      "season_points": 47,
-      "matches_played": 14,
+      "season_points": 50,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -82783,7 +83841,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -82799,17 +83858,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "cláusula": "4.033.332",
         "goles": "0",
-        "media": "3,4",
-        "partidos": "14",
-        "puntos": "47",
+        "media": "3,3",
+        "partidos": "15",
+        "puntos": "50",
         "tarjetas": "4",
-        "valor": "434.000"
+        "valor": "712.000"
       },
       "matches": [
         {
@@ -83705,10 +84765,79 @@
             "duelLost": 6
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 67,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 4,
+              "rating": 6.8
+            }
+          },
+          "sofascore_rating": 6.8,
+          "market_value_at_gameweek": 712000,
+          "stats": {
+            "duelWon": 5,
+            "goalAssist": 0,
+            "aerialLost": 0,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 1,
+            "aerialWon": 1,
+            "minutesPlayed": 67,
+            "totalLongBalls": 4,
+            "accurateLongBalls": 2,
+            "wonContest": 1,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 2,
+            "keyPass": 1,
+            "totalPass": 22,
+            "goalsPrevented": 0,
+            "duelLost": 4,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 16,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 1,
+            "shotOffTarget": 0,
+            "totalContest": 1
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-11-29T01:05:11+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:04+01:00",
       "relevant_capture_sources": [
         "recent_transfer",
         "league_roster"
@@ -87406,8 +88535,8 @@
       "player_id": "60271",
       "name": "Rafa Bauza",
       "profile_url": "https://mister.mundodeportivo.com/players/60271/rafa-bauza",
-      "season_points": 19,
-      "matches_played": 14,
+      "season_points": 20,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -87422,7 +88551,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -87438,17 +88568,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "cláusula": "1.000.000",
         "goles": "0",
-        "media": "2,7",
-        "partidos": "7",
-        "puntos": "19",
+        "media": "2,5",
+        "partidos": "8",
+        "puntos": "20",
         "tarjetas": "2",
-        "valor": "160.000"
+        "valor": "193.000"
       },
       "matches": [
         {
@@ -88015,10 +89146,79 @@
             "totalPass": 28
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 1,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": false,
+          "role": "bench",
+          "sub_event": "sub_in",
+          "minutes": 19,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 0,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 1,
+              "rating": 6.2
+            }
+          },
+          "sofascore_rating": 6.2,
+          "market_value_at_gameweek": 193000,
+          "stats": {
+            "duelWon": 0,
+            "goalAssist": 0,
+            "aerialLost": 1,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 0,
+            "minutesPlayed": 19,
+            "totalLongBalls": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 0,
+            "keyPass": 0,
+            "totalPass": 4,
+            "goalsPrevented": 0,
+            "duelLost": 3,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 3,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 0,
+            "shotOffTarget": 0,
+            "totalContest": 0
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-01T09:48:30+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:49+01:00",
       "relevant_capture_sources": [
         "recent_transfer"
       ],
@@ -95238,8 +96438,8 @@
       "player_id": "68652",
       "name": "V. Koski",
       "profile_url": "https://mister.mundodeportivo.com/players/68652/v-koski",
-      "season_points": 50,
-      "matches_played": 14,
+      "season_points": 53,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -95254,7 +96454,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -95270,17 +96471,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
-        "cláusula": "4.581.000",
+        "cláusula": "4.719.000",
         "goles": "1",
-        "media": "3,6",
-        "partidos": "14",
-        "puntos": "50",
+        "media": "3,5",
+        "partidos": "15",
+        "puntos": "53",
         "tarjetas": "0",
-        "valor": "3.054.000"
+        "valor": "3.146.000"
       },
       "matches": [
         {
@@ -96160,10 +97362,78 @@
             "duelLost": 1
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 3,
+              "rating": 6.7
+            }
+          },
+          "sofascore_rating": 6.7,
+          "market_value_at_gameweek": 3146000,
+          "stats": {
+            "duelWon": 4,
+            "goalAssist": 0,
+            "aerialLost": 3,
+            "interceptionWon": 2,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 2,
+            "minutesPlayed": 90,
+            "totalLongBalls": 5,
+            "accurateLongBalls": 2,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 1,
+            "keyPass": 0,
+            "totalPass": 25,
+            "goalsPrevented": 0,
+            "duelLost": 3,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 20,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 6,
+            "shotOffTarget": 0,
+            "totalContest": 0
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:48+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:39+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -118865,8 +120135,8 @@
       "player_id": "29163",
       "name": "O. El Hilali",
       "profile_url": "https://mister.mundodeportivo.com/players/29163/o-el-hilali",
-      "season_points": 57,
-      "matches_played": 14,
+      "season_points": 53,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -118881,7 +120151,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -118897,17 +120168,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "goles": "0",
-        "media": "4,4",
-        "partidos": "13",
-        "puntos": "57",
-        "tarjetas": "3",
-        "valor": "8.882.000",
-        "cláusula": "13.323.000"
+        "media": "3,8",
+        "partidos": "14",
+        "puntos": "53",
+        "tarjetas": "4",
+        "valor": "9.344.000",
+        "cláusula": "14.016.000"
       },
       "matches": [
         {
@@ -119753,10 +121025,78 @@
             "totalPass": 79
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": -4,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": -4,
+              "rating": null
+            },
+            "marca": {
+              "points": -4,
+              "rating": null
+            },
+            "sofascore": {
+              "points": -4,
+              "rating": 6.5
+            }
+          },
+          "sofascore_rating": 6.5,
+          "market_value_at_gameweek": 9344000,
+          "stats": {
+            "duelWon": 4,
+            "goalAssist": 0,
+            "aerialLost": 1,
+            "interceptionWon": 2,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 2,
+            "minutesPlayed": 90,
+            "totalLongBalls": 1,
+            "accurateLongBalls": 0,
+            "wonContest": 1,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 0,
+            "keyPass": 1,
+            "totalPass": 59,
+            "goalsPrevented": 0,
+            "duelLost": 2,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 57,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 7,
+            "shotOffTarget": 0,
+            "totalContest": 1
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-01T09:47:16+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:58+01:00",
       "relevant_capture_sources": [
         "recent_transfer",
         "league_roster"
@@ -119767,7 +121107,7 @@
     },
     "29403": {
       "player_id": "29403",
-      "name": "Pathé",
+      "name": "P. Ciss",
       "profile_url": "https://mister.mundodeportivo.com/players/29403/pathe-ciss",
       "season_points": 40,
       "matches_played": 12,
@@ -120502,7 +121842,10 @@
       "relevant_capture_at": "2026-09-19T21:39:10+02:00",
       "relevant_capture_sources": [
         "recent_transfer"
-      ]
+      ],
+      "recent_transfer_checked_at": "2026-12-05T02:05:28+01:00",
+      "recent_transfer_error": "profile identity mismatch: expected 'P. Ciss', got 'Pathé'",
+      "last_transfer_seen_at": "2026-12-04 05:00:17"
     },
     "3117": {
       "player_id": "3117",
@@ -130364,7 +131707,7 @@
       "relevant_capture_sources": [
         "recent_transfer"
       ],
-      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
+      "recent_transfer_checked_at": "2026-12-05T02:05:28+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Jugador 60210', got 'Pau'",
       "last_transfer_seen_at": "2026-12-03 05:00:20"
     },
@@ -154144,10 +155487,10 @@
     },
     "65476": {
       "player_id": "65476",
-      "name": "C. Riedel",
-      "profile_url": "https://mister.mundodeportivo.com/players/65476/c-riedel",
-      "season_points": 5,
-      "matches_played": 3,
+      "name": "Clemens",
+      "profile_url": "https://mister.mundodeportivo.com/players/65476/clemens-riedel",
+      "season_points": 38,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -154290,9 +155633,649 @@
           "opponent": {
             "id": "16",
             "name": null,
-            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/16.png?version="
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/16.png?version=20221205131749"
           },
-          "source": "Mister player profile DOM (popup unavailable)"
+          "source": "Mister player gameweek popup",
+          "home_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "away_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          }
+        },
+        {
+          "gameweek": "J4",
+          "gameweek_id": "4045",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "away_team": {
+            "id": "17",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png?version=20221205131749",
+            "name": "Sevilla"
+          },
+          "opponent": {
+            "id": "17",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png?version=20221205131749",
+            "name": "Sevilla"
+          },
+          "home_away": "home",
+          "starter": false,
+          "role": "bench",
+          "sub_event": "sub_in",
+          "minutes": 16,
+          "score": "1 - 1",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 0,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 4,
+              "rating": 6.8
+            }
+          },
+          "sofascore_rating": 6.8,
+          "market_value_at_gameweek": 1891000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 1,
+            "wonContest": 0,
+            "keyPass": 0,
+            "totalClearance": 0,
+            "totalPass": 11,
+            "duelLost": 0,
+            "goalAssist": 0,
+            "duelWon": 0,
+            "onTargetScoringAttempt": 0,
+            "interceptionWon": 0,
+            "shotOffTarget": 0,
+            "minutesPlayed": 16,
+            "totalTackle": 0,
+            "aerialLost": 0,
+            "totalLongBalls": 1,
+            "aerialWon": 0,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 0,
+            "goals": 0,
+            "accuratePass": 10,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J5",
+          "gameweek_id": "4046",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "50",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/50.png?version=20221205131749",
+            "name": "Osasuna"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "50",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/50.png?version=20221205131749",
+            "name": "Osasuna"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "0 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 3,
+              "rating": 6.7
+            }
+          },
+          "sofascore_rating": 6.7,
+          "market_value_at_gameweek": 1486000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 3,
+            "wonContest": 0,
+            "keyPass": 0,
+            "totalClearance": 9,
+            "totalPass": 44,
+            "duelLost": 5,
+            "goalAssist": 0,
+            "duelWon": 5,
+            "onTargetScoringAttempt": 0,
+            "interceptionWon": 2,
+            "shotOffTarget": 0,
+            "minutesPlayed": 90,
+            "totalTackle": 2,
+            "aerialLost": 2,
+            "totalLongBalls": 9,
+            "aerialWon": 3,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 0,
+            "goals": 0,
+            "accuratePass": 35,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J6",
+          "gameweek_id": "4047",
+          "status": "played",
+          "points": 2,
+          "home_team": {
+            "id": "14",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png?version=20221205131749",
+            "name": "Rayo Vallecano"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "14",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png?version=20221205131749",
+            "name": "Rayo Vallecano"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 1",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 2,
+              "rating": 6.4
+            }
+          },
+          "sofascore_rating": 6.4,
+          "market_value_at_gameweek": 1951000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 1,
+            "wonContest": 0,
+            "keyPass": 0,
+            "totalClearance": 5,
+            "totalPass": 45,
+            "duelLost": 2,
+            "goalAssist": 0,
+            "duelWon": 2,
+            "onTargetScoringAttempt": 1,
+            "interceptionWon": 0,
+            "shotOffTarget": 0,
+            "minutesPlayed": 90,
+            "totalTackle": 0,
+            "aerialLost": 1,
+            "totalLongBalls": 5,
+            "aerialWon": 1,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 0,
+            "goals": 0,
+            "accuratePass": 39,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J7",
+          "gameweek_id": "4048",
+          "status": "played",
+          "points": 2,
+          "home_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "away_team": {
+            "id": "23",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png?version=20221205131749",
+            "name": "Elche"
+          },
+          "opponent": {
+            "id": "23",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png?version=20221205131749",
+            "name": "Elche"
+          },
+          "home_away": "home",
+          "starter": false,
+          "role": "bench",
+          "sub_event": "sub_in",
+          "minutes": 23,
+          "score": "1 - 3",
+          "providers": {
+            "as": {
+              "points": -2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 3,
+              "rating": 6.7
+            }
+          },
+          "sofascore_rating": 6.7,
+          "market_value_at_gameweek": 1348000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 1,
+            "wonContest": 0,
+            "keyPass": 0,
+            "totalClearance": 1,
+            "totalPass": 32,
+            "duelLost": 2,
+            "goalAssist": 0,
+            "duelWon": 2,
+            "onTargetScoringAttempt": 0,
+            "interceptionWon": 1,
+            "shotOffTarget": 0,
+            "minutesPlayed": 23,
+            "totalTackle": 0,
+            "aerialLost": 1,
+            "totalLongBalls": 1,
+            "aerialWon": 2,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 0,
+            "goals": 0,
+            "accuratePass": 30,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J8",
+          "gameweek_id": "4049",
+          "status": "played",
+          "points": 5,
+          "home_team": {
+            "id": "13",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/13.png?version=20260621192402",
+            "name": "Málaga"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "13",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/13.png?version=20260621192402",
+            "name": "Málaga"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "1 - 1",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 5,
+              "rating": 7.0
+            }
+          },
+          "sofascore_rating": 7.0,
+          "market_value_at_gameweek": 860000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 2,
+            "wonContest": 3,
+            "keyPass": 0,
+            "totalClearance": 6,
+            "totalPass": 39,
+            "duelLost": 2,
+            "goalAssist": 0,
+            "duelWon": 6,
+            "onTargetScoringAttempt": 0,
+            "interceptionWon": 1,
+            "shotOffTarget": 0,
+            "minutesPlayed": 90,
+            "totalTackle": 1,
+            "aerialLost": 1,
+            "totalLongBalls": 4,
+            "aerialWon": 2,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 3,
+            "goals": 0,
+            "accuratePass": 37,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J9",
+          "gameweek_id": "4050",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "away_team": {
+            "id": "2",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png?version=20240613184505",
+            "name": "Atlético"
+          },
+          "opponent": {
+            "id": "2",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png?version=20240613184505",
+            "name": "Atlético"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "0 - 1",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 4,
+              "rating": 6.8
+            }
+          },
+          "sofascore_rating": 6.8,
+          "market_value_at_gameweek": 1101000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 2,
+            "wonContest": 0,
+            "keyPass": 0,
+            "totalClearance": 4,
+            "totalPass": 36,
+            "duelLost": 2,
+            "goalAssist": 0,
+            "duelWon": 0,
+            "onTargetScoringAttempt": 0,
+            "interceptionWon": 1,
+            "shotOffTarget": 0,
+            "minutesPlayed": 90,
+            "totalTackle": 0,
+            "aerialLost": 1,
+            "totalLongBalls": 6,
+            "aerialWon": 0,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 0,
+            "goals": 0,
+            "accuratePass": 30,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J10",
+          "gameweek_id": "4051",
+          "status": "played",
+          "home_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "away_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "opponent": {
+            "id": "1490",
+            "name": null,
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1490.png?version=20260619162046"
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J11",
+          "gameweek_id": "4052",
+          "status": "played",
+          "home_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "away_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "opponent": {
+            "id": "20",
+            "name": null,
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png?version=20221205131749"
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J12",
+          "gameweek_id": "4053",
+          "status": "played",
+          "home_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "away_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "opponent": {
+            "id": "6",
+            "name": null,
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/6.png?version=20260626093814"
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J13",
+          "gameweek_id": "4054",
+          "status": "played",
+          "points": 4,
+          "home_team": {
+            "id": "1",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png?version=20221205131749",
+            "name": "Athletic Club"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "1",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png?version=20221205131749",
+            "name": "Athletic Club"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "0 - 1",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 6,
+              "rating": 7.2
+            }
+          },
+          "sofascore_rating": 7.2,
+          "market_value_at_gameweek": 177000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 1,
+            "wonContest": 1,
+            "keyPass": 0,
+            "totalClearance": 12,
+            "totalPass": 43,
+            "duelLost": 4,
+            "goalAssist": 0,
+            "duelWon": 6,
+            "onTargetScoringAttempt": 0,
+            "interceptionWon": 1,
+            "shotOffTarget": 0,
+            "minutesPlayed": 90,
+            "totalTackle": 1,
+            "aerialLost": 1,
+            "totalLongBalls": 7,
+            "aerialWon": 2,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 1,
+            "goals": 0,
+            "accuratePass": 33,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J14",
+          "gameweek_id": "4055",
+          "status": "played",
+          "home_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "away_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "opponent": {
+            "id": "9",
+            "name": null,
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/9.png?version=20221205131749"
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 11,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 11,
+              "rating": null
+            },
+            "marca": {
+              "points": 11,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 11,
+              "rating": 7.3
+            }
+          },
+          "sofascore_rating": 7.3,
+          "market_value_at_gameweek": 191000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 0,
+            "keyPass": 0,
+            "totalClearance": 5,
+            "totalPass": 46,
+            "duelLost": 4,
+            "goalAssist": 0,
+            "duelWon": 4,
+            "onTargetScoringAttempt": 1,
+            "interceptionWon": 1,
+            "shotOffTarget": 2,
+            "minutesPlayed": 90,
+            "totalTackle": 2,
+            "aerialLost": 2,
+            "totalLongBalls": 7,
+            "aerialWon": 1,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 0,
+            "goals": 1,
+            "accuratePass": 36,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
         }
       ],
       "missing_played_gameweek_ids": [],
@@ -163107,8 +165090,8 @@
       "player_id": "71140",
       "name": "Quilindschy",
       "profile_url": "https://mister.mundodeportivo.com/players/71140/q-hartman",
-      "season_points": 29,
-      "matches_played": 14,
+      "season_points": 30,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -163123,7 +165106,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -163139,17 +165123,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "goles": "0",
-        "media": "3,6",
-        "partidos": "8",
-        "puntos": "29",
-        "tarjetas": "0",
-        "valor": "1.198.000",
-        "cláusula": "1.797.000"
+        "media": "3,3",
+        "partidos": "9",
+        "puntos": "30",
+        "tarjetas": "1",
+        "valor": "1.329.000",
+        "cláusula": "1.993.500"
       },
       "matches": [
         {
@@ -163824,11 +165809,81 @@
             "totalPass": 88
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 1,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": false,
+          "role": "bench",
+          "sub_event": "sub_in",
+          "minutes": 19,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 0,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 0,
+              "rating": 6.1
+            }
+          },
+          "sofascore_rating": 6.1,
+          "market_value_at_gameweek": 1329000,
+          "stats": {
+            "duelWon": 0,
+            "goalAssist": 0,
+            "aerialLost": 0,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 0,
+            "minutesPlayed": 19,
+            "totalLongBalls": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 0,
+            "keyPass": 0,
+            "totalPass": 1,
+            "goalsPrevented": 0,
+            "duelLost": 1,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 1,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 0,
+            "shotOffTarget": 0,
+            "totalContest": 0
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-01T09:47:56+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:45+01:00",
       "relevant_capture_sources": [
+        "market",
         "recent_transfer",
         "league_roster"
       ],
@@ -177716,11 +179771,11 @@
         "partidos": "14",
         "puntos": "46",
         "tarjetas": "1",
-        "valor": "7.413.000",
-        "cláusula": "11.119.500"
+        "valor": "7.556.000",
+        "cláusula": "11.334.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:03+01:00",
+      "relevant_capture_at": "2026-12-05T02:23:52+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -183064,11 +185119,11 @@
         "partidos": "15",
         "puntos": "167",
         "tarjetas": "4",
-        "valor": "25.164.000",
+        "valor": "25.176.000",
         "cláusula": "100.000.002"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:09+01:00",
+      "relevant_capture_at": "2026-12-05T02:23:58+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -184041,11 +186096,11 @@
         "partidos": "14",
         "puntos": "169",
         "tarjetas": "1",
-        "valor": "22.584.000",
+        "valor": "22.641.000",
         "cláusula": "77.777.780"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:38+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:29+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -194520,8 +196575,8 @@
       "player_id": "64468",
       "name": "Tyrhys Dolan",
       "profile_url": "https://mister.mundodeportivo.com/players/64468/tyrhys-dolan",
-      "season_points": 42,
-      "matches_played": 14,
+      "season_points": 43,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -195276,6 +197331,75 @@
             "totalPass": 13
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 1,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 70,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": -1,
+              "rating": 5.9
+            }
+          },
+          "sofascore_rating": 5.9,
+          "market_value_at_gameweek": 958000,
+          "stats": {
+            "duelWon": 1,
+            "goalAssist": 0,
+            "aerialLost": 1,
+            "interceptionWon": 1,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 0,
+            "minutesPlayed": 70,
+            "totalLongBalls": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 1,
+            "keyPass": 0,
+            "totalPass": 15,
+            "goalsPrevented": 0,
+            "duelLost": 7,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 11,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 1,
+            "shotOffTarget": 1,
+            "totalContest": 3
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "expected_played_gameweek_ids": [
@@ -195292,7 +197416,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -195308,18 +197433,19 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "profile_stats": {
         "goles": "1",
-        "media": "3,8",
-        "partidos": "11",
-        "puntos": "42",
+        "media": "3,6",
+        "partidos": "12",
+        "puntos": "43",
         "tarjetas": "0",
-        "valor": "1.012.000"
+        "valor": "958.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-01T09:48:41+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:55+01:00",
       "relevant_capture_sources": [
         "recent_transfer"
       ],
@@ -195329,10 +197455,10 @@
     },
     "63727": {
       "player_id": "63727",
-      "name": "Marcos",
+      "name": "Marcos Fernández",
       "profile_url": "https://mister.mundodeportivo.com/players/63727/marcos-fernandez",
-      "season_points": 30,
-      "matches_played": 14,
+      "season_points": 43,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -196063,6 +198189,75 @@
             "totalPass": 1
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 2,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": false,
+          "role": "bench",
+          "sub_event": "sub_in",
+          "minutes": 20,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 2,
+              "rating": 6.4
+            }
+          },
+          "sofascore_rating": 6.4,
+          "market_value_at_gameweek": 554000,
+          "stats": {
+            "duelWon": 2,
+            "goalAssist": 0,
+            "aerialLost": 2,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 1,
+            "minutesPlayed": 20,
+            "totalLongBalls": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 1,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 0,
+            "keyPass": 0,
+            "totalPass": 5,
+            "goalsPrevented": 0,
+            "duelLost": 4,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 5,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 1,
+            "shotOffTarget": 0,
+            "totalContest": 2
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "expected_played_gameweek_ids": [
@@ -196071,7 +198266,16 @@
         "4044",
         "4045",
         "4046",
-        "4047"
+        "4047",
+        "4048",
+        "4049",
+        "4050",
+        "4051",
+        "4052",
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -196079,21 +198283,30 @@
         "4044",
         "4045",
         "4046",
-        "4047"
+        "4047",
+        "4048",
+        "4049",
+        "4050",
+        "4051",
+        "4052",
+        "4053",
+        "4054",
+        "4055",
+        "4056"
       ],
       "profile_stats": {
         "goles": "1",
-        "media": "4,8",
-        "partidos": "5",
-        "puntos": "24",
+        "media": "3,6",
+        "partidos": "12",
+        "puntos": "43",
         "tarjetas": "2",
-        "valor": "836.000",
+        "valor": "554.000",
         "cláusula": "11.217.500"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-09-17T22:37:50+02:00",
+      "relevant_capture_at": "2026-12-05T02:25:10+01:00",
       "relevant_capture_sources": [
-        "market",
+        "recent_transfer",
         "featured"
       ],
       "recent_transfer_checked_at": "2026-11-06T00:43:44+01:00",
@@ -196147,7 +198360,7 @@
         "partidos": "6",
         "puntos": "47",
         "tarjetas": "2",
-        "valor": "12.040.000",
+        "valor": "11.991.000",
         "cláusula": "19.584.000"
       },
       "matches": [
@@ -196682,7 +198895,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T20:59:59+01:00",
+      "relevant_capture_at": "2026-12-05T02:23:48+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -199257,8 +201470,8 @@
         "partidos": "12",
         "puntos": "83",
         "tarjetas": "1",
-        "valor": "16.647.000",
-        "cláusula": "49.941.000"
+        "valor": "16.722.000",
+        "cláusula": "50.166.000"
       },
       "matches": [
         {
@@ -200075,7 +202288,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:41+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:32+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -200858,8 +203071,8 @@
       "player_id": "29167",
       "name": "Ángel Fortuño",
       "profile_url": "https://mister.mundodeportivo.com/players/29167/angel-fortuno",
-      "season_points": 57,
-      "matches_played": 14,
+      "season_points": 63,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -200874,7 +203087,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -200890,17 +203104,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "goles": "0",
-        "media": "8,1",
-        "partidos": "7",
-        "puntos": "57",
+        "media": "7,9",
+        "partidos": "8",
+        "puntos": "63",
         "tarjetas": "0",
-        "valor": "5.287.000",
-        "cláusula": "16.920.000"
+        "valor": "5.666.000",
+        "cláusula": "16.998.000"
       },
       "matches": [
         {
@@ -201525,10 +203740,78 @@
             "totalPass": 61
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 6,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 6,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 5,
+              "rating": 7.0
+            }
+          },
+          "sofascore_rating": 7.0,
+          "market_value_at_gameweek": 5666000,
+          "stats": {
+            "duelWon": 0,
+            "goalAssist": 0,
+            "aerialLost": 0,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 0,
+            "aerialWon": 0,
+            "minutesPlayed": 90,
+            "totalLongBalls": 17,
+            "accurateLongBalls": 9,
+            "wonContest": 0,
+            "onTargetScoringAttempt": 0,
+            "totalTackle": 0,
+            "keyPass": 0,
+            "totalPass": 40,
+            "goalsPrevented": -0.2431,
+            "duelLost": 0,
+            "savedShotsFromInsideTheBox": 3,
+            "accuratePass": 32,
+            "goals": 0,
+            "saves": 3,
+            "totalClearance": 4,
+            "shotOffTarget": 0,
+            "totalContest": 0
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-01T09:47:20+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:01+01:00",
       "relevant_capture_sources": [
         "recent_transfer",
         "league_roster"
@@ -207980,11 +210263,11 @@
         "partidos": "14",
         "puntos": "66",
         "tarjetas": "2",
-        "valor": "7.690.000",
-        "cláusula": "11.535.000"
+        "valor": "7.808.000",
+        "cláusula": "11.712.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:29+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:19+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -223291,7 +225574,7 @@
         "recent_transfer",
         "league_roster"
       ],
-      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
+      "recent_transfer_checked_at": "2026-12-05T02:05:28+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Jugador 59593', got 'Logan'",
       "last_transfer_seen_at": "2026-12-02 22:00:15"
     },
@@ -228489,10 +230772,10 @@
         "partidos": "15",
         "puntos": "97",
         "tarjetas": "2",
-        "valor": "18.759.000"
+        "valor": "18.841.000"
       },
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:44+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:36+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -239482,7 +241765,7 @@
           "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
-      "recent_transfer_checked_at": "2026-12-03T20:37:18+01:00",
+      "recent_transfer_checked_at": "2026-12-05T02:05:28+01:00",
       "recent_transfer_error": "profile identity mismatch: expected 'Jugador 4836165', got 'Roy'",
       "last_transfer_seen_at": "2026-12-03 17:03:07",
       "expected_played_gameweek_ids": [
@@ -252963,8 +255246,8 @@
         "partidos": "8",
         "puntos": "33",
         "tarjetas": "3",
-        "valor": "1.316.000",
-        "cláusula": "1.974.000"
+        "valor": "1.360.000",
+        "cláusula": "2.040.000"
       },
       "matches": [
         {
@@ -253607,7 +255890,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:27+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:16+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -257483,8 +259766,8 @@
         "partidos": "6",
         "puntos": "20",
         "tarjetas": "0",
-        "valor": "1.553.000",
-        "cláusula": "2.329.500"
+        "valor": "1.609.000",
+        "cláusula": "2.413.500"
       },
       "matches": [
         {
@@ -257945,7 +260228,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:12+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:01+01:00",
       "relevant_capture_sources": [
         "my_team",
         "market",
@@ -266016,8 +268299,8 @@
       "player_id": "59641",
       "name": "Toni",
       "profile_url": "https://mister.mundodeportivo.com/players/59641/toni-martinez",
-      "season_points": 42,
-      "matches_played": 14,
+      "season_points": 52,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -266887,6 +269170,74 @@
             "interceptionWon": 0,
             "totalClearance": 3,
             "accuratePass": 16
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 10,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "home_away": "home",
+          "starter": true,
+          "role": "starter",
+          "minutes": 90,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 9,
+              "rating": null
+            },
+            "marca": {
+              "points": 9,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 10,
+              "rating": 7.4
+            }
+          },
+          "sofascore_rating": 7.4,
+          "market_value_at_gameweek": 2716000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 2,
+            "wonContest": 0,
+            "keyPass": 3,
+            "totalClearance": 4,
+            "totalPass": 22,
+            "duelLost": 7,
+            "goalAssist": 0,
+            "duelWon": 3,
+            "onTargetScoringAttempt": 1,
+            "interceptionWon": 0,
+            "shotOffTarget": 1,
+            "minutesPlayed": 90,
+            "totalTackle": 0,
+            "aerialLost": 2,
+            "totalLongBalls": 2,
+            "aerialWon": 3,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 0,
+            "goals": 1,
+            "accuratePass": 21,
+            "blockedScoringAttempt": 3
           },
           "source": "Mister player gameweek popup"
         }
@@ -268194,13 +270545,13 @@
       ],
       "capture_status": "ok",
       "profile_stats": {
-        "cláusula": "30.144.000",
+        "cláusula": "30.268.000",
         "goles": "2",
         "media": "5,8",
         "partidos": "13",
         "puntos": "75",
         "tarjetas": "1",
-        "valor": "15.072.000"
+        "valor": "15.134.000"
       },
       "matches": [
         {
@@ -269121,7 +271472,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:06+01:00",
+      "relevant_capture_at": "2026-12-05T02:23:55+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -276215,8 +278566,8 @@
         "partidos": "10",
         "puntos": "38",
         "tarjetas": "2",
-        "valor": "1.919.000",
-        "cláusula": "3.838.000"
+        "valor": "2.002.000",
+        "cláusula": "4.004.000"
       },
       "matches": [
         {
@@ -276986,7 +279337,7 @@
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-03T21:00:35+01:00",
+      "relevant_capture_at": "2026-12-05T02:24:26+01:00",
       "relevant_capture_sources": [
         "my_team",
         "recent_transfer",
@@ -292994,8 +295345,8 @@
       "player_id": "6065",
       "name": "Pere",
       "profile_url": "https://mister.mundodeportivo.com/players/6065/pere-milla",
-      "season_points": 20,
-      "matches_played": 12,
+      "season_points": 26,
+      "matches_played": 15,
       "capture_status": "ok",
       "matches": [
         {
@@ -293585,6 +295936,165 @@
             "interceptionWon": 1
           },
           "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J13",
+          "gameweek_id": "4054",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "1",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png?version=20221205131749",
+            "name": "Athletic Club"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "1",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png?version=20221205131749",
+            "name": "Athletic Club"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 57,
+          "score": "0 - 1",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 3,
+              "rating": 6.7
+            }
+          },
+          "sofascore_rating": 6.7,
+          "market_value_at_gameweek": 759000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 0,
+            "keyPass": 1,
+            "totalClearance": 0,
+            "totalPass": 13,
+            "duelLost": 5,
+            "goalAssist": 0,
+            "duelWon": 3,
+            "onTargetScoringAttempt": 0,
+            "interceptionWon": 1,
+            "shotOffTarget": 0,
+            "minutesPlayed": 57,
+            "totalTackle": 1,
+            "aerialLost": 2,
+            "totalLongBalls": 0,
+            "aerialWon": 0,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 2,
+            "goals": 0,
+            "accuratePass": 11,
+            "blockedScoringAttempt": 0
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J14",
+          "gameweek_id": "4055",
+          "status": "played",
+          "home_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "away_team": {
+            "id": null,
+            "logo_url": null,
+            "name": ""
+          },
+          "opponent": {
+            "id": "9",
+            "name": null,
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/9.png?version=20221205131749"
+          },
+          "source": "Mister player gameweek popup"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 3,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 70,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 2,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 4,
+              "rating": 6.8
+            }
+          },
+          "sofascore_rating": 6.8,
+          "market_value_at_gameweek": 1058000,
+          "stats": {
+            "saves": 0,
+            "goalsPrevented": 0,
+            "accurateLongBalls": 0,
+            "wonContest": 0,
+            "keyPass": 3,
+            "totalClearance": 0,
+            "totalPass": 13,
+            "duelLost": 3,
+            "goalAssist": 1,
+            "duelWon": 1,
+            "onTargetScoringAttempt": 1,
+            "interceptionWon": 0,
+            "shotOffTarget": 0,
+            "minutesPlayed": 70,
+            "totalTackle": 0,
+            "aerialLost": 1,
+            "totalLongBalls": 0,
+            "aerialWon": 1,
+            "savedShotsFromInsideTheBox": 0,
+            "totalContest": 0,
+            "goals": 0,
+            "accuratePass": 9,
+            "blockedScoringAttempt": 1
+          },
+          "source": "Mister player gameweek popup"
         }
       ]
     },
@@ -293958,8 +296468,8 @@
       "player_id": "5521760",
       "name": "A. Santiago",
       "profile_url": "https://mister.mundodeportivo.com/players/5521760/a-santiago",
-      "season_points": 18,
-      "matches_played": 14,
+      "season_points": 23,
+      "matches_played": 15,
       "expected_played_gameweek_ids": [
         "3968",
         "4043",
@@ -293974,7 +296484,8 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "captured_played_gameweek_ids": [
         "3968",
@@ -293990,17 +296501,18 @@
         "4052",
         "4053",
         "4054",
-        "4055"
+        "4055",
+        "4056"
       ],
       "capture_status": "ok",
       "profile_stats": {
         "goles": "0",
-        "media": "4,5",
-        "partidos": "4",
-        "puntos": "18",
+        "media": "4,6",
+        "partidos": "5",
+        "puntos": "23",
         "tarjetas": "2",
-        "valor": "1.825.000",
-        "cláusula": "6.387.500"
+        "valor": "1.979.000",
+        "cláusula": "6.926.500"
       },
       "matches": [
         {
@@ -294388,10 +296900,79 @@
             "totalPass": 18
           },
           "source": "Mister player gameweek popup (robust async capture)"
+        },
+        {
+          "gameweek": "J15",
+          "gameweek_id": "4056",
+          "status": "played",
+          "points": 5,
+          "home_team": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "away_team": {
+            "id": "8",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png?version=20221205131749",
+            "name": "Espanyol"
+          },
+          "opponent": {
+            "id": "48",
+            "logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png?version=20221205134308",
+            "name": "Alavés"
+          },
+          "home_away": "away",
+          "starter": true,
+          "role": "starter",
+          "sub_event": "sub_out",
+          "minutes": 83,
+          "score": "2 - 2",
+          "providers": {
+            "as": {
+              "points": 2,
+              "rating": null
+            },
+            "marca": {
+              "points": 6,
+              "rating": null
+            },
+            "sofascore": {
+              "points": 5,
+              "rating": 7.0
+            }
+          },
+          "sofascore_rating": 7.0,
+          "market_value_at_gameweek": 1979000,
+          "stats": {
+            "duelWon": 3,
+            "goalAssist": 0,
+            "aerialLost": 0,
+            "interceptionWon": 0,
+            "blockedScoringAttempt": 1,
+            "aerialWon": 0,
+            "minutesPlayed": 83,
+            "totalLongBalls": 3,
+            "accurateLongBalls": 0,
+            "wonContest": 1,
+            "onTargetScoringAttempt": 1,
+            "totalTackle": 0,
+            "keyPass": 3,
+            "totalPass": 28,
+            "goalsPrevented": 0,
+            "duelLost": 4,
+            "savedShotsFromInsideTheBox": 0,
+            "accuratePass": 20,
+            "goals": 0,
+            "saves": 0,
+            "totalClearance": 2,
+            "shotOffTarget": 0,
+            "totalContest": 2
+          },
+          "source": "Mister player gameweek popup (robust async capture)"
         }
       ],
       "missing_played_gameweek_ids": [],
-      "relevant_capture_at": "2026-12-01T09:47:22+01:00",
+      "relevant_capture_at": "2026-12-05T02:25:07+01:00",
       "relevant_capture_sources": [
         "recent_transfer",
         "league_roster"
@@ -297807,31 +300388,41 @@
       ]
     }
   },
-  "featured_players_persisted": 55,
+  "featured_players_persisted": 62,
   "players_available_total": 546,
-  "relevant_capture_at": "2026-12-03T21:00:54+01:00",
+  "relevant_capture_at": "2026-12-05T02:25:56+01:00",
   "relevant_capture_scope": "all",
-  "relevant_players_total": 342,
-  "relevant_players_with_history": 337,
+  "relevant_players_total": 343,
+  "relevant_players_with_history": 338,
   "relevant_players_without_played_history": 5,
   "relevant_players_incomplete": 0,
-  "relevant_expected_played_rows": 4244,
-  "relevant_captured_played_rows": 4244,
+  "relevant_expected_played_rows": 4317,
+  "relevant_captured_played_rows": 4317,
   "relevant_missing_played_rows": 0,
-  "relevant_recent_rows_complete": 1339,
-  "relevant_recent_rows_total": 1339,
-  "relevant_capture_requested": 16,
-  "relevant_capture_captured": 16,
+  "relevant_recent_rows_complete": 1343,
+  "relevant_recent_rows_total": 1343,
+  "relevant_capture_requested": 33,
+  "relevant_capture_captured": 33,
   "relevant_capture_failures": [],
   "incremental_refresh_gameweek_id": "4056",
-  "incremental_refresh_requested": 16,
+  "incremental_refresh_requested": 33,
   "incremental_refresh_mine": 16,
-  "incremental_refresh_live_missing": 0,
-  "featured_profiles_updated_at": "2026-12-03T20:37:16+01:00",
-  "recent_transfer_profiles_updated_at": "2026-12-03T20:37:18+01:00",
+  "incremental_refresh_live_missing": 18,
+  "featured_profiles_updated_at": "2026-12-05T02:04:35+01:00",
+  "recent_transfer_profiles_updated_at": "2026-12-05T02:05:28+01:00",
   "recent_transfer_profiles_requested": 8,
   "recent_transfer_profiles_captured": 1,
   "recent_transfer_profile_failures": [
+    {
+      "player_id": "29403",
+      "name": "P. Ciss",
+      "error": "profile identity mismatch: expected 'P. Ciss', got 'Pathé'"
+    },
+    {
+      "player_id": "70941",
+      "name": "Jugador 70941",
+      "error": "profile identity mismatch: expected 'Jugador 70941', got 'Bil'"
+    },
     {
       "player_id": "4836165",
       "name": "Jugador 4836165",
@@ -297839,8 +300430,8 @@
     },
     {
       "player_id": "364",
-      "name": "Jugador 364",
-      "error": "profile identity mismatch: expected 'Jugador 364', got 'Sergio'"
+      "name": "S. Canales",
+      "error": "profile identity mismatch: expected 'S. Canales', got 'Sergio'"
     },
     {
       "player_id": "22604",
@@ -297856,16 +300447,6 @@
       "player_id": "59593",
       "name": "Jugador 59593",
       "error": "profile identity mismatch: expected 'Jugador 59593', got 'Logan'"
-    },
-    {
-      "player_id": "68652",
-      "name": "V. Koski",
-      "error": "profile identity mismatch: expected 'V. Koski', got 'Ville'"
-    },
-    {
-      "player_id": "20141",
-      "name": "Jugador 20141",
-      "error": "profile identity mismatch: expected 'Jugador 20141', got 'Germán'"
     }
   ]
 }
