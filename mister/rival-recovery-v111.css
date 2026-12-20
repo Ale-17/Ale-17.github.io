@@ -1,0 +1,12 @@
+.recovery-card{border:1px solid #35443e;background:#111719;border-radius:20px;padding:15px;margin:12px 0 16px;color:#f1f5f4;position:relative;z-index:1}
+.recovery-title{display:flex;align-items:center;justify-content:space-between;gap:8px}.recovery-title h2{font-size:20px;line-height:1.2;margin:0;color:#f3f6f5}
+.recovery-badge{border:1px solid #78643d;border-radius:100px;padding:5px 9px;color:#f2cb76;font-size:11px;font-weight:700;white-space:nowrap}
+.recovery-date,.recovery-note,.recovery-foot{margin:8px 0;font-size:12px;color:#a6b0b3;line-height:1.45}
+.recovery-own{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#172b23;border:1px solid #285941;border-radius:11px;padding:12px;margin:13px 0;font-size:13px;color:#b5c9bd}.recovery-own strong{color:#65df9e;font-size:17px}
+.recovery-list{display:flex;flex-direction:column}.recovery-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:11px 1px;border-bottom:1px solid #2b3336}.recovery-left{min-width:0;flex:1}.recovery-right{text-align:right;flex-shrink:0}.recovery-row strong{display:block;font-size:14px}.recovery-right strong{font-size:17px;color:#f2cb76;font-variant-numeric:tabular-nums}.recovery-row small{display:block;font-size:11px;color:#9da9b0;margin-top:3px;line-height:1.4}.recovery-row .recovery-warning{color:#e5b970}.recovery-foot{margin-top:12px}
+.recovery-active #appBoot{display:none!important}.recovery-active [data-screen=home]>.action-card,.recovery-active #homeStats,.recovery-active #rankBadge,.recovery-active #rivalCapacity{display:none!important}
+.recovery-active [data-screen=table]>section:has(#rivalCapacity){display:none!important}
+.privacy-mode .recovery-card{display:none!important}
+
+.recovery-active .balance-chip:has(.recovery-header-balance) #headerBalance{display:none!important}.recovery-active .balance-chip:has(.recovery-header-balance)>span:first-child{font-size:0!important}.recovery-active .balance-chip:has(.recovery-header-balance)>span:first-child::after{content:'SALDO OBS.';font-size:10px}.recovery-header-balance{color:#65df9e!important}
+.recovery-active #leagueTable{display:none!important}
