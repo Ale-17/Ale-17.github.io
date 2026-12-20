@@ -2,9 +2,9 @@
   "schema_version": 1,
   "status": "provisional_reconstruction",
   "snapshot_finalized": false,
-  "captured_at": "2026-12-20T06:41:45+01:00",
+  "captured_at": "2026-12-20T19:37:40+01:00",
   "baseline_at": "2026-12-06T17:14:43+01:00",
-  "cash_observations_through": "2026-12-13",
+  "cash_observations_through": "2026-12-20",
   "transfer_count": 57,
   "rosters_reconciled": true,
   "managers": [
@@ -14,8 +14,8 @@
       "observed_roster_count": 16,
       "certified_balance": -4794682,
       "net_transfers": 4531170,
-      "documented_payment_delta": 3980000,
-      "subtotal_before_pending": 3716488,
+      "documented_payment_delta": 6555000,
+      "subtotal_before_pending": 6291488,
       "observed_balance": 40688,
       "clause_changes": [
         {
@@ -36,10 +36,16 @@
       "observed_roster_count": 18,
       "certified_balance": 9576862,
       "net_transfers": 3992890,
-      "documented_payment_delta": 2390000,
-      "subtotal_before_pending": 15959752,
+      "documented_payment_delta": 4425000,
+      "subtotal_before_pending": 17994752,
       "observed_balance": null,
-      "clause_changes": []
+      "clause_changes": [
+        {
+          "player": "G. Martín",
+          "previous_level": 1,
+          "observed_level": 0
+        }
+      ]
     },
     {
       "name": "DRSeven",
@@ -47,8 +53,8 @@
       "observed_roster_count": 19,
       "certified_balance": 37751320,
       "net_transfers": -37670290,
-      "documented_payment_delta": 3775000,
-      "subtotal_before_pending": 3856030,
+      "documented_payment_delta": 6610000,
+      "subtotal_before_pending": 6691030,
       "observed_balance": null,
       "clause_changes": [
         {
@@ -69,8 +75,8 @@
       "observed_roster_count": 13,
       "certified_balance": 13436758,
       "net_transfers": -5945474,
-      "documented_payment_delta": 2155000,
-      "subtotal_before_pending": 9646284,
+      "documented_payment_delta": 5415000,
+      "subtotal_before_pending": 12906284,
       "observed_balance": null,
       "clause_changes": [
         {
@@ -96,8 +102,8 @@
       "observed_roster_count": 15,
       "certified_balance": 6992004,
       "net_transfers": -590000,
-      "documented_payment_delta": 3255000,
-      "subtotal_before_pending": 9657004,
+      "documented_payment_delta": 5120000,
+      "subtotal_before_pending": 11522004,
       "observed_balance": null,
       "clause_changes": []
     },
@@ -107,8 +113,8 @@
       "observed_roster_count": 12,
       "certified_balance": 24283306,
       "net_transfers": 0,
-      "documented_payment_delta": 2390000,
-      "subtotal_before_pending": 26673306,
+      "documented_payment_delta": 3660000,
+      "subtotal_before_pending": 27943306,
       "observed_balance": null,
       "clause_changes": []
     },
@@ -118,8 +124,8 @@
       "observed_roster_count": 13,
       "certified_balance": 16857400,
       "net_transfers": 0,
-      "documented_payment_delta": 1945000,
-      "subtotal_before_pending": 18802400,
+      "documented_payment_delta": 3555000,
+      "subtotal_before_pending": 20412400,
       "observed_balance": null,
       "clause_changes": []
     }
