@@ -28,7 +28,12 @@
           "previous_level": 1,
           "observed_level": null
         }
-      ]
+      ],
+      "documented_clause_delta": 0,
+      "documented_clause_movements": [],
+      "unconfirmed_visible_drop_delta": 0,
+      "unconfirmed_visible_drops": [],
+      "subtotal_including_visible_drop_scenario": 4615688
     },
     {
       "name": "Samuhg22",
@@ -45,7 +50,22 @@
           "previous_level": 1,
           "observed_level": 0
         }
-      ]
+      ],
+      "documented_clause_delta": 0,
+      "documented_clause_movements": [],
+      "unconfirmed_visible_drop_delta": 1393500,
+      "unconfirmed_visible_drops": [
+        {
+          "player": "G. Martín",
+          "player_id": "59533",
+          "from_level": 1,
+          "to_level": 0,
+          "observed_at": "2026-12-20T19:37:40+01:00",
+          "amount": 1393500,
+          "source": "visible_drop_pending_feed"
+        }
+      ],
+      "subtotal_including_visible_drop_scenario": 19388252
     },
     {
       "name": "DRSeven",
@@ -67,7 +87,12 @@
           "previous_level": 3,
           "observed_level": 5
         }
-      ]
+      ],
+      "documented_clause_delta": 0,
+      "documented_clause_movements": [],
+      "unconfirmed_visible_drop_delta": 0,
+      "unconfirmed_visible_drops": [],
+      "subtotal_including_visible_drop_scenario": 322630
     },
     {
       "name": "Adam Panyiczki",
@@ -76,7 +101,7 @@
       "certified_balance": 13436758,
       "net_transfers": -15269706,
       "documented_payment_delta": 5415000,
-      "subtotal_before_pending": 3582052,
+      "subtotal_before_pending": 2038452,
       "observed_balance": null,
       "clause_changes": [
         {
@@ -94,7 +119,41 @@
           "previous_level": 4,
           "observed_level": null
         }
-      ]
+      ],
+      "documented_clause_delta": -1543600,
+      "documented_clause_movements": [
+        {
+          "player": "Alejandro Santiago",
+          "player_id": "5521760",
+          "from_level": 4,
+          "to_level": 2,
+          "amount": 549600,
+          "observed_at": "2026-12-11 05:45:00",
+          "source": "drop_feed"
+        },
+        {
+          "player": "T. Martínez",
+          "player_id": "59641",
+          "from_level": 3,
+          "to_level": 5,
+          "observed_at": "2026-12-21T06:32:55+01:00",
+          "amount": -2093200,
+          "source": "previous_evening_raise"
+        }
+      ],
+      "unconfirmed_visible_drop_delta": 652400,
+      "unconfirmed_visible_drops": [
+        {
+          "player": "A. Santiago",
+          "player_id": "5521760",
+          "from_level": 2,
+          "to_level": 0,
+          "observed_at": "2026-12-21T18:37:52+01:00",
+          "amount": 652400,
+          "source": "visible_drop_pending_feed"
+        }
+      ],
+      "subtotal_including_visible_drop_scenario": 2690852
     },
     {
       "name": "Enrique",
@@ -105,7 +164,12 @@
       "documented_payment_delta": 5120000,
       "subtotal_before_pending": 13656004,
       "observed_balance": null,
-      "clause_changes": []
+      "clause_changes": [],
+      "documented_clause_delta": 0,
+      "documented_clause_movements": [],
+      "unconfirmed_visible_drop_delta": 0,
+      "unconfirmed_visible_drops": [],
+      "subtotal_including_visible_drop_scenario": 13656004
     },
     {
       "name": "José Luis",
@@ -116,7 +180,12 @@
       "documented_payment_delta": 3660000,
       "subtotal_before_pending": 27943306,
       "observed_balance": null,
-      "clause_changes": []
+      "clause_changes": [],
+      "documented_clause_delta": 0,
+      "documented_clause_movements": [],
+      "unconfirmed_visible_drop_delta": 0,
+      "unconfirmed_visible_drops": [],
+      "subtotal_including_visible_drop_scenario": 27943306
     },
     {
       "name": "fernando mg99",
@@ -127,7 +196,14 @@
       "documented_payment_delta": 3555000,
       "subtotal_before_pending": 20412400,
       "observed_balance": null,
-      "clause_changes": []
+      "clause_changes": [],
+      "documented_clause_delta": 0,
+      "documented_clause_movements": [],
+      "unconfirmed_visible_drop_delta": 0,
+      "unconfirmed_visible_drops": [],
+      "subtotal_including_visible_drop_scenario": 20412400
     }
-  ]
+  ],
+  "clause_evidence_observations": 6,
+  "clause_recovery_method": "direct feed refunds, contiguous league-rule raises; unconfirmed drops shown separately"
 }
