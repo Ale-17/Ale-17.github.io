@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "provisional_reconstruction",
   "snapshot_finalized": false,
-  "captured_at": "2026-12-26T07:39:16+01:00",
+  "captured_at": "2026-12-26T18:37:16+01:00",
   "baseline_at": "2026-12-06T17:14:43+01:00",
   "cash_observations_through": "2026-12-26",
   "transfer_count": 91,
@@ -101,12 +101,22 @@
       "certified_balance": 13436758,
       "net_transfers": -5771672,
       "documented_payment_delta": 7985000,
-      "subtotal_before_pending": 14106486,
+      "subtotal_before_pending": 11265508,
       "observed_balance": null,
       "clause_changes": [
         {
           "player": "V. Chust",
           "previous_level": 0,
+          "observed_level": 1
+        },
+        {
+          "player": "L. Sučić",
+          "previous_level": 1,
+          "observed_level": 0
+        },
+        {
+          "player": "P. Gueye",
+          "previous_level": null,
           "observed_level": 1
         },
         {
@@ -120,7 +130,7 @@
           "observed_level": null
         }
       ],
-      "documented_clause_delta": -1543600,
+      "documented_clause_delta": -4384578,
       "documented_clause_movements": [
         {
           "player": "Alejandro Santiago",
@@ -139,9 +149,18 @@
           "observed_at": "2026-12-21T06:32:55+01:00",
           "amount": -2093200,
           "source": "previous_evening_raise"
+        },
+        {
+          "player": "P. Gueye",
+          "player_id": "52162",
+          "from_level": 0,
+          "to_level": 1,
+          "observed_at": "2026-12-26T18:37:16+01:00",
+          "amount": -2840978,
+          "source": "same_day_unchanged_reference_raise"
         }
       ],
-      "unconfirmed_visible_drop_delta": 652400,
+      "unconfirmed_visible_drop_delta": 2158500,
       "unconfirmed_visible_drops": [
         {
           "player": "A. Santiago",
@@ -151,9 +170,18 @@
           "observed_at": "2026-12-21T18:37:52+01:00",
           "amount": 652400,
           "source": "visible_drop_pending_feed"
+        },
+        {
+          "player": "L. Sučić",
+          "player_id": "59371",
+          "from_level": 1,
+          "to_level": 0,
+          "observed_at": "2026-12-26T18:37:16+01:00",
+          "amount": 1506100,
+          "source": "visible_drop_pending_feed"
         }
       ],
-      "subtotal_including_visible_drop_scenario": 14758886
+      "subtotal_including_visible_drop_scenario": 13424008
     },
     {
       "name": "Enrique",
@@ -204,6 +232,6 @@
       "subtotal_including_visible_drop_scenario": 22422400
     }
   ],
-  "clause_evidence_observations": 14,
+  "clause_evidence_observations": 15,
   "clause_recovery_method": "direct feed refunds, contiguous league-rule raises; unconfirmed drops shown separately"
 }
