@@ -2,10 +2,10 @@
   "schema_version": 1,
   "status": "provisional_reconstruction",
   "snapshot_finalized": false,
-  "captured_at": "2026-12-28T07:39:59+01:00",
+  "captured_at": "2026-12-28T18:42:37+01:00",
   "baseline_at": "2026-12-06T17:14:43+01:00",
   "cash_observations_through": "2026-12-28",
-  "transfer_count": 97,
+  "transfer_count": 99,
   "rosters_reconciled": true,
   "managers": [
     {
@@ -69,12 +69,12 @@
     },
     {
       "name": "DRSeven",
-      "observed_team_value": 216075000,
-      "observed_roster_count": 19,
+      "observed_team_value": 205273000,
+      "observed_roster_count": 18,
       "certified_balance": 37751320,
-      "net_transfers": -45543360,
+      "net_transfers": -34219110,
       "documented_payment_delta": 9210000,
-      "subtotal_before_pending": 1417960,
+      "subtotal_before_pending": 12742210,
       "observed_balance": null,
       "clause_changes": [
         {
@@ -92,16 +92,16 @@
       "documented_clause_movements": [],
       "unconfirmed_visible_drop_delta": 0,
       "unconfirmed_visible_drops": [],
-      "subtotal_including_visible_drop_scenario": 1417960
+      "subtotal_including_visible_drop_scenario": 12742210
     },
     {
       "name": "Adam Panyiczki",
-      "observed_team_value": 141585000,
-      "observed_roster_count": 14,
+      "observed_team_value": 129678000,
+      "observed_roster_count": 13,
       "certified_balance": 13436758,
-      "net_transfers": -16183892,
+      "net_transfers": -3800612,
       "documented_payment_delta": 7985000,
-      "subtotal_before_pending": 3865488,
+      "subtotal_before_pending": 16248768,
       "observed_balance": null,
       "clause_changes": [
         {
@@ -190,7 +190,7 @@
           "source": "visible_drop_pending_feed"
         }
       ],
-      "subtotal_including_visible_drop_scenario": 4517888
+      "subtotal_including_visible_drop_scenario": 16901168
     },
     {
       "name": "Enrique",
@@ -241,6 +241,6 @@
       "subtotal_including_visible_drop_scenario": 22422400
     }
   ],
-  "clause_evidence_observations": 18,
+  "clause_evidence_observations": 19,
   "clause_recovery_method": "direct feed refunds, contiguous league-rule raises; unconfirmed drops shown separately"
 }
