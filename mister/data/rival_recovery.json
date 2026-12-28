@@ -2,15 +2,15 @@
   "schema_version": 1,
   "status": "provisional_reconstruction",
   "snapshot_finalized": false,
-  "captured_at": "2026-12-27T19:35:52+01:00",
+  "captured_at": "2026-12-28T07:39:59+01:00",
   "baseline_at": "2026-12-06T17:14:43+01:00",
-  "cash_observations_through": "2026-12-27",
-  "transfer_count": 94,
+  "cash_observations_through": "2026-12-28",
+  "transfer_count": 97,
   "rosters_reconciled": true,
   "managers": [
     {
       "name": "Ale",
-      "observed_team_value": 215613000,
+      "observed_team_value": 216314000,
       "observed_roster_count": 17,
       "certified_balance": -4794682,
       "net_transfers": -11733720,
@@ -37,12 +37,12 @@
     },
     {
       "name": "Samuhg22",
-      "observed_team_value": 175108000,
-      "observed_roster_count": 17,
+      "observed_team_value": 177008000,
+      "observed_roster_count": 18,
       "certified_balance": 9576862,
-      "net_transfers": 6357630,
+      "net_transfers": 5135408,
       "documented_payment_delta": 6975000,
-      "subtotal_before_pending": 24294792,
+      "subtotal_before_pending": 23072570,
       "observed_balance": null,
       "clause_changes": [
         {
@@ -65,16 +65,16 @@
       ],
       "unconfirmed_visible_drop_delta": 0,
       "unconfirmed_visible_drops": [],
-      "subtotal_including_visible_drop_scenario": 24294792
+      "subtotal_including_visible_drop_scenario": 23072570
     },
     {
       "name": "DRSeven",
-      "observed_team_value": 196578000,
-      "observed_roster_count": 17,
+      "observed_team_value": 216075000,
+      "observed_roster_count": 19,
       "certified_balance": 37751320,
-      "net_transfers": -26269360,
+      "net_transfers": -45543360,
       "documented_payment_delta": 9210000,
-      "subtotal_before_pending": 20691960,
+      "subtotal_before_pending": 1417960,
       "observed_balance": null,
       "clause_changes": [
         {
@@ -92,16 +92,16 @@
       "documented_clause_movements": [],
       "unconfirmed_visible_drop_delta": 0,
       "unconfirmed_visible_drops": [],
-      "subtotal_including_visible_drop_scenario": 20691960
+      "subtotal_including_visible_drop_scenario": 1417960
     },
     {
       "name": "Adam Panyiczki",
-      "observed_team_value": 140670000,
+      "observed_team_value": 141585000,
       "observed_roster_count": 14,
       "certified_balance": 13436758,
       "net_transfers": -16183892,
       "documented_payment_delta": 7985000,
-      "subtotal_before_pending": 2359788,
+      "subtotal_before_pending": 3865488,
       "observed_balance": null,
       "clause_changes": [
         {
@@ -130,7 +130,7 @@
           "observed_level": null
         }
       ],
-      "documented_clause_delta": -2878078,
+      "documented_clause_delta": -1372378,
       "documented_clause_movements": [
         {
           "player": "Alejandro Santiago",
@@ -147,6 +147,15 @@
           "from_level": 1,
           "to_level": 0,
           "amount": 1506500,
+          "observed_at": "2026-12-27 05:45:00",
+          "source": "drop_feed"
+        },
+        {
+          "player": "Luka Sučić",
+          "player_id": "59371",
+          "from_level": 1,
+          "to_level": 0,
+          "amount": 1505700,
           "observed_at": "2026-12-27 05:45:00",
           "source": "drop_feed"
         },
@@ -181,11 +190,11 @@
           "source": "visible_drop_pending_feed"
         }
       ],
-      "subtotal_including_visible_drop_scenario": 3012188
+      "subtotal_including_visible_drop_scenario": 4517888
     },
     {
       "name": "Enrique",
-      "observed_team_value": 60919000,
+      "observed_team_value": 60652000,
       "observed_roster_count": 16,
       "certified_balance": 6992004,
       "net_transfers": -131500,
@@ -201,7 +210,7 @@
     },
     {
       "name": "José Luis",
-      "observed_team_value": 63962000,
+      "observed_team_value": 63987000,
       "observed_roster_count": 12,
       "certified_balance": 24283306,
       "net_transfers": 0,
@@ -217,7 +226,7 @@
     },
     {
       "name": "fernando mg99",
-      "observed_team_value": 35587000,
+      "observed_team_value": 35617000,
       "observed_roster_count": 13,
       "certified_balance": 16857400,
       "net_transfers": 0,
@@ -232,6 +241,6 @@
       "subtotal_including_visible_drop_scenario": 22422400
     }
   ],
-  "clause_evidence_observations": 17,
+  "clause_evidence_observations": 18,
   "clause_recovery_method": "direct feed refunds, contiguous league-rule raises; unconfirmed drops shown separately"
 }
