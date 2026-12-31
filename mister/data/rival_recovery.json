@@ -2,21 +2,21 @@
   "schema_version": 1,
   "status": "provisional_reconstruction",
   "snapshot_finalized": false,
-  "captured_at": "2026-12-31T07:42:30+01:00",
+  "captured_at": "2026-12-31T18:40:10+01:00",
   "baseline_at": "2026-12-06T17:14:43+01:00",
   "cash_observations_through": "2026-12-31",
-  "transfer_count": 115,
+  "transfer_count": 118,
   "rosters_reconciled": true,
   "managers": [
     {
       "name": "Ale",
-      "observed_team_value": 216417000,
-      "observed_roster_count": 17,
+      "observed_team_value": 214452000,
+      "observed_roster_count": 16,
       "certified_balance": -4794682,
-      "net_transfers": -39994636,
+      "net_transfers": -37931386,
       "documented_payment_delta": 9255000,
-      "subtotal_before_pending": -35534318,
-      "observed_balance": -41785118,
+      "subtotal_before_pending": -33471068,
+      "observed_balance": -39721868,
       "clause_changes": [
         {
           "player": "Isco",
@@ -33,7 +33,7 @@
       "documented_clause_movements": [],
       "unconfirmed_visible_drop_delta": 0,
       "unconfirmed_visible_drops": [],
-      "subtotal_including_visible_drop_scenario": -35534318
+      "subtotal_including_visible_drop_scenario": -33471068
     },
     {
       "name": "Samuhg22",
@@ -96,23 +96,18 @@
     },
     {
       "name": "Adam Panyiczki",
-      "observed_team_value": 143291000,
-      "observed_roster_count": 15,
+      "observed_team_value": 127964000,
+      "observed_roster_count": 13,
       "certified_balance": 13436758,
-      "net_transfers": -15226402,
+      "net_transfers": 856688,
       "documented_payment_delta": 7985000,
-      "subtotal_before_pending": 9325278,
+      "subtotal_before_pending": 25408368,
       "observed_balance": null,
       "clause_changes": [
         {
           "player": "V. Chust",
           "previous_level": 0,
           "observed_level": 1
-        },
-        {
-          "player": "L. Sučić",
-          "previous_level": 1,
-          "observed_level": 0
         },
         {
           "player": "P. Gueye",
@@ -127,6 +122,11 @@
         {
           "player": "A. Santiago",
           "previous_level": 4,
+          "observed_level": null
+        },
+        {
+          "player": "L. Sučić",
+          "previous_level": 1,
           "observed_level": null
         }
       ],
@@ -217,7 +217,7 @@
           "source": "visible_drop_pending_feed"
         }
       ],
-      "subtotal_including_visible_drop_scenario": 9977678
+      "subtotal_including_visible_drop_scenario": 26060768
     },
     {
       "name": "Enrique",
@@ -268,6 +268,6 @@
       "subtotal_including_visible_drop_scenario": 22422400
     }
   ],
-  "clause_evidence_observations": 23,
+  "clause_evidence_observations": 24,
   "clause_recovery_method": "direct feed refunds, contiguous league-rule raises; unconfirmed drops shown separately"
 }
