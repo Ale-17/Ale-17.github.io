@@ -2,21 +2,21 @@
   "schema_version": 1,
   "status": "provisional_reconstruction",
   "snapshot_finalized": false,
-  "captured_at": "2027-01-02T06:37:04+01:00",
+  "captured_at": "2027-01-02T18:36:08+01:00",
   "baseline_at": "2026-12-06T17:14:43+01:00",
   "cash_observations_through": "2027-01-02",
-  "transfer_count": 125,
+  "transfer_count": 127,
   "rosters_reconciled": true,
   "managers": [
     {
       "name": "Ale",
-      "observed_team_value": 184113000,
-      "observed_roster_count": 15,
+      "observed_team_value": 171059000,
+      "observed_roster_count": 14,
       "certified_balance": -4794682,
-      "net_transfers": -6167356,
+      "net_transfers": 7408804,
       "documented_payment_delta": 9255000,
-      "subtotal_before_pending": -1707038,
-      "observed_balance": -7957838,
+      "subtotal_before_pending": 11869122,
+      "observed_balance": 5618322,
       "clause_changes": [
         {
           "player": "Isco",
@@ -33,7 +33,7 @@
       "documented_clause_movements": [],
       "unconfirmed_visible_drop_delta": 0,
       "unconfirmed_visible_drops": [],
-      "subtotal_including_visible_drop_scenario": -1707038
+      "subtotal_including_visible_drop_scenario": 11869122
     },
     {
       "name": "Samuhg22",
@@ -69,12 +69,12 @@
     },
     {
       "name": "DRSeven",
-      "observed_team_value": 193100000,
-      "observed_roster_count": 19,
+      "observed_team_value": 183503000,
+      "observed_roster_count": 18,
       "certified_balance": 37751320,
-      "net_transfers": -17013860,
+      "net_transfers": -7089260,
       "documented_payment_delta": 9210000,
-      "subtotal_before_pending": 29947460,
+      "subtotal_before_pending": 39872060,
       "observed_balance": null,
       "clause_changes": [
         {
@@ -92,7 +92,7 @@
       "documented_clause_movements": [],
       "unconfirmed_visible_drop_delta": 0,
       "unconfirmed_visible_drops": [],
-      "subtotal_including_visible_drop_scenario": 29947460
+      "subtotal_including_visible_drop_scenario": 39872060
     },
     {
       "name": "Adam Panyiczki",
@@ -268,6 +268,6 @@
       "subtotal_including_visible_drop_scenario": 22422400
     }
   ],
-  "clause_evidence_observations": 27,
+  "clause_evidence_observations": 28,
   "clause_recovery_method": "direct feed refunds, contiguous league-rule raises; unconfirmed drops shown separately"
 }
